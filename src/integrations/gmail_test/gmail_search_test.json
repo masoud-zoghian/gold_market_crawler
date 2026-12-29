@@ -1,0 +1,340 @@
+{
+    "metadata": {
+        "source": "Google Gmail MCP",
+        "test_type": "Read-only Gmail search",
+        "retrieved_at": "2026-12-19T22:06:50.795835+03:30"
+    },
+    "search": {
+        "query": "newer_than:30d",
+        "maximum_threads": 5,
+        "view": "THREAD_VIEW_METADATA_ONLY",
+        "include_trash": false
+    },
+    "summary": {
+        "status": "success",
+        "total_threads_returned": 5,
+        "maximum_threads_requested": 5
+    },
+    "threads": [
+        {
+            "id": "1a28e6362938a118",
+            "messageCount": 1,
+            "messages": [
+                {
+                    "addressDisplayNames": [
+                        {
+                            "displayName": "FaraDars | فرادرس",
+                            "emailAddress": "mail@faradars.org"
+                        }
+                    ],
+                    "date": "2026-12-19T13:00:07Z",
+                    "historyId": "425070",
+                    "id": "1a28e6362938a118",
+                    "internalDate": "1797685207000",
+                    "labelIds": [
+                        "UNREAD",
+                        "CATEGORY_UPDATES",
+                        "INBOX"
+                    ],
+                    "sender": "mail@faradars.org",
+                    "sizeEstimate": 41300,
+                    "threadId": "1a28e6362938a118",
+                    "toRecipients": [
+                        "masoudzoghian1380@gmail.com"
+                    ],
+                    "viewUrl": "https://mail.google.com/mail/?authuser=masoudzoghian1380@gmail.com#all/thread-f:1885009564348752152|msg-f:1885009564348752152"
+                }
+            ],
+            "viewUrl": "https://mail.google.com/mail/?authuser=masoudzoghian1380@gmail.com#all/thread-f:1885009564348752152"
+        },
+        {
+            "id": "1a2894a2ca5231f1",
+            "messageCount": 1,
+            "messages": [
+                {
+                    "addressDisplayNames": [
+                        {
+                            "displayName": "FaraDars | فرادرس",
+                            "emailAddress": "mail@faradars.org"
+                        }
+                    ],
+                    "date": "2026-12-18T13:14:29Z",
+                    "historyId": "424968",
+                    "id": "1a2894a2ca5231f1",
+                    "internalDate": "1797599669000",
+                    "labelIds": [
+                        "CATEGORY_PROMOTIONS",
+                        "UNREAD",
+                        "INBOX"
+                    ],
+                    "sender": "mail@faradars.org",
+                    "sizeEstimate": 20925,
+                    "threadId": "1a2894a2ca5231f1",
+                    "toRecipients": [
+                        "masoudzoghian1380@gmail.com"
+                    ],
+                    "viewUrl": "https://mail.google.com/mail/?authuser=masoudzoghian1380@gmail.com#all/thread-f:1884919870954549745|msg-f:1884919870954549745"
+                }
+            ],
+            "viewUrl": "https://mail.google.com/mail/?authuser=masoudzoghian1380@gmail.com#all/thread-f:1884919870954549745"
+        },
+        {
+            "id": "1a287913802c653a",
+            "messageCount": 1,
+            "messages": [
+                {
+                    "addressDisplayNames": [
+                        {
+                            "displayName": "ChatGPT",
+                            "emailAddress": "noreply@email.openai.com"
+                        }
+                    ],
+                    "date": "2026-12-18T05:12:50Z",
+                    "historyId": "424895",
+                    "id": "1a287913802c653a",
+                    "internalDate": "1797570770000",
+                    "labelIds": [
+                        "UNREAD",
+                        "CATEGORY_UPDATES",
+                        "INBOX"
+                    ],
+                    "sender": "noreply@email.openai.com",
+                    "sizeEstimate": 65739,
+                    "threadId": "1a287913802c653a",
+                    "toRecipients": [
+                        "masoudzoghian1380@gmail.com"
+                    ],
+                    "viewUrl": "https://mail.google.com/mail/?authuser=masoudzoghian1380@gmail.com#all/thread-f:1884889568716285242|msg-f:1884889568716285242"
+                }
+            ],
+            "viewUrl": "https://mail.google.com/mail/?authuser=masoudzoghian1380@gmail.com#all/thread-f:1884889568716285242"
+        },
+        {
+            "id": "1a2861127c6051d9",
+            "messageCount": 1,
+            "messages": [
+                {
+                    "addressDisplayNames": [
+                        {
+                            "displayName": "YouTube",
+                            "emailAddress": "no-reply@youtube.com"
+                        }
+                    ],
+                    "date": "2026-12-17T22:13:20Z",
+                    "historyId": "424820",
+                    "id": "1a2861127c6051d9",
+                    "internalDate": "1797545600000",
+                    "labelIds": [
+                        "UNREAD",
+                        "CATEGORY_UPDATES",
+                        "INBOX"
+                    ],
+                    "sender": "no-reply@youtube.com",
+                    "sizeEstimate": 28942,
+                    "threadId": "1a2861127c6051d9",
+                    "toRecipients": [
+                        "masoudzoghian1380@gmail.com"
+                    ],
+                    "viewUrl": "https://mail.google.com/mail/?authuser=masoudzoghian1380@gmail.com#all/thread-f:1884863176078545369|msg-f:1884863176078545369"
+                }
+            ],
+            "viewUrl": "https://mail.google.com/mail/?authuser=masoudzoghian1380@gmail.com#all/thread-f:1884863176078545369"
+        },
+        {
+            "id": "1a285a5744d451e9",
+            "messageCount": 1,
+            "messages": [
+                {
+                    "addressDisplayNames": [
+                        {
+                            "displayName": "OpenRouter Team",
+                            "emailAddress": "welcome@openrouter.ai"
+                        }
+                    ],
+                    "date": "2026-12-17T20:14:03Z",
+                    "historyId": "424734",
+                    "id": "1a285a5744d451e9",
+                    "internalDate": "1797538443000",
+                    "labelIds": [
+                        "CATEGORY_PROMOTIONS",
+                        "UNREAD",
+                        "INBOX"
+                    ],
+                    "sender": "welcome@openrouter.ai",
+                    "sizeEstimate": 25762,
+                    "threadId": "1a285a5744d451e9",
+                    "toRecipients": [
+                        "masoudzoghian1380@gmail.com"
+                    ],
+                    "viewUrl": "https://mail.google.com/mail/?authuser=masoudzoghian1380@gmail.com#all/thread-f:1884855774917972457|msg-f:1884855774917972457"
+                }
+            ],
+            "viewUrl": "https://mail.google.com/mail/?authuser=masoudzoghian1380@gmail.com#all/thread-f:1884855774917972457"
+        }
+    ],
+    "server_response": {
+        "nextPageToken": "02589056544598441302",
+        "resultCountEstimate": "201",
+        "threads": [
+            {
+                "id": "1a28e6362938a118",
+                "messageCount": 1,
+                "messages": [
+                    {
+                        "addressDisplayNames": [
+                            {
+                                "displayName": "FaraDars | فرادرس",
+                                "emailAddress": "mail@faradars.org"
+                            }
+                        ],
+                        "date": "2026-12-19T13:00:07Z",
+                        "historyId": "425070",
+                        "id": "1a28e6362938a118",
+                        "internalDate": "1797685207000",
+                        "labelIds": [
+                            "UNREAD",
+                            "CATEGORY_UPDATES",
+                            "INBOX"
+                        ],
+                        "sender": "mail@faradars.org",
+                        "sizeEstimate": 41300,
+                        "threadId": "1a28e6362938a118",
+                        "toRecipients": [
+                            "masoudzoghian1380@gmail.com"
+                        ],
+                        "viewUrl": "https://mail.google.com/mail/?authuser=masoudzoghian1380@gmail.com#all/thread-f:1885009564348752152|msg-f:1885009564348752152"
+                    }
+                ],
+                "viewUrl": "https://mail.google.com/mail/?authuser=masoudzoghian1380@gmail.com#all/thread-f:1885009564348752152"
+            },
+            {
+                "id": "1a2894a2ca5231f1",
+                "messageCount": 1,
+                "messages": [
+                    {
+                        "addressDisplayNames": [
+                            {
+                                "displayName": "FaraDars | فرادرس",
+                                "emailAddress": "mail@faradars.org"
+                            }
+                        ],
+                        "date": "2026-12-18T13:14:29Z",
+                        "historyId": "424968",
+                        "id": "1a2894a2ca5231f1",
+                        "internalDate": "1797599669000",
+                        "labelIds": [
+                            "CATEGORY_PROMOTIONS",
+                            "UNREAD",
+                            "INBOX"
+                        ],
+                        "sender": "mail@faradars.org",
+                        "sizeEstimate": 20925,
+                        "threadId": "1a2894a2ca5231f1",
+                        "toRecipients": [
+                            "masoudzoghian1380@gmail.com"
+                        ],
+                        "viewUrl": "https://mail.google.com/mail/?authuser=masoudzoghian1380@gmail.com#all/thread-f:1884919870954549745|msg-f:1884919870954549745"
+                    }
+                ],
+                "viewUrl": "https://mail.google.com/mail/?authuser=masoudzoghian1380@gmail.com#all/thread-f:1884919870954549745"
+            },
+            {
+                "id": "1a287913802c653a",
+                "messageCount": 1,
+                "messages": [
+                    {
+                        "addressDisplayNames": [
+                            {
+                                "displayName": "ChatGPT",
+                                "emailAddress": "noreply@email.openai.com"
+                            }
+                        ],
+                        "date": "2026-12-18T05:12:50Z",
+                        "historyId": "424895",
+                        "id": "1a287913802c653a",
+                        "internalDate": "1797570770000",
+                        "labelIds": [
+                            "UNREAD",
+                            "CATEGORY_UPDATES",
+                            "INBOX"
+                        ],
+                        "sender": "noreply@email.openai.com",
+                        "sizeEstimate": 65739,
+                        "threadId": "1a287913802c653a",
+                        "toRecipients": [
+                            "masoudzoghian1380@gmail.com"
+                        ],
+                        "viewUrl": "https://mail.google.com/mail/?authuser=masoudzoghian1380@gmail.com#all/thread-f:1884889568716285242|msg-f:1884889568716285242"
+                    }
+                ],
+                "viewUrl": "https://mail.google.com/mail/?authuser=masoudzoghian1380@gmail.com#all/thread-f:1884889568716285242"
+            },
+            {
+                "id": "1a2861127c6051d9",
+                "messageCount": 1,
+                "messages": [
+                    {
+                        "addressDisplayNames": [
+                            {
+                                "displayName": "YouTube",
+                                "emailAddress": "no-reply@youtube.com"
+                            }
+                        ],
+                        "date": "2026-12-17T22:13:20Z",
+                        "historyId": "424820",
+                        "id": "1a2861127c6051d9",
+                        "internalDate": "1797545600000",
+                        "labelIds": [
+                            "UNREAD",
+                            "CATEGORY_UPDATES",
+                            "INBOX"
+                        ],
+                        "sender": "no-reply@youtube.com",
+                        "sizeEstimate": 28942,
+                        "threadId": "1a2861127c6051d9",
+                        "toRecipients": [
+                            "masoudzoghian1380@gmail.com"
+                        ],
+                        "viewUrl": "https://mail.google.com/mail/?authuser=masoudzoghian1380@gmail.com#all/thread-f:1884863176078545369|msg-f:1884863176078545369"
+                    }
+                ],
+                "viewUrl": "https://mail.google.com/mail/?authuser=masoudzoghian1380@gmail.com#all/thread-f:1884863176078545369"
+            },
+            {
+                "id": "1a285a5744d451e9",
+                "messageCount": 1,
+                "messages": [
+                    {
+                        "addressDisplayNames": [
+                            {
+                                "displayName": "OpenRouter Team",
+                                "emailAddress": "welcome@openrouter.ai"
+                            }
+                        ],
+                        "date": "2026-12-17T20:14:03Z",
+                        "historyId": "424734",
+                        "id": "1a285a5744d451e9",
+                        "internalDate": "1797538443000",
+                        "labelIds": [
+                            "CATEGORY_PROMOTIONS",
+                            "UNREAD",
+                            "INBOX"
+                        ],
+                        "sender": "welcome@openrouter.ai",
+                        "sizeEstimate": 25762,
+                        "threadId": "1a285a5744d451e9",
+                        "toRecipients": [
+                            "masoudzoghian1380@gmail.com"
+                        ],
+                        "viewUrl": "https://mail.google.com/mail/?authuser=masoudzoghian1380@gmail.com#all/thread-f:1884855774917972457|msg-f:1884855774917972457"
+                    }
+                ],
+                "viewUrl": "https://mail.google.com/mail/?authuser=masoudzoghian1380@gmail.com#all/thread-f:1884855774917972457"
+            }
+        ]
+    },
+    "data_policy": {
+        "full_email_bodies_requested": false,
+        "view": "THREAD_VIEW_METADATA_ONLY"
+    }
+}
