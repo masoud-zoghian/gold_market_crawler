@@ -1,3 +1,9 @@
 # ==== GOOGLE OAUTH SECRETS ====
-config/gmail_oauth_client.json
-config/gmail_token.json
+config
+
+info/
+Project4/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode
