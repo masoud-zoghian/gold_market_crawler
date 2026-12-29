@@ -1,8 +1,6 @@
 # ==== GOOGLE OAUTH SECRETS ====
 config
 
-info/
-Project4/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
