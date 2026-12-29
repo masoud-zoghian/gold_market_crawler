@@ -1,0 +1,232 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "Knowledge Chunk Metadata",
+    "type": "object",
+    "required": [
+        "schema_version",
+        "chunk_id",
+        "doc_id",
+        "title",
+        "content",
+        "source_type",
+        "source_path",
+        "source_url",
+        "chunk_index",
+        "total_chunks",
+        "token_count",
+        "chunking_method",
+        "chunking_config",
+        "section_title",
+        "heading_path",
+        "content_type",
+        "metadata"
+    ],
+    "properties": {
+        "schema_version": {
+            "const": "1.0"
+        },
+        "chunk_id": {
+            "type": "string"
+        },
+        "doc_id": {
+            "type": "string"
+        },
+        "title": {
+            "type": "string"
+        },
+        "content": {
+            "type": "string",
+            "minLength": 1
+        },
+        "source_type": {
+            "type": "string"
+        },
+        "source_path": {
+            "type": "string"
+        },
+        "source_url": {
+            "type": [
+                "string",
+                "null"
+            ]
+        },
+        "chunk_index": {
+            "type": "integer",
+            "minimum": 1
+        },
+        "total_chunks": {
+            "type": "integer",
+            "minimum": 1
+        },
+        "token_count": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 500
+        },
+        "chunking_method": {
+            "enum": [
+                "fixed_size",
+                "semantic"
+            ]
+        },
+        "chunking_config": {
+            "type": "object",
+            "required": [
+                "target_tokens",
+                "max_tokens",
+                "overlap_tokens"
+            ],
+            "properties": {
+                "target_tokens": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 500
+                },
+                "max_tokens": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 500
+                },
+                "overlap_tokens": {
+                    "type": "integer",
+                    "minimum": 0
+                }
+            }
+        },
+        "section_title": {
+            "type": [
+                "string",
+                "null"
+            ]
+        },
+        "heading_path": {
+            "type": "array",
+            "items": {
+                "type": "string"
+            }
+        },
+        "content_type": {
+            "enum": [
+                "news",
+                "notice",
+                "faq",
+                "prose",
+                "list",
+                "table",
+                "mixed",
+                "unknown"
+            ]
+        },
+        "document_id": {
+            "type": "string"
+        },
+        "source_id": {
+            "type": "string"
+        },
+        "source_uri": {
+            "type": [
+                "string",
+                "null"
+            ]
+        },
+        "source_title": {
+            "type": "string"
+        },
+        "publisher": {
+            "type": [
+                "string",
+                "null"
+            ]
+        },
+        "retrieved_at": {
+            "type": [
+                "string",
+                "null"
+            ]
+        },
+        "published_at": {
+            "type": [
+                "string",
+                "null"
+            ]
+        },
+        "permission_status": {
+            "type": [
+                "string",
+                "null"
+            ]
+        },
+        "language": {
+            "type": "string"
+        },
+        "version": {
+            "type": [
+                "string",
+                "null"
+            ]
+        },
+        "section_path": {
+            "type": "array",
+            "items": {
+                "type": "string"
+            }
+        },
+        "chunker": {
+            "type": "string"
+        },
+        "chunk_size_chars": {
+            "type": "integer",
+            "minimum": 1
+        },
+        "overlap_chars": {
+            "type": [
+                "integer",
+                "null"
+            ],
+            "minimum": 0
+        },
+        "content_kind": {
+            "type": "string"
+        },
+        "page": {
+            "type": [
+                "integer",
+                "null"
+            ]
+        },
+        "offset": {
+            "type": [
+                "integer",
+                "null"
+            ]
+        },
+        "table_headers": {
+            "type": [
+                "array",
+                "null"
+            ]
+        },
+        "table_rows": {
+            "type": [
+                "array",
+                "null"
+            ]
+        },
+        "ocr_method": {
+            "type": [
+                "string",
+                "null"
+            ]
+        },
+        "ocr_quality": {
+            "type": [
+                "number",
+                "null"
+            ]
+        },
+        "metadata": {
+            "type": "object"
+        }
+    },
+    "additionalProperties": true
+}
