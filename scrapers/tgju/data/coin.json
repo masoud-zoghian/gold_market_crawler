@@ -1,0 +1,287 @@
+{
+    "emami-gold": [
+        {
+            "symbol": "EMAMI",
+            "name": "Emami Gold Coin",
+            "display_name": "Emami Gold Coin",
+            "price": 856.5531475748194,
+            "price_irt": 249000000,
+            "change_24h": -1.7199862401100865,
+            "change_irt_24h": 0,
+            "updated_at": "2026-12-26T14:40:19.000Z",
+            "fetched_at": "2026-12-28T17:03:16.233346+00:00"
+        },
+        {
+            "symbol": "EMAMI",
+            "name": "Emami Gold Coin",
+            "display_name": "Emami Gold Coin",
+            "price": 883.9590443686006,
+            "price_irt": 259000000,
+            "change_24h": -0.2756883925908812,
+            "change_irt_24h": 0.5825242718446602,
+            "updated_at": "2026-12-13T12:10:16.000Z",
+            "fetched_at": "2026-12-13T12:17:10.004552+00:00"
+        },
+        {
+            "symbol": "EMAMI",
+            "name": "Emami Gold Coin",
+            "display_name": "Emami Gold Coin",
+            "price": 883.356070941337,
+            "price_irt": 259000000,
+            "change_24h": -0.34371316176373645,
+            "change_irt_24h": 0.5825242718446602,
+            "updated_at": "2026-12-13T11:50:19.000Z",
+            "fetched_at": "2026-12-13T12:00:41.951146+00:00"
+        },
+        {
+            "symbol": "EMAMI",
+            "name": "Emami Gold Coin",
+            "display_name": "Emami Gold Coin",
+            "price": 883.7525492861998,
+            "price_irt": 260000000,
+            "change_24h": -0.17378791525921874,
+            "change_irt_24h": 1.1673151750972763,
+            "updated_at": "2026-12-13T10:50:16.000Z",
+            "fetched_at": "2026-12-13T11:04:42.835034+00:00"
+        },
+        {
+            "symbol": "EMAMI",
+            "name": "Emami Gold Coin",
+            "display_name": "Emami Gold Coin",
+            "price": 882.8522920203735,
+            "price_irt": 260000000,
+            "change_24h": -0.012245289700389558,
+            "change_irt_24h": 1.364522417153996,
+            "updated_at": "2026-12-13T10:30:20.000Z",
+            "fetched_at": "2026-12-13T10:41:22.981989+00:00"
+        }
+    ],
+    "azadi-gold-full": [
+        {
+            "symbol": "AZADI",
+            "name": "Azadi",
+            "display_name": "Azadi",
+            "price": 837.6332989336086,
+            "price_irt": 243500000,
+            "change_24h": -1.719986240110081,
+            "change_irt_24h": 0,
+            "updated_at": "2026-12-26T14:40:19.000Z",
+            "fetched_at": "2026-12-28T17:03:16.233630+00:00"
+        },
+        {
+            "symbol": "AZADI",
+            "name": "Azadi",
+            "display_name": "Azadi",
+            "price": 863.481228668942,
+            "price_irt": 253000000,
+            "change_24h": -0.4598028062191868,
+            "change_irt_24h": 0.3968253968253968,
+            "updated_at": "2026-12-13T12:10:16.000Z",
+            "fetched_at": "2026-12-13T12:17:10.004663+00:00"
+        },
+        {
+            "symbol": "AZADI",
+            "name": "Azadi",
+            "display_name": "Azadi",
+            "price": 862.8922237380627,
+            "price_irt": 253000000,
+            "change_24h": -0.5277019857510993,
+            "change_irt_24h": 0.3968253968253968,
+            "updated_at": "2026-12-13T11:50:19.000Z",
+            "fetched_at": "2026-12-13T12:00:41.951228+00:00"
+        },
+        {
+            "symbol": "AZADI",
+            "name": "Azadi",
+            "display_name": "Azadi",
+            "price": 859.9592114208021,
+            "price_irt": 253000000,
+            "change_24h": -0.9340638589448889,
+            "change_irt_24h": 0.3968253968253968,
+            "updated_at": "2026-12-13T10:50:16.000Z",
+            "fetched_at": "2026-12-13T11:04:42.835116+00:00"
+        },
+        {
+            "symbol": "AZADI",
+            "name": "Azadi",
+            "display_name": "Azadi",
+            "price": 859.0831918505942,
+            "price_irt": 253000000,
+            "change_24h": -0.9667987172231699,
+            "change_irt_24h": 0.3968253968253968,
+            "updated_at": "2026-12-13T10:30:20.000Z",
+            "fetched_at": "2026-12-13T10:41:22.982108+00:00"
+        }
+    ],
+    "azadi-gold-half": [
+        {
+            "symbol": "½AZADI",
+            "name": "½Azadi",
+            "display_name": "½Azadi",
+            "price": 448.91640866873064,
+            "price_irt": 130500000,
+            "change_24h": -1.7199862401100785,
+            "change_irt_24h": 0,
+            "updated_at": "2026-12-26T14:40:19.000Z",
+            "fetched_at": "2026-12-28T17:03:16.233764+00:00"
+        },
+        {
+            "symbol": "½AZADI",
+            "name": "½Azadi",
+            "display_name": "½Azadi",
+            "price": 465.87030716723547,
+            "price_irt": 136500000,
+            "change_24h": -0.12153193204287505,
+            "change_irt_24h": 0.7380073800738007,
+            "updated_at": "2026-12-13T12:10:16.000Z",
+            "fetched_at": "2026-12-13T12:17:10.004766+00:00"
+        },
+        {
+            "symbol": "½AZADI",
+            "name": "½Azadi",
+            "display_name": "½Azadi",
+            "price": 465.55252387448843,
+            "price_irt": 136500000,
+            "change_24h": -0.1896618556908562,
+            "change_irt_24h": 0.7380073800738007,
+            "updated_at": "2026-12-13T11:50:19.000Z",
+            "fetched_at": "2026-12-13T12:00:41.951307+00:00"
+        },
+        {
+            "symbol": "½AZADI",
+            "name": "½Azadi",
+            "display_name": "½Azadi",
+            "price": 463.97008837525493,
+            "price_irt": 136500000,
+            "change_24h": -0.5974046824084864,
+            "change_irt_24h": 0.7380073800738007,
+            "updated_at": "2026-12-13T10:50:16.000Z",
+            "fetched_at": "2026-12-13T11:04:42.835159+00:00"
+        },
+        {
+            "symbol": "½AZADI",
+            "name": "½Azadi",
+            "display_name": "½Azadi",
+            "price": 463.4974533106961,
+            "price_irt": 136500000,
+            "change_24h": -0.6302507846810255,
+            "change_irt_24h": 0.7380073800738007,
+            "updated_at": "2026-12-13T10:30:20.000Z",
+            "fetched_at": "2026-12-13T10:41:22.982183+00:00"
+        }
+    ],
+    "azadi-gold-quarter": [
+        {
+            "symbol": "¼AZADI",
+            "name": "¼Azadi",
+            "display_name": "¼Azadi",
+            "price": 247.67801857585138,
+            "price_irt": 72000000,
+            "change_24h": -1.7199862401100825,
+            "change_irt_24h": 0,
+            "updated_at": "2026-12-26T14:40:19.000Z",
+            "fetched_at": "2026-12-28T17:03:16.233858+00:00"
+        },
+        {
+            "symbol": "¼AZADI",
+            "name": "¼Azadi",
+            "display_name": "¼Azadi",
+            "price": 254.26621160409556,
+            "price_irt": 74500000,
+            "change_24h": -0.1833317959597871,
+            "change_irt_24h": 0.6756756756756757,
+            "updated_at": "2026-12-13T12:10:16.000Z",
+            "fetched_at": "2026-12-13T12:17:10.004853+00:00"
+        },
+        {
+            "symbol": "¼AZADI",
+            "name": "¼Azadi",
+            "display_name": "¼Azadi",
+            "price": 254.09276944065485,
+            "price_irt": 74500000,
+            "change_24h": -0.2514195641753636,
+            "change_irt_24h": 0.6756756756756757,
+            "updated_at": "2026-12-13T11:50:19.000Z",
+            "fetched_at": "2026-12-13T12:00:41.951370+00:00"
+        },
+        {
+            "symbol": "¼AZADI",
+            "name": "¼Azadi",
+            "display_name": "¼Azadi",
+            "price": 253.2290958531611,
+            "price_irt": 74500000,
+            "change_24h": -0.6589100997666559,
+            "change_irt_24h": 0.6756756756756757,
+            "updated_at": "2026-12-13T10:50:16.000Z",
+            "fetched_at": "2026-12-13T11:04:42.835199+00:00"
+        },
+        {
+            "symbol": "¼AZADI",
+            "name": "¼Azadi",
+            "display_name": "¼Azadi",
+            "price": 252.9711375212224,
+            "price_irt": 74500000,
+            "change_24h": -0.6917358784931007,
+            "change_irt_24h": 0.6756756756756757,
+            "updated_at": "2026-12-13T10:30:20.000Z",
+            "fetched_at": "2026-12-13T10:41:22.982260+00:00"
+        }
+    ],
+    "gerami-gold": [
+        {
+            "symbol": "GERAMI",
+            "name": "Gerami Gold",
+            "display_name": "Gerami Gold",
+            "price": 123.83900928792569,
+            "price_irt": 36000000,
+            "change_24h": -1.7199862401100825,
+            "change_irt_24h": 0,
+            "updated_at": "2026-12-26T14:40:19.000Z",
+            "fetched_at": "2026-12-28T17:03:16.233974+00:00"
+        },
+        {
+            "symbol": "GERAMI",
+            "name": "Gerami Gold",
+            "display_name": "Gerami Gold",
+            "price": 126.27986348122867,
+            "price_irt": 37000000,
+            "change_24h": -0.8532423208191123,
+            "change_irt_24h": 0,
+            "updated_at": "2026-12-13T12:10:16.000Z",
+            "fetched_at": "2026-12-13T12:17:10.004970+00:00"
+        },
+        {
+            "symbol": "GERAMI",
+            "name": "Gerami Gold",
+            "display_name": "Gerami Gold",
+            "price": 126.19372442019099,
+            "price_irt": 37000000,
+            "change_24h": -0.9208731241473483,
+            "change_irt_24h": 0,
+            "updated_at": "2026-12-13T11:50:19.000Z",
+            "fetched_at": "2026-12-13T12:00:41.951414+00:00"
+        },
+        {
+            "symbol": "GERAMI",
+            "name": "Gerami Gold",
+            "display_name": "Gerami Gold",
+            "price": 125.76478585995922,
+            "price_irt": 37000000,
+            "change_24h": -1.3256288239292895,
+            "change_irt_24h": 0,
+            "updated_at": "2026-12-13T10:50:16.000Z",
+            "fetched_at": "2026-12-13T11:04:42.835242+00:00"
+        },
+        {
+            "symbol": "GERAMI",
+            "name": "Gerami Gold",
+            "display_name": "Gerami Gold",
+            "price": 125.63667232597624,
+            "price_irt": 37000000,
+            "change_24h": -1.3582342954159592,
+            "change_irt_24h": 0,
+            "updated_at": "2026-12-13T10:30:20.000Z",
+            "fetched_at": "2026-12-13T10:41:22.982298+00:00"
+        }
+    ]
+}

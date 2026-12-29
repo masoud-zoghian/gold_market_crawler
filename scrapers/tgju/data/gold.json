@@ -1,0 +1,173 @@
+{
+    "gold-gerami-18": [
+        {
+            "symbol": "GOLD18",
+            "name": "18 Karat Gram Gold",
+            "display_name": "18 Karat Gram Gold",
+            "price": 85.80209023178809,
+            "price_irt": 24875742,
+            "change_24h": -0.43526916644778585,
+            "change_irt_24h": 0.9576341748162301,
+            "updated_at": "2026-12-28T22:35:54.000Z",
+            "fetched_at": "2026-12-28T22:36:34.318096+00:00"
+        },
+        {
+            "symbol": "GOLD18",
+            "name": "18 Karat Gram Gold",
+            "display_name": "18 Karat Gram Gold",
+            "price": 85.35378157043561,
+            "price_irt": 24805516,
+            "change_24h": -1.1787563125256502,
+            "change_irt_24h": 0.42573165272692426,
+            "updated_at": "2026-12-28T17:02:54.000Z",
+            "fetched_at": "2026-12-28T17:03:16.229729+00:00"
+        },
+        {
+            "symbol": "GOLD18",
+            "name": "18 Karat Gram Gold",
+            "display_name": "18 Karat Gram Gold",
+            "price": 87.36552864938608,
+            "price_irt": 25615573,
+            "change_24h": -0.8540249819346267,
+            "change_irt_24h": 0.06746945024704289,
+            "updated_at": "2026-12-13T12:16:23.000Z",
+            "fetched_at": "2026-12-13T12:17:10.002366+00:00"
+        },
+        {
+            "symbol": "GOLD18",
+            "name": "18 Karat Gram Gold",
+            "display_name": "18 Karat Gram Gold",
+            "price": 87.42595839017736,
+            "price_irt": 25633291,
+            "change_24h": -0.9882885608528464,
+            "change_irt_24h": 0.03420759858757836,
+            "updated_at": "2026-12-13T12:00:21.000Z",
+            "fetched_at": "2026-12-13T12:00:41.949117+00:00"
+        },
+        {
+            "symbol": "GOLD18",
+            "name": "18 Karat Gram Gold",
+            "display_name": "18 Karat Gram Gold",
+            "price": 87.216339225017,
+            "price_irt": 25659047,
+            "change_24h": -1.3485753816792092,
+            "change_irt_24h": 0.0442305444059078,
+            "updated_at": "2026-12-13T11:04:27.000Z",
+            "fetched_at": "2026-12-13T11:04:42.833295+00:00"
+        }
+    ],
+    "gold-gerami-24": [
+        {
+            "symbol": "GOLD24",
+            "name": "24 Karat Gram Gold",
+            "display_name": "24 Karat Gram Gold",
+            "price": 115.625,
+            "price_irt": 33522000,
+            "change_24h": 0.8218969197926205,
+            "change_irt_24h": 2.232387923147301,
+            "updated_at": "2026-12-28T22:35:00.000Z",
+            "fetched_at": "2026-12-28T22:36:34.318242+00:00"
+        },
+        {
+            "symbol": "GOLD24",
+            "name": "24 Karat Gram Gold",
+            "display_name": "24 Karat Gram Gold",
+            "price": 113.51593145688528,
+            "price_irt": 32990000,
+            "change_24h": -1.0102644308163267,
+            "change_irt_24h": 0.6110415202713024,
+            "updated_at": "2026-12-28T17:00:00.000Z",
+            "fetched_at": "2026-12-28T17:03:16.229953+00:00"
+        },
+        {
+            "symbol": "GOLD24",
+            "name": "24 Karat Gram Gold",
+            "display_name": "24 Karat Gram Gold",
+            "price": 116.84174624829468,
+            "price_irt": 34258000,
+            "change_24h": -0.6336704315373355,
+            "change_irt_24h": 0.28987204637952746,
+            "updated_at": "2026-12-13T12:15:00.000Z",
+            "fetched_at": "2026-12-13T12:17:10.002507+00:00"
+        },
+        {
+            "symbol": "GOLD24",
+            "name": "24 Karat Gram Gold",
+            "display_name": "24 Karat Gram Gold",
+            "price": 116.92360163710778,
+            "price_irt": 34282000,
+            "change_24h": -0.6632164419374547,
+            "change_irt_24h": 0.2600514258999532,
+            "updated_at": "2026-12-13T12:00:00.000Z",
+            "fetched_at": "2026-12-13T12:00:41.949238+00:00"
+        },
+        {
+            "symbol": "GOLD24",
+            "name": "24 Karat Gram Gold",
+            "display_name": "24 Karat Gram Gold",
+            "price": 116.66213460231135,
+            "price_irt": 34322000,
+            "change_24h": -1.0290574904969085,
+            "change_irt_24h": 0.3682595352915388,
+            "updated_at": "2026-12-13T11:00:00.000Z",
+            "fetched_at": "2026-12-13T11:04:42.833400+00:00"
+        }
+    ],
+    "melted-gold-mithqal": [
+        {
+            "symbol": "MGOLD",
+            "name": "Melted Gold Mithqal",
+            "display_name": "Melted Gold Mithqal",
+            "price": 368.0082559339525,
+            "price_irt": 106980000,
+            "change_24h": -1.7199862401100778,
+            "change_irt_24h": 0,
+            "updated_at": "2026-12-26T14:40:19.000Z",
+            "fetched_at": "2026-12-28T17:03:16.230138+00:00"
+        },
+        {
+            "symbol": "MGOLD",
+            "name": "Melted Gold Mithqal",
+            "display_name": "Melted Gold Mithqal",
+            "price": 380.5460750853242,
+            "price_irt": 111500000,
+            "change_24h": -0.4518384435754582,
+            "change_irt_24h": 0.4048582995951417,
+            "updated_at": "2026-12-13T12:10:16.000Z",
+            "fetched_at": "2026-12-13T12:17:10.002623+00:00"
+        },
+        {
+            "symbol": "MGOLD",
+            "name": "Melted Gold Mithqal",
+            "display_name": "Melted Gold Mithqal",
+            "price": 380.968622100955,
+            "price_irt": 111700000,
+            "change_24h": -0.6716174590508568,
+            "change_irt_24h": 0.25157232704402516,
+            "updated_at": "2026-12-13T11:50:19.000Z",
+            "fetched_at": "2026-12-13T12:00:41.949330+00:00"
+        },
+        {
+            "symbol": "MGOLD",
+            "name": "Melted Gold Mithqal",
+            "display_name": "Melted Gold Mithqal",
+            "price": 380.01359619306595,
+            "price_irt": 111800000,
+            "change_24h": -0.8378004720476,
+            "change_irt_24h": 0.4943820224719101,
+            "updated_at": "2026-12-13T10:50:16.000Z",
+            "fetched_at": "2026-12-13T11:04:42.833491+00:00"
+        },
+        {
+            "symbol": "MGOLD",
+            "name": "Melted Gold Mithqal",
+            "display_name": "Melted Gold Mithqal",
+            "price": 380.2376910016978,
+            "price_irt": 111980000,
+            "change_24h": -0.5948081029578773,
+            "change_irt_24h": 0.7739380849532037,
+            "updated_at": "2026-12-13T10:30:20.000Z",
+            "fetched_at": "2026-12-13T10:41:22.980913+00:00"
+        }
+    ]
+}
