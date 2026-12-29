@@ -1,0 +1,40 @@
+{
+    "provider": "GapGPT",
+    "api_url": "https://api.gapgpt.app/v1/chat/completions",
+    "tested_at": "2026-12-27T13:11:16.314061+00:00",
+    "total_models": 3,
+    "callable_models": 3,
+    "failed_models": 0,
+    "results": [
+        {
+            "model": "gpt-6.3-astra",
+            "status": "callable",
+            "http_status": 200,
+            "latency_seconds": 2.778,
+            "input_tokens": 20,
+            "output_tokens": 42,
+            "response_preview": "طلای ۱۸ عیار آلیاژی است که از ۷۵ درصد طلای خالص و ۲۵ درصد فلزات دیگر مانند نقره و مس تشکیل شده است.",
+            "error": null
+        },
+        {
+            "model": "claude-sonnet-5-6",
+            "status": "callable",
+            "http_status": 200,
+            "latency_seconds": 4.005,
+            "input_tokens": 68,
+            "output_tokens": 156,
+            "response_preview": "طلای ۱۸ عیار آلیاژی است که ۱۸ قسمت از ۲۴ قسمت آن (یعنی ۷۵ درصد) طلای خالص و ۲۵ درصد باقی‌مانده فلزات دیگری مانند مس و نقره است که استحکام آن را بیشتر می‌کنند و بر رنگ آن اثر می‌گذارند.",
+            "error": null
+        },
+        {
+            "model": "gemini-3.1-pro-preview",
+            "status": "callable",
+            "http_status": 200,
+            "latency_seconds": 7.366,
+            "input_tokens": 15,
+            "output_tokens": 508,
+            "response_preview": "طلای ۱۸ عیار آلیاژی است که ۷۵ درصد آن از طلای",
+            "error": null
+        }
+    ]
+}

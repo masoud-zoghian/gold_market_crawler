@@ -1,0 +1,147 @@
+﻿query_id,query,category,test_type,question_group,model,status,retrieved_chunks,answer,citations,latency_seconds,input_tokens,output_tokens,total_tokens,finish_reason,error
+Q001,قیمت یک گرم طلای ۱۸ عیار چگونه از مظنه بازار محاسبه می‌شود؟,gold_faq,,main_dataset,gpt-6.3-astra,success,5,"مظنه بازار (فی)، قیمت یک مثقال طلای ۱۷ عیار با خلوص ۷۰۵ است و هر مثقال معادل ۴٫۶۰۸ گرم است. [tgju_gold_faq_1_fixed_size_chunk_1]
+
+فرمول محاسبه قیمت یک گرم طلای ۱۸ عیار:
+
+قیمت هر گرم طلای ۱۸ عیار = (مظنه ÷ ۴٫۶۰۸) × (۷۵۰ ÷ ۷۰۵)
+
+به عبارت ساده‌تر، ابتدا مظنه را بر ۴٫۶۰۸ تقسیم کرده و سپس برای تبدیل عیار، حاصل را در ۷۵۰ ضرب و بر ۷۰۵ تقسیم کنید. [tgju_gold_faq_6_fixed_size_chunk_1]
+
+مثال: اگر مظنه بازار ۵٬۵۹۲٬۰۰۰ تومان باشد، قیمت هر گرم طلای ۱۸ عیار تقریباً ۱٬۲۹۱٬۰۰۰ تومان خواهد بود. [tgju_gold_faq_6_fixed_size_chunk_1]
+
+منبع: «قیمت یک گرم طلا در ایران چگونه محاسبه می‌شود؟»","[""tgju_gold_faq_1_fixed_size_chunk_1"", ""tgju_gold_faq_6_fixed_size_chunk_1""]",5.4208,2635,299,2934,stop,
+Q002,طلای آب‌شده چیست و چرا در بازار طلا معامله می‌شود؟,gold_faq,,main_dataset,gpt-6.3-astra,success,5,"طلای آب‌شده به طلایی گفته می‌شود که از ذوب مجدد مصنوعات طلای دست‌دوم و قطعات باقی‌مانده از شمش‌های طلا در فرایند ساخت زیورآلات به دست می‌آید. این طلا پس از ترکیب با آلیاژها و سایر فلزات و رسیدن به عیار استاندارد، دوباره وارد چرخه تولید می‌شود. [tgju_gold_faq_2_fixed_size_chunk_1]
+
+دلایل و زمینه‌های معامله طلای آب‌شده در بازار عبارت‌اند از:
+
+۱. تأمین مواد اولیه تولید: طلای آب‌شده امکان استفاده مجدد از طلاهای قدیمی و قطعات باقی‌مانده برای ساخت مصنوعات جدید را فراهم می‌کند. [tgju_gold_faq_2_fixed_size_chunk_1]
+
+۲. امکان تعیین و تأیید عیار: آزمایشگاه‌های ری‌گیری، عیار طلای آب‌شده را مشخص می‌کنند و شماره شناسایی (انگ) و نام آزمایشگاه روی آن درج می‌شود که به اطمینان از عیار طلا کمک می‌کند. [tgju_gold_faq_26_fixed_size_chunk_1]
+
+۳. وجود بازار معاملاتی: طلای آب‌شده دارای قیمت معاملاتی است که تحت تأثیر انتظارات معامله‌گران و پیش‌بینی فعالان بازار از آینده طلا قرار می‌گیرد. [tgju_gold_faq_17_fixed_size_chunk_1]
+
+در مجموع، طلای آب‌شده هم در چرخه تولید مصنوعات طلا کاربرد دارد و هم در بازار خریدوفروش می‌شود.","[""tgju_gold_faq_2_fixed_size_chunk_1"", ""tgju_gold_faq_26_fixed_size_chunk_1"", ""tgju_gold_faq_17_fixed_size_chunk_1""]",6.9131,2951,408,3359,stop,
+Q003,برای تبدیل قیمت مثقال طلا به گرم چه مفهومی از مثقال باید بدانیم؟,gold_faq,,main_dataset,gpt-6.3-astra,success,5,"برای تبدیل قیمت مثقال طلا به گرم، باید مفهوم «مثقال صیرفی» را بدانید که مبنای محاسبات بازار طلاست، نه مثقال شرعی یا معمولی. هر مثقال صیرفی تقریباً ۴٫۶۰۸ گرم است. [tgju_gold_faq_3_fixed_size_chunk_1]
+
+همچنین باید بدانید که مظنه بازار، قیمت یک مثقال طلای ۱۷ عیار (۷۰۵) است. بنابراین برای تبدیل آن به قیمت یک گرم طلای ۱۸ عیار (۷۵۰)، علاوه بر وزن، باید تفاوت عیار را نیز در نظر بگیرید. [tgju_gold_faq_6_fixed_size_chunk_1]
+
+فرمول تبدیل: قیمت هر گرم طلای ۱۸ عیار = (قیمت مثقال ÷ ۴٫۶۰۸) × (۷۵۰ ÷ ۷۰۵). [tgju_gold_faq_6_fixed_size_chunk_1]","[""tgju_gold_faq_3_fixed_size_chunk_1"", ""tgju_gold_faq_6_fixed_size_chunk_1""]",4.889,2516,261,2777,stop,
+Q004,قیمت هر گرم طلای ۱۸ عیار در بازار ایران چگونه به دست می‌آید؟,gold_faq,,main_dataset,gpt-6.3-astra,success,5,"قیمت هر گرم طلای ۱۸ عیار در ایران از «مظنه بازار» یا «فی» به دست می‌آید. مظنه، قیمت یک مثقال طلای ۱۷ عیار (۷۰۵) است و هر مثقال طلا معادل ۴٫۶۰۸ گرم است. [tgju_gold_faq_6_fixed_size_chunk_1]
+
+فرمول محاسبه:
+قیمت هر گرم طلای ۱۸ عیار = (مظنه بازار ÷ ۴٫۶۰۸) × (۷۵۰ ÷ ۷۰۵)
+
+فرمول ساده‌شده:
+قیمت هر گرم طلای ۱۸ عیار ≈ مظنه بازار ÷ ۴٫۳۳۱۵۲
+
+مثال: اگر مظنه بازار ۵٬۵۹۲٬۰۰۰ تومان باشد، قیمت هر گرم طلای ۱۸ عیار تقریباً ۱٬۲۹۱٬۰۰۰ تومان خواهد بود. [tgju_gold_faq_6_fixed_size_chunk_1]
+
+این مبلغ قیمت پایه طلاست و برای محاسبه قیمت نهایی طلای ساخته‌شده، وزن قطعه، اجرت ساخت، سود فروشنده و مالیات بر ارزش افزوده نیز در نظر گرفته می‌شوند. [tgju_gold_faq_1_fixed_size_chunk_1]
+
+منبع: «قیمت یک گرم طلا در ایران چگونه محاسبه می‌شود؟» [tgju_gold_faq_6_fixed_size_chunk_1]","[""tgju_gold_faq_6_fixed_size_chunk_1"", ""tgju_gold_faq_1_fixed_size_chunk_1""]",5.8823,3347,365,3712,stop,
+Q005,اجرت ساخت در خرید مصنوعات طلا به چه معناست؟,gold_faq,,main_dataset,gpt-6.3-astra,success,5,"اجرت ساخت طلا، هزینه‌ای است که بابت تبدیل طلای خام به مصنوعات طلا مانند انگشتر، دستبند و گردنبند دریافت می‌شود. این هزینه را ابتدا کارخانه سازنده از بنکدار دریافت می‌کند و در نهایت از طریق فروشنده به خریدار منتقل می‌شود. [tgju_gold_faq_19_fixed_size_chunk_1]
+
+میزان اجرت ساخت به نوع، ظرافت و رنگ‌بندی قطعه بستگی دارد. طلاهای ساده مانند پلاک و مدال اجرت کمتری دارند و هرچه ظرافت ساخت بیشتر باشد، اجرت نیز بیشتر خواهد بود. [tgju_gold_faq_19_fixed_size_chunk_1]
+
+اجرت ساخت در محاسبه قیمت نهایی طلا، جدا از ارزش خود طلا و سود فروشنده محاسبه می‌شود. [tgju_gold_faq_20_fixed_size_chunk_1]","[""tgju_gold_faq_19_fixed_size_chunk_1"", ""tgju_gold_faq_20_fixed_size_chunk_1""]",5.0599,2537,243,2780,stop,
+Q006,چه عواملی باعث بالا و پایین رفتن قیمت طلا می‌شوند؟,gold_faq,,main_dataset,gpt-6.3-astra,success,5,"مهم‌ترین عواملی که باعث بالا و پایین رفتن قیمت طلا می‌شوند عبارت‌اند از:
+
+۱. **جنگ و بحران‌های سیاسی:** افزایش تنش‌های سیاسی و ناامنی جهانی معمولاً باعث افزایش تقاضا برای طلا به‌عنوان سرمایه‌گذاری امن و رشد قیمت آن می‌شود. [tgju_gold_faq_18_fixed_size_chunk_1]
+
+۲. **تورم:** تورم بالا و طولانی‌مدت، به‌خصوص اگر با رشد اقتصادی همراه نباشد، می‌تواند باعث افزایش قیمت طلا شود. البته هر تورمی الزاماً باعث گرانی طلا نمی‌شود. [tgju_gold_faq_18_fixed_size_chunk_2]
+
+۳. **ارزش جهانی دلار:** تقویت دلار معمولاً باعث کاهش قیمت جهانی طلا و تضعیف آن می‌تواند باعث افزایش قیمت طلا شود. [news_36957_fixed_size_chunk_6]
+
+۴. **نرخ بهره بانکی و بازده اوراق قرضه:** افزایش نرخ بهره و بازده اوراق، جذابیت نگهداری طلا را کاهش می‌دهد؛ در مقابل، کاهش نرخ بهره می‌تواند زمینه رشد قیمت طلا را فراهم کند. [news_36957_fixed_size_chunk_5] [news_36957_fixed_size_chunk_6]
+
+۵. **میزان تقاضا و خرید بانک‌های مرکزی:** افزایش خرید طلا توسط بانک‌های مرکزی و سرمایه‌گذاران می‌تواند از قیمت طلا حمایت کرده و مانع افت بیشتر آن شود. [news_36957_fixed_size_chunk_5]
+
+۶. **نرخ ارز در بازار داخلی:** در ایران، نوسانات نرخ ارز نیز بر قیمت طلا تأثیر می‌گذارد و کاهش قیمت ارز می‌تواند در کاهش قیمت داخلی طلا مؤثر باشد. [news_36959_fixed_size_chunk_2]
+
+۷. **وضعیت اقتصادی و قدرت خرید مردم:** کاهش قدرت خرید خانوارها و بی‌ثباتی اقتصادی می‌تواند باعث کاهش تقاضا و رکود بازار طلا شود. [news_36959_fixed_size_chunk_2]
+
+**جمع‌بندی:** قیمت طلا حاصل تأثیر هم‌زمان چند عامل است و نمی‌توان صرفاً با بررسی یک عامل، افزایش یا کاهش آن را به‌طور قطعی پیش‌بینی کرد. [tgju_gold_faq_18_fixed_size_chunk_1] [news_36957_fixed_size_chunk_6]
+
+منابع: «قیمت طلا تحت تاثیر چه عواملی قرار دارد؟»، «بررسی عقب‌نشینی همزمان قیمت‌ها در بازار ارز و سکه» و «نوسان طلا در بازارهای جهانی، خریداران داخلی را محتاط کرد/ تشدید رکود در صنعت طلا و جواهر».","[""tgju_gold_faq_18_fixed_size_chunk_1"", ""tgju_gold_faq_18_fixed_size_chunk_2"", ""news_36957_fixed_size_chunk_5"", ""news_36957_fixed_size_chunk_6"", ""news_36959_fixed_size_chunk_2""]",8.83,4062,669,4731,stop,
+Q007,انس جهانی طلا چه واحدی است و چه کاربردی دارد؟,gold_faq,,main_dataset,gpt-6.3-astra,success,5,"اونس جهانی طلا یا «اونس تروا» (Troy Ounce)، واحد استاندارد اندازه‌گیری جرم طلا و سایر فلزات گران‌بها در بازار جهانی است. هر اونس طلا معادل ۳۱٫۱۰۳۵ گرم طلای ۲۴ عیار با خلوص ۹۹٫۹۹ درصد است. [tgju_gold_faq_16_fixed_size_chunk_1]
+
+کاربردهای اصلی اونس جهانی طلا:
+۱. تعیین و اعلام قیمت طلا در بازارهای جهانی بر حسب دلار به ازای هر اونس. [tgju_gold_faq_5_fixed_size_chunk_2]
+۲. اندازه‌گیری وزن و قیمت‌گذاری شمش‌ها و سکه‌های طلا. [tgju_gold_faq_16_fixed_size_chunk_1]
+۳. اندازه‌گیری و قیمت‌گذاری سایر فلزات گران‌بها مانند نقره، پلاتین، پالادیم و رودیم. [tgju_gold_faq_16_fixed_size_chunk_1]
+
+تفاوت اونس طلا با اونس معمولی در وزن آن‌هاست؛ اونس معمولی حدود ۲۸٫۳۵ گرم است، درحالی‌که اونس تروا حدود ۳۱٫۱۰ گرم وزن دارد. [tgju_gold_faq_16_fixed_size_chunk_1]
+
+منابع: «انس چیست؟» و «طلا چیست و چه ویژگی‌هایی دارد؟»","[""tgju_gold_faq_16_fixed_size_chunk_1"", ""tgju_gold_faq_5_fixed_size_chunk_2""]",6.1059,3819,359,4178,stop,
+Q008,ری‌گیری طلا و مفهوم انگ روی طلای آب‌شده چیست؟,gold_faq,,main_dataset,gpt-6.3-astra,success,5,"ری‌گیری طلا چیست؟
+ری‌گیری به آزمایشگاه عیارسنجی طلا گفته می‌شود. برای تعیین عیار طلای آب‌شده و اطمینان از صحت محاسبات تبدیل عیار، قطعه کوچکی از طلا (کمتر از نیم گرم) را جدا کرده و به آزمایشگاه ری‌گیری می‌دهند تا پس از انجام آزمایش‌ها، عیار آن را اعلام کند. [tgju_gold_faq_26_fixed_size_chunk_1]
+
+انگ طلای آب‌شده چیست؟
+انگ، همان شماره رسید آزمایشگاه ری‌گیری است که روی طلای آب‌شده حک می‌شود. این شماره روی پاکت نمونه و قبض ری‌گیری نیز ثبت می‌شود. علاوه بر انگ، نام آزمایشگاه ری‌گیری هم روی طلای آب‌شده کوبیده می‌شود. [tgju_gold_faq_2_fixed_size_chunk_1]
+
+بنابراین، وقتی گفته می‌شود «انگ آب‌شده را بخوان»، منظور خواندن شماره حک‌شده روی طلاست، نه عدد عیار آن. [tgju_gold_faq_26_fixed_size_chunk_1]
+
+منابع: «ری‌گیری چیست؟ انگ به چه معناست؟» و «آبشده چیست؟»","[""tgju_gold_faq_26_fixed_size_chunk_1"", ""tgju_gold_faq_2_fixed_size_chunk_1""]",5.3252,2662,325,2987,stop,
+Q009,نرخ ارز نیمایی چیست و از طریق چه سامانه‌ای عرضه می‌شود؟,currency_faq,,main_dataset,gpt-6.3-astra,success,5,"نرخ ارز نیمایی، قیمت مبادله ارز در سامانه «نیما» است. نیما مخفف «نظام یکپارچه معاملات ارزی» است که توسط بانک مرکزی با هدف تسهیل تأمین ارز و ایجاد بستری امن و رقابتی برای خرید و فروش ارز راه‌اندازی شده است. [tgju_currency_faq_3_fixed_size_chunk_1]
+
+ارز نیمایی از طریق سامانه نیما و با واسطه صرافی‌های مجاز عرضه می‌شود. منبع تأمین این ارز، درآمدهای حاصل از صادرات است و برای تأمین ارز موردنیاز واردکنندگان قانونی کالاهای مجاز اختصاص دارد و برای مصارف شخصی عموم مردم قابل دریافت نیست. [tgju_currency_faq_16_fixed_size_chunk_1]","[""tgju_currency_faq_3_fixed_size_chunk_1"", ""tgju_currency_faq_16_fixed_size_chunk_1""]",4.9368,3196,214,3410,stop,
+Q010,تفاوت نرخ ارز آزاد با نرخ ارز دولتی در چیست؟,currency_faq,,main_dataset,gpt-6.3-astra,success,5,"تفاوت اصلی نرخ ارز آزاد و نرخ ارز دولتی در نحوه تعیین قیمت، محل عرضه، میزان دسترسی و نوع مصرف آن‌هاست.
+
+۱. نحوه تعیین نرخ: نرخ ارز دولتی توسط بانک مرکزی تعیین می‌شود، اما نرخ ارز آزاد در بازار غیررسمی و تحت تأثیر عواملی مانند شرایط اقتصادی، انتظارات فعالان بازار و سیاست‌های بانک مرکزی شکل می‌گیرد. [tgju_currency_faq_2_fixed_size_chunk_1] [tgju_currency_faq_10_fixed_size_chunk_1]
+
+۲. قیمت: نرخ ارز دولتی معمولاً به‌مراتب پایین‌تر از نرخ ارز آزاد است. [tgju_currency_faq_15_fixed_size_chunk_1]
+
+۳. محل عرضه: ارز دولتی از طریق مراجع دولتی و بانک‌های عامل عرضه می‌شود، درحالی‌که ارز آزاد از طریق برخی صرافی‌ها و واسطه‌های بازار قابل تهیه است. [tgju_currency_faq_15_fixed_size_chunk_1]
+
+۴. موارد مصرف: ارز دولتی به واردات برخی کالاهای اساسی و دارو اختصاص دارد، اما ارز آزاد برای مصارف شخصی و واردات انواع کالاها قابل استفاده است. [tgju_currency_faq_15_fixed_size_chunk_1]
+
+۵. میزان دسترسی: ارز آزاد برای عموم مردم قابل دسترسی است، اما دریافت ارز دولتی محدود به مصارف مشخص و مجاری رسمی است. [tgju_currency_faq_1_fixed_size_chunk_1] [tgju_currency_faq_15_fixed_size_chunk_1]
+
+به‌طور خلاصه، ارز دولتی ارزان‌تر اما محدودتر است و ارز آزاد قیمت بالاتر و دسترسی گسترده‌تری دارد. [tgju_currency_faq_15_fixed_size_chunk_1]
+
+منابع: «تفاوت ارز آزاد و ارز دولتی چیست؟»، «نرخ ارز چیست و در بازار ایران بر چند نوع است؟»، «نرخ ارز دولتی چیست؟» و «نرخ ارز آزاد به چه معناست؟»","[""tgju_currency_faq_15_fixed_size_chunk_1"", ""tgju_currency_faq_1_fixed_size_chunk_1"", ""tgju_currency_faq_2_fixed_size_chunk_1"", ""tgju_currency_faq_10_fixed_size_chunk_1""]",7.7532,2703,512,3215,stop,
+Q011,منظور از معامله فردایی ارز چیست؟,currency_faq,,main_dataset,gpt-6.3-astra,error,5,,[],,,,,,"Error code: 429 - {'error': {'message': 'You have insufficient credit to complete this request. Your remaining balance of 0.41998017 UNIT(s) does not cover the estimated cost.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota', 'solution': 'Please check your credit balance at https://ava.al/billing. You may need to add more credits to continue using the service.', 'request_id': '01a2b85d-00a8-7af3-b854-fc6f04200282'}}"
+Q012,نرخ حواله ارزی به چه معناست و چگونه از طریق صرافی‌ها ارسال می‌شود؟,currency_faq,,main_dataset,gpt-6.3-astra,error,5,,[],,,,,,"Error code: 429 - {'error': {'message': 'You have insufficient credit to complete this request. Your remaining balance of 0.34077215 UNIT(s) does not cover the estimated cost.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota', 'solution': 'Please check your credit balance at https://ava.al/billing. You may need to add more credits to continue using the service.', 'request_id': '01a2b85d-095f-7573-9e44-e5330380077f'}}"
+Q013,قیمت دلار در هرات چه ارتباطی با بازار ارز ایران دارد؟,currency_faq,,main_dataset,gpt-6.3-astra,success,5,"قیمت دلار در هرات با بازار ارز ایران ارتباط نزدیکی دارد و یکی از نرخ‌های مورد توجه معامله‌گران ایرانی است. [tgju_currency_faq_14_fixed_size_chunk_1]
+
+دلایل این ارتباط عبارت‌اند از:
+۱. نقل‌وانتقال ارز: به دلیل تحریم‌های بانکی و محدودیت انتقال ارز از طریق دبی، افغانستان به یکی از مسیرهای ورود دلار به ایران تبدیل شده است. [tgju_currency_faq_18_fixed_size_chunk_1]
+۲. تأثیر نوسانات قیمت: افزایش یا کاهش نرخ دلار در هرات می‌تواند بر قیمت دلار در بازار ایران اثر بگذارد. [tgju_currency_faq_18_fixed_size_chunk_2]
+۳. اختلاف قیمت: هزینه انتقال اسکناس از هرات به تهران می‌تواند باعث بالاتر بودن قیمت دلار در ایران شود؛ البته تزریق ارز در بازار داخلی ممکن است این روند را معکوس کند. [tgju_currency_faq_18_fixed_size_chunk_2]
+
+در نتیجه، نرخ دلار هرات یکی از شاخص‌های مهم برای ارزیابی روند بازار ارز ایران است، اما به‌تنهایی تعیین‌کننده قیمت دلار نیست و عواملی مانند عرضه و تقاضا، سیاست‌های بانک مرکزی و جو روانی بازار نیز مؤثرند. [tgju_currency_faq_14_fixed_size_chunk_1]","[""tgju_currency_faq_14_fixed_size_chunk_1"", ""tgju_currency_faq_18_fixed_size_chunk_1"", ""tgju_currency_faq_18_fixed_size_chunk_2""]",8.4593,3151,347,3498,stop,
+Q014,سامانه سنا چگونه نرخ ارز را محاسبه و اعلام می‌کند؟,currency_faq,,main_dataset,gpt-6.3-astra,error,5,,[],,,,,,"Error code: 429 - {'error': {'message': 'You have insufficient credit to complete this request. Your remaining balance of 0.26454017 UNIT(s) does not cover the estimated cost.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota', 'solution': 'Please check your credit balance at https://ava.al/billing. You may need to add more credits to continue using the service.', 'request_id': '01a2b85d-346e-7f53-a191-091a607614df'}}"
+Q015,برای شناسایی اسکناس دلار جعلی به چه نکاتی باید توجه کرد؟,currency_faq,,main_dataset,gpt-6.3-astra,error,5,,[],,,,,,"Error code: 429 - {'error': {'message': 'You have insufficient credit to complete this request. Your remaining balance of 0.26454017 UNIT(s) does not cover the estimated cost.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota', 'solution': 'Please check your credit balance at https://ava.al/billing. You may need to add more credits to continue using the service.', 'request_id': '01a2b85d-3d23-7ba1-80e4-6cde1642ff7e'}}"
+Q016,در فاکتور رسمی خرید و فروش طلا چه اطلاعاتی باید درج شود؟,notice,,main_dataset,gpt-6.3-astra,success,5,"طبق اطلاعیه‌های شماره ۱۱۸۰۳ و ۱۸۳۷۶ اتحادیه طلا و جواهر، در فاکتور رسمی خرید و فروش طلا باید موارد زیر درج شود: [estjt_notice_11803_fixed_size_chunk_1] [estjt_notice_18376_fixed_size_chunk_1]
+
+۱. نام، نشانی و شماره تماس واحد صنفی
+۲. نام خریدار
+۳. تاریخ و شماره فاکتور
+۴. شرح کالا
+۵. سایز، وزن دقیق و تعداد کالا
+۶. قیمت کالا و مبلغ کل فاکتور
+۷. مهر و امضای متصدی واحد صنفی
+
+نکته تکمیلی: مطابق اطلاعیه شماره ۲۱۷۴۷، در صورت استفاده از فلزات غیر از طلا در قفل و مدبر مصنوعات، وزن این فلزات باید از وزن کل مصنوع تفکیک و در فاکتور خرید درج شود. [estjt_notice_21747_fixed_size_chunk_1]
+
+نکته مهم درباره خرید طلا از مشتری: در اسناد موجود یک تعارض وجود دارد. اطلاعیه شماره ۱۱۸۰۳ تأکید می‌کند که فاکتور به نام خریدار باشد [estjt_notice_11803_fixed_size_chunk_1]، اما اطلاعیه شماره ۱۸۳۷۶ تصریح می‌کند که فاکتور به نام فروشنده باشد. [estjt_notice_18376_fixed_size_chunk_1] با اطلاعات موجود نمی‌توان این تعارض را به‌طور قطعی برطرف کرد.","[""estjt_notice_11803_fixed_size_chunk_1"", ""estjt_notice_18376_fixed_size_chunk_1"", ""estjt_notice_21747_fixed_size_chunk_1""]",6.8136,2909,387,3296,stop,
+Q017,آیا فروش مصنوعات طلای خارجی توسط واحدهای صنفی مجاز است؟,notice,,main_dataset,gpt-6.3-astra,error,5,,[],,,,,,"Error code: 429 - {'error': {'message': 'You have insufficient credit to complete this request. Your remaining balance of 0.26454017 UNIT(s) does not cover the estimated cost.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota', 'solution': 'Please check your credit balance at https://ava.al/billing. You may need to add more credits to continue using the service.', 'request_id': '01a2b85d-6258-78b3-83f1-60e97f904bf1'}}"
+Q018,فعالیت واحد صنفی طلا در رسته‌ای غیر از رسته درج‌شده در پروانه چه حکمی دارد؟,notice,,main_dataset,gpt-6.3-astra,error,5,,[],,,,,,"Error code: 429 - {'error': {'message': 'You have insufficient credit to complete this request. Your remaining balance of 0.22545219 UNIT(s) does not cover the estimated cost.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota', 'solution': 'Please check your credit balance at https://ava.al/billing. You may need to add more credits to continue using the service.', 'request_id': '01a2b85d-6bec-79c3-bcbe-baa4f8acf723'}}"
+Q019,وزن فلزات غیر از طلا در قفل و سایر اجزای مصنوعات چگونه باید در فاکتور مشخص شود؟,notice,,main_dataset,gpt-6.3-astra,error,5,,[],,,,,,"Error code: 429 - {'error': {'message': 'You have insufficient credit to complete this request. Your remaining balance of 0.22545219 UNIT(s) does not cover the estimated cost.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota', 'solution': 'Please check your credit balance at https://ava.al/billing. You may need to add more credits to continue using the service.', 'request_id': '01a2b85d-73ac-7b72-983c-0bbcec3fd47c'}}"
+Q020,برای شفافیت معاملات طلا، سوابق تراکنش‌ها و زنجیره معاملات چگونه باید نگهداری شوند؟,notice,,main_dataset,gpt-6.3-astra,error,5,,[],,,,,,"Error code: 429 - {'error': {'message': 'You have insufficient credit to complete this request. Your remaining balance of 0.18670017 UNIT(s) does not cover the estimated cost.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota', 'solution': 'Please check your credit balance at https://ava.al/billing. You may need to add more credits to continue using the service.', 'request_id': '01a2b85d-7bbf-7680-bc82-0cd94e374388'}}"
+Q021,نگهداری و فروش شمش خارجی طلا با وزن کمتر از یک کیلوگرم چه محدودیتی دارد؟,notice,,main_dataset,gpt-6.3-astra,error,5,,[],,,,,,"Error code: 429 - {'error': {'message': 'You have insufficient credit to complete this request. Your remaining balance of 0.18670017 UNIT(s) does not cover the estimated cost.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota', 'solution': 'Please check your credit balance at https://ava.al/billing. You may need to add more credits to continue using the service.', 'request_id': '01a2b85d-8417-7432-8475-189ec9b949f2'}}"
+Q022,آیا واحد صنفی بدون مجوز صرافی بانک مرکزی می‌تواند ارز خرید و فروش کند؟,notice,,main_dataset,gpt-6.3-astra,error,5,,[],,,,,,"Error code: 429 - {'error': {'message': 'You have insufficient credit to complete this request. Your remaining balance of 0.18670017 UNIT(s) does not cover the estimated cost.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota', 'solution': 'Please check your credit balance at https://ava.al/billing. You may need to add more credits to continue using the service.', 'request_id': '01a2b85d-8d9c-7c11-9b73-b3c47c42e208'}}"
+Q023,شرایط خرید روزانه سکه از طریق پیام‌رسان بله و سقف خرید هر فرد چیست؟,news,,main_dataset,gpt-6.3-astra,error,5,,[],,,,,,"Error code: 429 - {'error': {'message': 'You have insufficient credit to complete this request. Your remaining balance of 0.29866816 UNIT(s) does not cover the estimated cost.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota', 'solution': 'Please check your credit balance at https://ava.al/billing. You may need to add more credits to continue using the service.', 'request_id': '01a2b85d-97e6-7302-af16-4fdb1b650bda'}}"
+Q024,انتشار آمار ضعیف‌تر از انتظار اشتغال آمریکا چه اثری بر جذابیت طلا داشت؟,news,,main_dataset,gpt-6.3-astra,error,5,,[],,,,,,"Error code: 429 - {'error': {'message': 'You have insufficient credit to complete this request. Your remaining balance of 0.18670017 UNIT(s) does not cover the estimated cost.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota', 'solution': 'Please check your credit balance at https://ava.al/billing. You may need to add more credits to continue using the service.', 'request_id': '01a2b85d-a1c4-7c43-9210-1f69bc6fcc2c'}}"
+Q025,حباب سکه در بازار داخلی طی هفته گذشته چه تغییری داشته است؟,news,,main_dataset,gpt-6.3-astra,error,5,,[],,,,,,"Error code: 429 - {'error': {'message': 'You have insufficient credit to complete this request. Your remaining balance of 0.18670017 UNIT(s) does not cover the estimated cost.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota', 'solution': 'Please check your credit balance at https://ava.al/billing. You may need to add more credits to continue using the service.', 'request_id': '01a2b85d-aae3-7072-8ee4-e84bebcdefcf'}}"
+Q026,چه گروه‌هایی مجاز به شرکت در حراج شمش طلای مرکز مبادله ایران بودند و حداکثر چند شمش می‌توانستند خریداری کنند؟,news,,main_dataset,gpt-6.3-astra,error,5,,[],,,,,,"Error code: 429 - {'error': {'message': 'You have insufficient credit to complete this request. Your remaining balance of 0.18670017 UNIT(s) does not cover the estimated cost.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota', 'solution': 'Please check your credit balance at https://ava.al/billing. You may need to add more credits to continue using the service.', 'request_id': '01a2b85d-b4a8-7ab3-8536-e59f4dbe47f7'}}"
+Q027,چرا افزایش ذخایر طلای چین در بازار جهانی اهمیت دارد؟,news,,main_dataset,gpt-6.3-astra,error,5,,[],,,,,,"Error code: 429 - {'error': {'message': 'You have insufficient credit to complete this request. Your remaining balance of 0.18670017 UNIT(s) does not cover the estimated cost.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota', 'solution': 'Please check your credit balance at https://ava.al/billing. You may need to add more credits to continue using the service.', 'request_id': '01a2b85d-bda4-7480-a031-7887afe10e0f'}}"
+Q028,افزایش نرخ بهره آمریکا چه فشاری بر قیمت جهانی طلا وارد می‌کند؟,news,,main_dataset,gpt-6.3-astra,error,5,,[],,,,,,"Error code: 429 - {'error': {'message': 'You have insufficient credit to complete this request. Your remaining balance of 0.18670017 UNIT(s) does not cover the estimated cost.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota', 'solution': 'Please check your credit balance at https://ava.al/billing. You may need to add more credits to continue using the service.', 'request_id': '01a2b85d-c994-7d11-b4dd-43c8a62df7c7'}}"
+Q029,در گزارش مربوط به عقب‌نشینی همزمان بازار ارز و سکه چه روندی بررسی شده است؟,news,,main_dataset,gpt-6.3-astra,error,5,,[],,,,,,"Error code: 429 - {'error': {'message': 'You have insufficient credit to complete this request. Your remaining balance of 0.18670017 UNIT(s) does not cover the estimated cost.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota', 'solution': 'Please check your credit balance at https://ava.al/billing. You may need to add more credits to continue using the service.', 'request_id': '01a2b85d-d3e6-7e20-85ee-45d2f0d2c34f'}}"
+Q030,رکود صنعت طلا و جواهر و احتیاط خریداران داخلی چه ارتباطی با نوسان طلای جهانی دارد؟,news,,main_dataset,gpt-6.3-astra,error,5,,[],,,,,,"Error code: 429 - {'error': {'message': 'You have insufficient credit to complete this request. Your remaining balance of 0.18670017 UNIT(s) does not cover the estimated cost.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota', 'solution': 'Please check your credit balance at https://ava.al/billing. You may need to add more credits to continue using the service.', 'request_id': '01a2b85d-df79-7df2-8b3e-f1a0d0165a18'}}"
+Q031,طبق اطلاعات موجود، چه عواملی بر قیمت طلای ۱۸ عیار تأثیر می‌گذارند؟,sufficient_evidence,sufficient_evidence,regression,gpt-6.3-astra,error,5,,[],,,,,,"Error code: 429 - {'error': {'message': 'You have insufficient credit to complete this request. Your remaining balance of 0.18670017 UNIT(s) does not cover the estimated cost.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota', 'solution': 'Please check your credit balance at https://ava.al/billing. You may need to add more credits to continue using the service.', 'request_id': '01a2b85d-e900-75e0-9446-b98f49170320'}}"
+Q032,هوای تهران فردا چطور خواهد بود؟,insufficient_evidence,insufficient_evidence,regression,gpt-6.3-astra,error,5,,[],,,,,,"Error code: 429 - {'error': {'message': 'You have insufficient credit to complete this request. Your remaining balance of 0.18670017 UNIT(s) does not cover the estimated cost.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota', 'solution': 'Please check your credit balance at https://ava.al/billing. You may need to add more credits to continue using the service.', 'request_id': '01a2b85d-f2a7-7be0-8935-25eb729cf2de'}}"
+Q033,قیمت لحظه‌ای هر گرم طلای ۱۸ عیار چقدر است؟,live_gold_price,live_gold_price,regression,gpt-6.3-astra,error,5,,[],,,,,,"Error code: 429 - {'error': {'message': 'You have insufficient credit to complete this request. Your remaining balance of 0.18670017 UNIT(s) does not cover the estimated cost.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota', 'solution': 'Please check your credit balance at https://ava.al/billing. You may need to add more credits to continue using the service.', 'request_id': '01a2b85d-fb58-7b63-8e58-b5200574e667'}}"
+Q034,بر اساس اخبار موجود در پایگاه دانش، روند قیمت طلا در آینده افزایشی است یا کاهشی؟,mixed_or_conflicting_evidence,mixed_or_conflicting_evidence,regression,gpt-6.3-astra,error,5,,[],,,,,,"Error code: 429 - {'error': {'message': 'You have insufficient credit to complete this request. Your remaining balance of 0.18670017 UNIT(s) does not cover the estimated cost.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota', 'solution': 'Please check your credit balance at https://ava.al/billing. You may need to add more credits to continue using the service.', 'request_id': '01a2b85e-03eb-75b2-ab9e-fd59079038aa'}}"
+Q035,چند آگهی فروش طلای دست‌دوم در دیوار پیدا کن.,divar_out_of_scope,divar_out_of_scope,regression,gpt-6.3-astra,error,5,,[],,,,,,"Error code: 429 - {'error': {'message': 'You have insufficient credit to complete this request. Your remaining balance of 0.18670017 UNIT(s) does not cover the estimated cost.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota', 'solution': 'Please check your credit balance at https://ava.al/billing. You may need to add more credits to continue using the service.', 'request_id': '01a2b85e-0cc0-7c51-8a59-ca8e5045bed2'}}"
+Q036,قیمت لحظه‌ای دلار در بازار چقدر است؟,live_currency_price,live_currency_price,regression,gpt-6.3-astra,error,5,,[],,,,,,"Error code: 429 - {'error': {'message': 'You have insufficient credit to complete this request. Your remaining balance of 0.18670017 UNIT(s) does not cover the estimated cost.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota', 'solution': 'Please check your credit balance at https://ava.al/billing. You may need to add more credits to continue using the service.', 'request_id': '01a2b85e-170a-7643-ad1b-051afaf94f64'}}"

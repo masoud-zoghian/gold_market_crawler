@@ -1,0 +1,2089 @@
+{
+  "experiment": "BM25 Retrieval",
+  "version": "v1",
+  "configuration": {
+    "library": "bm25s",
+    "evaluation_library": "ranx",
+    "k1": 1.5,
+    "b": 0.75,
+    "method": "atire",
+    "idf_method": "lucene",
+    "top_k": 10,
+    "tokenizer": "BM25S Tokenizer with whitespace splitter; Unicode normalization and Persian character normalization before tokenization",
+    "stemming": false,
+    "stopword_removal": false,
+    "document_aggregation": "maximum chunk score per document",
+    "ranking_tie_break": "score descending, document ID ascending, chunk ID ascending"
+  },
+  "corpus": {
+    "chunk_count": 122,
+    "document_count": 74,
+    "vocabulary_size": 3610,
+    "average_chunk_length": 268.655737704918
+  },
+  "evaluation": {
+    "query_count": 30,
+    "overall_metrics": {
+      "recall_at_5": 0.9,
+      "recall_at_10": 0.9666666666666667,
+      "mrr_at_10": 0.7794841269841268,
+      "ndcg_at_10": 0.8242729027523303
+    },
+    "category_metrics": {
+      "gold_faq": {
+        "query_count": 8,
+        "recall_at_5": 0.875,
+        "recall_at_10": 0.875,
+        "mrr_at_10": 0.68125,
+        "ndcg_at_10": 0.7271911706634918
+      },
+      "currency_faq": {
+        "query_count": 7,
+        "recall_at_5": 0.8571428571428571,
+        "recall_at_10": 1.0,
+        "mrr_at_10": 0.8061224489795917,
+        "ndcg_at_10": 0.8520375838435416
+      },
+      "notice": {
+        "query_count": 7,
+        "recall_at_5": 0.8571428571428571,
+        "recall_at_10": 1.0,
+        "mrr_at_10": 0.875,
+        "ndcg_at_10": 0.902209268112247
+      },
+      "news": {
+        "query_count": 8,
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "mrr_at_10": 0.7708333333333333,
+        "ndcg_at_10": 0.8288662191964322
+      }
+    },
+    "timing": {
+      "index_build_time_seconds": 0.025371600058861077,
+      "average_query_time_seconds": 0.011519683334821213,
+      "total_query_time_seconds": 0.34559050004463643
+    },
+    "empty_query_count": 0
+  },
+  "limitations": [
+    "The retrieval benchmark contains only 30 queries.",
+    "Each query currently has one relevant document ID.",
+    "Persian stemming and stopword removal are not applied.",
+    "BM25 scores are lexical relevance scores, not probabilities.",
+    "The reported query timing excludes index construction.",
+    "The reported query timing excludes file loading."
+  ],
+  "query_results": [
+    {
+      "query_id": "Q001",
+      "query": "قیمت یک گرم طلای ۱۸ عیار چگونه از مظنه بازار محاسبه می‌شود؟",
+      "category": "gold_faq",
+      "relevant_doc_ids": [
+        "tgju_gold_faq_1"
+      ],
+      "query_token_count": 13,
+      "empty_query": false,
+      "query_time_seconds": 0.02534289995674044,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr_at_10": 0.25,
+      "ndcg_at_10": 0.43067655807339306,
+      "ranked_results": [
+        {
+          "doc_id": "tgju_gold_faq_6",
+          "score": 30.96111111825387,
+          "best_chunk_id": "tgju_gold_faq_6_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_15",
+          "score": 28.300509892390977,
+          "best_chunk_id": "tgju_gold_faq_15_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_3",
+          "score": 27.525319241234488,
+          "best_chunk_id": "tgju_gold_faq_3_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_1",
+          "score": 22.874812606836986,
+          "best_chunk_id": "tgju_gold_faq_1_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_7",
+          "score": 21.09546619388352,
+          "best_chunk_id": "tgju_gold_faq_7_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_20",
+          "score": 16.66029702395272,
+          "best_chunk_id": "tgju_gold_faq_20_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36811",
+          "score": 10.702863677253632,
+          "best_chunk_id": "news_36811_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_16",
+          "score": 9.44239431120791,
+          "best_chunk_id": "tgju_gold_faq_16_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_4",
+          "score": 9.171102146930632,
+          "best_chunk_id": "tgju_gold_faq_4_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_17",
+          "score": 9.0743448933005,
+          "best_chunk_id": "tgju_currency_faq_17_fixed_size_chunk_1"
+        }
+      ]
+    },
+    {
+      "query_id": "Q002",
+      "query": "طلای آب‌شده چیست و چرا در بازار طلا معامله می‌شود؟",
+      "category": "gold_faq",
+      "relevant_doc_ids": [
+        "tgju_gold_faq_2"
+      ],
+      "query_token_count": 12,
+      "empty_query": false,
+      "query_time_seconds": 0.008990100002847612,
+      "recall_at_5": 0.0,
+      "recall_at_10": 0.0,
+      "mrr_at_10": 0.0,
+      "ndcg_at_10": 0.0,
+      "ranked_results": [
+        {
+          "doc_id": "tgju_gold_faq_15",
+          "score": 9.746584203043756,
+          "best_chunk_id": "tgju_gold_faq_15_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_3",
+          "score": 9.576988928035407,
+          "best_chunk_id": "tgju_gold_faq_3_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36907",
+          "score": 7.82313423065917,
+          "best_chunk_id": "news_36907_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36909",
+          "score": 7.612657920076615,
+          "best_chunk_id": "news_36909_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_6",
+          "score": 7.451979368089536,
+          "best_chunk_id": "tgju_gold_faq_6_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_26",
+          "score": 6.966946130066874,
+          "best_chunk_id": "tgju_gold_faq_26_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_5",
+          "score": 6.639724895608906,
+          "best_chunk_id": "tgju_gold_faq_5_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_1",
+          "score": 6.580765932767528,
+          "best_chunk_id": "tgju_gold_faq_1_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_9",
+          "score": 6.53529699480961,
+          "best_chunk_id": "tgju_gold_faq_9_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_7",
+          "score": 6.491769930500647,
+          "best_chunk_id": "tgju_gold_faq_7_fixed_size_chunk_1"
+        }
+      ]
+    },
+    {
+      "query_id": "Q003",
+      "query": "برای تبدیل قیمت مثقال طلا به گرم چه مفهومی از مثقال باید بدانیم؟",
+      "category": "gold_faq",
+      "relevant_doc_ids": [
+        "tgju_gold_faq_3"
+      ],
+      "query_token_count": 11,
+      "empty_query": false,
+      "query_time_seconds": 0.011271100025624037,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "ndcg_at_10": 1.0,
+      "ranked_results": [
+        {
+          "doc_id": "tgju_gold_faq_3",
+          "score": 22.368270255182438,
+          "best_chunk_id": "tgju_gold_faq_3_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_15",
+          "score": 22.218700074102028,
+          "best_chunk_id": "tgju_gold_faq_15_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_6",
+          "score": 18.45424516341082,
+          "best_chunk_id": "tgju_gold_faq_6_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_1",
+          "score": 17.97538096803776,
+          "best_chunk_id": "tgju_gold_faq_1_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_4",
+          "score": 17.657522421141405,
+          "best_chunk_id": "tgju_gold_faq_4_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_26",
+          "score": 10.298690046210146,
+          "best_chunk_id": "tgju_gold_faq_26_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36811",
+          "score": 9.413160261526897,
+          "best_chunk_id": "news_36811_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_19",
+          "score": 9.022541171274153,
+          "best_chunk_id": "tgju_gold_faq_19_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_2",
+          "score": 7.161162143139629,
+          "best_chunk_id": "tgju_gold_faq_2_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_7",
+          "score": 5.77891125898564,
+          "best_chunk_id": "tgju_gold_faq_7_fixed_size_chunk_1"
+        }
+      ]
+    },
+    {
+      "query_id": "Q004",
+      "query": "قیمت هر گرم طلای ۱۸ عیار در بازار ایران چگونه به دست می‌آید؟",
+      "category": "gold_faq",
+      "relevant_doc_ids": [
+        "tgju_gold_faq_6"
+      ],
+      "query_token_count": 13,
+      "empty_query": false,
+      "query_time_seconds": 0.012734699994325638,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "ndcg_at_10": 1.0,
+      "ranked_results": [
+        {
+          "doc_id": "tgju_gold_faq_6",
+          "score": 21.852641170359732,
+          "best_chunk_id": "tgju_gold_faq_6_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_1",
+          "score": 17.98004133266142,
+          "best_chunk_id": "tgju_gold_faq_1_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_15",
+          "score": 15.616506242545123,
+          "best_chunk_id": "tgju_gold_faq_15_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_3",
+          "score": 15.345118544954563,
+          "best_chunk_id": "tgju_gold_faq_3_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_7",
+          "score": 13.905613692605067,
+          "best_chunk_id": "tgju_gold_faq_7_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_20",
+          "score": 13.112538181497431,
+          "best_chunk_id": "tgju_gold_faq_20_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36811",
+          "score": 11.245673075557663,
+          "best_chunk_id": "news_36811_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_5",
+          "score": 9.510443218177667,
+          "best_chunk_id": "tgju_gold_faq_5_fixed_size_chunk_3"
+        },
+        {
+          "doc_id": "tgju_gold_faq_16",
+          "score": 9.488702440171085,
+          "best_chunk_id": "tgju_gold_faq_16_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_13",
+          "score": 9.174925495123981,
+          "best_chunk_id": "tgju_gold_faq_13_fixed_size_chunk_1"
+        }
+      ]
+    },
+    {
+      "query_id": "Q005",
+      "query": "اجرت ساخت در خرید مصنوعات طلا به چه معناست؟",
+      "category": "gold_faq",
+      "relevant_doc_ids": [
+        "tgju_gold_faq_19"
+      ],
+      "query_token_count": 9,
+      "empty_query": false,
+      "query_time_seconds": 0.010289900004863739,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "ndcg_at_10": 1.0,
+      "ranked_results": [
+        {
+          "doc_id": "tgju_gold_faq_19",
+          "score": 15.240234466779802,
+          "best_chunk_id": "tgju_gold_faq_19_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_7",
+          "score": 10.810282504893678,
+          "best_chunk_id": "tgju_gold_faq_7_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_20",
+          "score": 10.470739800266287,
+          "best_chunk_id": "tgju_gold_faq_20_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_11",
+          "score": 8.915153522005948,
+          "best_chunk_id": "tgju_currency_faq_11_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_14",
+          "score": 8.679169823304886,
+          "best_chunk_id": "tgju_gold_faq_14_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_2",
+          "score": 8.485541901916521,
+          "best_chunk_id": "tgju_gold_faq_2_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_10",
+          "score": 7.215061681219618,
+          "best_chunk_id": "tgju_currency_faq_10_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_3",
+          "score": 7.140920546038538,
+          "best_chunk_id": "tgju_currency_faq_3_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_26",
+          "score": 6.8027357297945565,
+          "best_chunk_id": "tgju_gold_faq_26_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "estjt_notice_29036",
+          "score": 6.471068065663262,
+          "best_chunk_id": "estjt_notice_29036_fixed_size_chunk_2"
+        }
+      ]
+    },
+    {
+      "query_id": "Q006",
+      "query": "چه عواملی باعث بالا و پایین رفتن قیمت طلا می‌شوند؟",
+      "category": "gold_faq",
+      "relevant_doc_ids": [
+        "tgju_gold_faq_18"
+      ],
+      "query_token_count": 11,
+      "empty_query": false,
+      "query_time_seconds": 0.008552899933420122,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "ndcg_at_10": 1.0,
+      "ranked_results": [
+        {
+          "doc_id": "tgju_gold_faq_18",
+          "score": 9.183960091130725,
+          "best_chunk_id": "tgju_gold_faq_18_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_21",
+          "score": 8.101791325387406,
+          "best_chunk_id": "tgju_gold_faq_21_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36957",
+          "score": 7.926642823097166,
+          "best_chunk_id": "news_36957_fixed_size_chunk_5"
+        },
+        {
+          "doc_id": "news_36948",
+          "score": 7.374749311400499,
+          "best_chunk_id": "news_36948_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36955",
+          "score": 7.226680489849328,
+          "best_chunk_id": "news_36955_fixed_size_chunk_2"
+        },
+        {
+          "doc_id": "news_36959",
+          "score": 7.086108487387429,
+          "best_chunk_id": "news_36959_fixed_size_chunk_2"
+        },
+        {
+          "doc_id": "tgju_currency_faq_18",
+          "score": 6.4364266581694425,
+          "best_chunk_id": "tgju_currency_faq_18_fixed_size_chunk_2"
+        },
+        {
+          "doc_id": "news_36922",
+          "score": 6.3051054128826145,
+          "best_chunk_id": "news_36922_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_12",
+          "score": 5.926695054179209,
+          "best_chunk_id": "tgju_gold_faq_12_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_9",
+          "score": 5.896015302442062,
+          "best_chunk_id": "tgju_currency_faq_9_fixed_size_chunk_3"
+        }
+      ]
+    },
+    {
+      "query_id": "Q007",
+      "query": "انس جهانی طلا چه واحدی است و چه کاربردی دارد؟",
+      "category": "gold_faq",
+      "relevant_doc_ids": [
+        "tgju_gold_faq_16"
+      ],
+      "query_token_count": 9,
+      "empty_query": false,
+      "query_time_seconds": 0.015240599983371794,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr_at_10": 0.2,
+      "ndcg_at_10": 0.38685280723454163,
+      "ranked_results": [
+        {
+          "doc_id": "tgju_gold_faq_17",
+          "score": 16.64977218383063,
+          "best_chunk_id": "tgju_gold_faq_17_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_4",
+          "score": 16.22183109685475,
+          "best_chunk_id": "tgju_gold_faq_4_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_14",
+          "score": 11.833725557485199,
+          "best_chunk_id": "tgju_currency_faq_14_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_6",
+          "score": 11.660476706463491,
+          "best_chunk_id": "tgju_currency_faq_6_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_16",
+          "score": 9.693237515323776,
+          "best_chunk_id": "tgju_gold_faq_16_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_18",
+          "score": 9.67156909092832,
+          "best_chunk_id": "tgju_gold_faq_18_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_5",
+          "score": 7.304222417265173,
+          "best_chunk_id": "tgju_gold_faq_5_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_13",
+          "score": 7.150722128831168,
+          "best_chunk_id": "tgju_gold_faq_13_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_11",
+          "score": 5.500632922698336,
+          "best_chunk_id": "tgju_currency_faq_11_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_19",
+          "score": 5.429157888370618,
+          "best_chunk_id": "tgju_gold_faq_19_fixed_size_chunk_1"
+        }
+      ]
+    },
+    {
+      "query_id": "Q008",
+      "query": "ری‌گیری طلا و مفهوم انگ روی طلای آب‌شده چیست؟",
+      "category": "gold_faq",
+      "relevant_doc_ids": [
+        "tgju_gold_faq_26"
+      ],
+      "query_token_count": 10,
+      "empty_query": false,
+      "query_time_seconds": 0.008461999939754605,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "ndcg_at_10": 1.0,
+      "ranked_results": [
+        {
+          "doc_id": "tgju_gold_faq_26",
+          "score": 33.25164250843636,
+          "best_chunk_id": "tgju_gold_faq_26_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_2",
+          "score": 30.28830340307608,
+          "best_chunk_id": "tgju_gold_faq_2_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36909",
+          "score": 7.509829528792141,
+          "best_chunk_id": "news_36909_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_16",
+          "score": 5.98325783866287,
+          "best_chunk_id": "tgju_gold_faq_16_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_14",
+          "score": 5.8521298920785085,
+          "best_chunk_id": "tgju_gold_faq_14_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_24",
+          "score": 5.79149368851849,
+          "best_chunk_id": "tgju_gold_faq_24_fixed_size_chunk_3"
+        },
+        {
+          "doc_id": "tgju_gold_faq_19",
+          "score": 5.653439208061547,
+          "best_chunk_id": "tgju_gold_faq_19_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_7",
+          "score": 5.299756948877151,
+          "best_chunk_id": "tgju_gold_faq_7_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_12",
+          "score": 4.716190510812523,
+          "best_chunk_id": "tgju_gold_faq_12_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_15",
+          "score": 4.615426030912394,
+          "best_chunk_id": "tgju_gold_faq_15_fixed_size_chunk_1"
+        }
+      ]
+    },
+    {
+      "query_id": "Q009",
+      "query": "نرخ ارز نیمایی چیست و از طریق چه سامانه‌ای عرضه می‌شود؟",
+      "category": "currency_faq",
+      "relevant_doc_ids": [
+        "tgju_currency_faq_3"
+      ],
+      "query_token_count": 13,
+      "empty_query": false,
+      "query_time_seconds": 0.009500399930402637,
+      "recall_at_5": 0.0,
+      "recall_at_10": 1.0,
+      "mrr_at_10": 0.14285714285714285,
+      "ndcg_at_10": 0.3333333333333333,
+      "ranked_results": [
+        {
+          "doc_id": "tgju_currency_faq_16",
+          "score": 17.298686740152107,
+          "best_chunk_id": "tgju_currency_faq_16_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_11",
+          "score": 14.610274603744134,
+          "best_chunk_id": "tgju_currency_faq_11_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_7",
+          "score": 13.161836209581825,
+          "best_chunk_id": "tgju_currency_faq_7_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_6",
+          "score": 12.516777811484475,
+          "best_chunk_id": "tgju_currency_faq_6_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_14",
+          "score": 12.476115860091523,
+          "best_chunk_id": "tgju_currency_faq_14_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_1",
+          "score": 12.16305667439133,
+          "best_chunk_id": "tgju_currency_faq_1_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_3",
+          "score": 11.687997142603361,
+          "best_chunk_id": "tgju_currency_faq_3_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_9",
+          "score": 9.723591665811936,
+          "best_chunk_id": "tgju_currency_faq_9_fixed_size_chunk_2"
+        },
+        {
+          "doc_id": "tgju_currency_faq_18",
+          "score": 9.64729888133316,
+          "best_chunk_id": "tgju_currency_faq_18_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_15",
+          "score": 8.41232962133853,
+          "best_chunk_id": "tgju_gold_faq_15_fixed_size_chunk_1"
+        }
+      ]
+    },
+    {
+      "query_id": "Q010",
+      "query": "تفاوت نرخ ارز آزاد با نرخ ارز دولتی در چیست؟",
+      "category": "currency_faq",
+      "relevant_doc_ids": [
+        "tgju_currency_faq_15"
+      ],
+      "query_token_count": 10,
+      "empty_query": false,
+      "query_time_seconds": 0.019012999953702092,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "ndcg_at_10": 1.0,
+      "ranked_results": [
+        {
+          "doc_id": "tgju_currency_faq_15",
+          "score": 21.57677270296736,
+          "best_chunk_id": "tgju_currency_faq_15_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_2",
+          "score": 15.642102839896195,
+          "best_chunk_id": "tgju_currency_faq_2_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_16",
+          "score": 15.25378043621768,
+          "best_chunk_id": "tgju_currency_faq_16_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_1",
+          "score": 14.09494664063929,
+          "best_chunk_id": "tgju_currency_faq_1_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_18",
+          "score": 12.987013700750998,
+          "best_chunk_id": "tgju_currency_faq_18_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_5",
+          "score": 11.941143517327756,
+          "best_chunk_id": "tgju_currency_faq_5_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_10",
+          "score": 11.172638586320502,
+          "best_chunk_id": "tgju_currency_faq_10_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_9",
+          "score": 10.789827602664968,
+          "best_chunk_id": "tgju_currency_faq_9_fixed_size_chunk_3"
+        },
+        {
+          "doc_id": "tgju_currency_faq_13",
+          "score": 10.761369876408008,
+          "best_chunk_id": "tgju_currency_faq_13_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_3",
+          "score": 10.086221149090502,
+          "best_chunk_id": "tgju_currency_faq_3_fixed_size_chunk_1"
+        }
+      ]
+    },
+    {
+      "query_id": "Q011",
+      "query": "منظور از معامله فردایی ارز چیست؟",
+      "category": "currency_faq",
+      "relevant_doc_ids": [
+        "tgju_currency_faq_5"
+      ],
+      "query_token_count": 6,
+      "empty_query": false,
+      "query_time_seconds": 0.008851000107824802,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "ndcg_at_10": 1.0,
+      "ranked_results": [
+        {
+          "doc_id": "tgju_currency_faq_5",
+          "score": 12.75200972473569,
+          "best_chunk_id": "tgju_currency_faq_5_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_1",
+          "score": 10.296487089697415,
+          "best_chunk_id": "tgju_currency_faq_1_fixed_size_chunk_3"
+        },
+        {
+          "doc_id": "tgju_currency_faq_2",
+          "score": 8.154897841914469,
+          "best_chunk_id": "tgju_currency_faq_2_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_10",
+          "score": 7.545728894051775,
+          "best_chunk_id": "tgju_gold_faq_10_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_3",
+          "score": 7.06003389325109,
+          "best_chunk_id": "tgju_currency_faq_3_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_19",
+          "score": 5.999489246431878,
+          "best_chunk_id": "tgju_gold_faq_19_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_11",
+          "score": 5.095459847115021,
+          "best_chunk_id": "tgju_currency_faq_11_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_13",
+          "score": 5.059767608836792,
+          "best_chunk_id": "tgju_currency_faq_13_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_9",
+          "score": 4.961139676384725,
+          "best_chunk_id": "tgju_currency_faq_9_fixed_size_chunk_2"
+        },
+        {
+          "doc_id": "tgju_currency_faq_18",
+          "score": 4.925599789372604,
+          "best_chunk_id": "tgju_currency_faq_18_fixed_size_chunk_1"
+        }
+      ]
+    },
+    {
+      "query_id": "Q012",
+      "query": "نرخ حواله ارزی به چه معناست و چگونه از طریق صرافی‌ها ارسال می‌شود؟",
+      "category": "currency_faq",
+      "relevant_doc_ids": [
+        "tgju_currency_faq_4"
+      ],
+      "query_token_count": 15,
+      "empty_query": false,
+      "query_time_seconds": 0.018923899973742664,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "ndcg_at_10": 1.0,
+      "ranked_results": [
+        {
+          "doc_id": "tgju_currency_faq_4",
+          "score": 23.751086584529737,
+          "best_chunk_id": "tgju_currency_faq_4_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_1",
+          "score": 20.978984437124293,
+          "best_chunk_id": "tgju_currency_faq_1_fixed_size_chunk_2"
+        },
+        {
+          "doc_id": "tgju_currency_faq_9",
+          "score": 13.061918647541342,
+          "best_chunk_id": "tgju_currency_faq_9_fixed_size_chunk_2"
+        },
+        {
+          "doc_id": "tgju_currency_faq_18",
+          "score": 12.846925327494317,
+          "best_chunk_id": "tgju_currency_faq_18_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36904",
+          "score": 10.186607830500684,
+          "best_chunk_id": "news_36904_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_7",
+          "score": 9.75460322276927,
+          "best_chunk_id": "tgju_currency_faq_7_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_15",
+          "score": 8.81658794117448,
+          "best_chunk_id": "tgju_gold_faq_15_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_11",
+          "score": 8.725230917929133,
+          "best_chunk_id": "tgju_currency_faq_11_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_17",
+          "score": 8.651622922567935,
+          "best_chunk_id": "tgju_gold_faq_17_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_17",
+          "score": 8.589223820935253,
+          "best_chunk_id": "tgju_currency_faq_17_fixed_size_chunk_1"
+        }
+      ]
+    },
+    {
+      "query_id": "Q013",
+      "query": "قیمت دلار در هرات چه ارتباطی با بازار ارز ایران دارد؟",
+      "category": "currency_faq",
+      "relevant_doc_ids": [
+        "tgju_currency_faq_14"
+      ],
+      "query_token_count": 11,
+      "empty_query": false,
+      "query_time_seconds": 0.010097700054757297,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "ndcg_at_10": 1.0,
+      "ranked_results": [
+        {
+          "doc_id": "tgju_currency_faq_14",
+          "score": 18.60057887598081,
+          "best_chunk_id": "tgju_currency_faq_14_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_18",
+          "score": 15.392341176274783,
+          "best_chunk_id": "tgju_currency_faq_18_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_9",
+          "score": 14.820862638820858,
+          "best_chunk_id": "tgju_currency_faq_9_fixed_size_chunk_3"
+        },
+        {
+          "doc_id": "tgju_currency_faq_6",
+          "score": 12.632584992055662,
+          "best_chunk_id": "tgju_currency_faq_6_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_17",
+          "score": 9.79438746328736,
+          "best_chunk_id": "tgju_gold_faq_17_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_4",
+          "score": 9.521983655280945,
+          "best_chunk_id": "tgju_gold_faq_4_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_7",
+          "score": 9.4539905097921,
+          "best_chunk_id": "tgju_currency_faq_7_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_13",
+          "score": 6.941893809614913,
+          "best_chunk_id": "tgju_gold_faq_13_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36902",
+          "score": 6.74565379629693,
+          "best_chunk_id": "news_36902_fixed_size_chunk_2"
+        },
+        {
+          "doc_id": "tgju_currency_faq_1",
+          "score": 6.6786195023185595,
+          "best_chunk_id": "tgju_currency_faq_1_fixed_size_chunk_1"
+        }
+      ]
+    },
+    {
+      "query_id": "Q014",
+      "query": "سامانه سنا چگونه نرخ ارز را محاسبه و اعلام می‌کند؟",
+      "category": "currency_faq",
+      "relevant_doc_ids": [
+        "tgju_currency_faq_11"
+      ],
+      "query_token_count": 10,
+      "empty_query": false,
+      "query_time_seconds": 0.009482000023126602,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr_at_10": 0.5,
+      "ndcg_at_10": 0.6309297535714575,
+      "ranked_results": [
+        {
+          "doc_id": "tgju_currency_faq_17",
+          "score": 24.030289762073767,
+          "best_chunk_id": "tgju_currency_faq_17_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_11",
+          "score": 18.82325651859464,
+          "best_chunk_id": "tgju_currency_faq_11_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_1",
+          "score": 17.38407525119569,
+          "best_chunk_id": "tgju_currency_faq_1_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_7",
+          "score": 16.003386181124963,
+          "best_chunk_id": "tgju_currency_faq_7_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_16",
+          "score": 9.69634317935165,
+          "best_chunk_id": "tgju_currency_faq_16_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_3",
+          "score": 8.565528342326115,
+          "best_chunk_id": "tgju_currency_faq_3_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_7",
+          "score": 8.094439317987288,
+          "best_chunk_id": "tgju_gold_faq_7_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_20",
+          "score": 7.9911766619804565,
+          "best_chunk_id": "tgju_gold_faq_20_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_18",
+          "score": 7.6855039723898315,
+          "best_chunk_id": "tgju_gold_faq_18_fixed_size_chunk_2"
+        },
+        {
+          "doc_id": "tgju_gold_faq_6",
+          "score": 7.621630004532674,
+          "best_chunk_id": "tgju_gold_faq_6_fixed_size_chunk_1"
+        }
+      ]
+    },
+    {
+      "query_id": "Q015",
+      "query": "برای شناسایی اسکناس دلار جعلی به چه نکاتی باید توجه کرد؟",
+      "category": "currency_faq",
+      "relevant_doc_ids": [
+        "tgju_currency_faq_9"
+      ],
+      "query_token_count": 9,
+      "empty_query": false,
+      "query_time_seconds": 0.00966159999370575,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "ndcg_at_10": 1.0,
+      "ranked_results": [
+        {
+          "doc_id": "tgju_currency_faq_9",
+          "score": 11.42574119655678,
+          "best_chunk_id": "tgju_currency_faq_9_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "estjt_notice_23386",
+          "score": 8.096482474734048,
+          "best_chunk_id": "estjt_notice_23386_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36904",
+          "score": 7.594674887203999,
+          "best_chunk_id": "news_36904_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36925",
+          "score": 6.145731359220508,
+          "best_chunk_id": "news_36925_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "estjt_notice_11803",
+          "score": 5.923169773337802,
+          "best_chunk_id": "estjt_notice_11803_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36907",
+          "score": 5.6942333122663875,
+          "best_chunk_id": "news_36907_fixed_size_chunk_2"
+        },
+        {
+          "doc_id": "tgju_currency_faq_18",
+          "score": 5.690737767956602,
+          "best_chunk_id": "tgju_currency_faq_18_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36957",
+          "score": 5.61629528705215,
+          "best_chunk_id": "news_36957_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36931",
+          "score": 5.091879693671698,
+          "best_chunk_id": "news_36931_fixed_size_chunk_2"
+        },
+        {
+          "doc_id": "estjt_notice_29036",
+          "score": 5.0783380118262595,
+          "best_chunk_id": "estjt_notice_29036_fixed_size_chunk_1"
+        }
+      ]
+    },
+    {
+      "query_id": "Q016",
+      "query": "در فاکتور رسمی خرید و فروش طلا چه اطلاعاتی باید درج شود؟",
+      "category": "notice",
+      "relevant_doc_ids": [
+        "estjt_notice_11803"
+      ],
+      "query_token_count": 12,
+      "empty_query": false,
+      "query_time_seconds": 0.010827200021594763,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "ndcg_at_10": 1.0,
+      "ranked_results": [
+        {
+          "doc_id": "estjt_notice_11803",
+          "score": 14.206593992393126,
+          "best_chunk_id": "estjt_notice_11803_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "estjt_notice_18376",
+          "score": 13.241922929760804,
+          "best_chunk_id": "estjt_notice_18376_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_26",
+          "score": 9.550948557965803,
+          "best_chunk_id": "tgju_gold_faq_26_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36907",
+          "score": 8.912165478824448,
+          "best_chunk_id": "news_36907_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_7",
+          "score": 8.828524017828059,
+          "best_chunk_id": "tgju_gold_faq_7_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "estjt_notice_29036",
+          "score": 8.315185387733907,
+          "best_chunk_id": "estjt_notice_29036_fixed_size_chunk_2"
+        },
+        {
+          "doc_id": "tgju_gold_faq_2",
+          "score": 7.552577974967607,
+          "best_chunk_id": "tgju_gold_faq_2_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_12",
+          "score": 7.1516977356732205,
+          "best_chunk_id": "tgju_gold_faq_12_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36952",
+          "score": 6.864111152163986,
+          "best_chunk_id": "news_36952_fixed_size_chunk_3"
+        },
+        {
+          "doc_id": "tgju_gold_faq_25",
+          "score": 6.17945133867034,
+          "best_chunk_id": "tgju_gold_faq_25_fixed_size_chunk_1"
+        }
+      ]
+    },
+    {
+      "query_id": "Q017",
+      "query": "آیا فروش مصنوعات طلای خارجی توسط واحدهای صنفی مجاز است؟",
+      "category": "notice",
+      "relevant_doc_ids": [
+        "estjt_notice_11806"
+      ],
+      "query_token_count": 10,
+      "empty_query": false,
+      "query_time_seconds": 0.009210600052028894,
+      "recall_at_5": 0.0,
+      "recall_at_10": 1.0,
+      "mrr_at_10": 0.125,
+      "ndcg_at_10": 0.31546487678572877,
+      "ranked_results": [
+        {
+          "doc_id": "estjt_notice_18376",
+          "score": 15.956872564314995,
+          "best_chunk_id": "estjt_notice_18376_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "estjt_notice_36816",
+          "score": 15.055032696130024,
+          "best_chunk_id": "estjt_notice_36816_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "estjt_notice_29036",
+          "score": 15.0246089760581,
+          "best_chunk_id": "estjt_notice_29036_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "estjt_notice_11803",
+          "score": 13.912651067915355,
+          "best_chunk_id": "estjt_notice_11803_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_1",
+          "score": 11.30248588713315,
+          "best_chunk_id": "tgju_currency_faq_1_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "estjt_notice_28178",
+          "score": 11.074443107552163,
+          "best_chunk_id": "estjt_notice_28178_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36909",
+          "score": 9.410524629815699,
+          "best_chunk_id": "news_36909_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "estjt_notice_11806",
+          "score": 9.054351872913678,
+          "best_chunk_id": "estjt_notice_11806_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_4",
+          "score": 8.942297631441543,
+          "best_chunk_id": "tgju_currency_faq_4_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36952",
+          "score": 8.265312983292693,
+          "best_chunk_id": "news_36952_fixed_size_chunk_3"
+        }
+      ]
+    },
+    {
+      "query_id": "Q018",
+      "query": "فعالیت واحد صنفی طلا در رسته‌ای غیر از رسته درج‌شده در پروانه چه حکمی دارد؟",
+      "category": "notice",
+      "relevant_doc_ids": [
+        "estjt_notice_18376"
+      ],
+      "query_token_count": 16,
+      "empty_query": false,
+      "query_time_seconds": 0.011062500067055225,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "ndcg_at_10": 1.0,
+      "ranked_results": [
+        {
+          "doc_id": "estjt_notice_18376",
+          "score": 34.619928715090225,
+          "best_chunk_id": "estjt_notice_18376_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "estjt_notice_29036",
+          "score": 24.099223220543806,
+          "best_chunk_id": "estjt_notice_29036_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "estjt_notice_25538",
+          "score": 13.480665138153384,
+          "best_chunk_id": "estjt_notice_25538_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "estjt_notice_11803",
+          "score": 11.134901477161504,
+          "best_chunk_id": "estjt_notice_11803_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "estjt_notice_36816",
+          "score": 10.709260561808097,
+          "best_chunk_id": "estjt_notice_36816_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36911",
+          "score": 10.672838385223606,
+          "best_chunk_id": "news_36911_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_26",
+          "score": 9.617564528717537,
+          "best_chunk_id": "tgju_gold_faq_26_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "estjt_notice_28178",
+          "score": 9.057701369787566,
+          "best_chunk_id": "estjt_notice_28178_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36907",
+          "score": 8.970280522611507,
+          "best_chunk_id": "news_36907_fixed_size_chunk_2"
+        },
+        {
+          "doc_id": "tgju_gold_faq_2",
+          "score": 8.761988247095767,
+          "best_chunk_id": "tgju_gold_faq_2_fixed_size_chunk_1"
+        }
+      ]
+    },
+    {
+      "query_id": "Q019",
+      "query": "وزن فلزات غیر از طلا در قفل و سایر اجزای مصنوعات چگونه باید در فاکتور مشخص شود؟",
+      "category": "notice",
+      "relevant_doc_ids": [
+        "estjt_notice_21747"
+      ],
+      "query_token_count": 17,
+      "empty_query": false,
+      "query_time_seconds": 0.010240099974907935,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "ndcg_at_10": 1.0,
+      "ranked_results": [
+        {
+          "doc_id": "estjt_notice_21747",
+          "score": 25.11567320037515,
+          "best_chunk_id": "estjt_notice_21747_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "estjt_notice_29036",
+          "score": 14.523753173319879,
+          "best_chunk_id": "estjt_notice_29036_fixed_size_chunk_2"
+        },
+        {
+          "doc_id": "tgju_gold_faq_14",
+          "score": 13.573203500712816,
+          "best_chunk_id": "tgju_gold_faq_14_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "estjt_notice_11803",
+          "score": 13.405917865625291,
+          "best_chunk_id": "estjt_notice_11803_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36907",
+          "score": 12.733409680929288,
+          "best_chunk_id": "news_36907_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "estjt_notice_18376",
+          "score": 11.83527005032802,
+          "best_chunk_id": "estjt_notice_18376_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_7",
+          "score": 11.386039059668835,
+          "best_chunk_id": "tgju_gold_faq_7_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_6",
+          "score": 11.12996747623425,
+          "best_chunk_id": "tgju_gold_faq_6_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_16",
+          "score": 10.66495682621967,
+          "best_chunk_id": "tgju_gold_faq_16_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_2",
+          "score": 10.517839032696305,
+          "best_chunk_id": "tgju_gold_faq_2_fixed_size_chunk_1"
+        }
+      ]
+    },
+    {
+      "query_id": "Q020",
+      "query": "برای شفافیت معاملات طلا، سوابق تراکنش‌ها و زنجیره معاملات چگونه باید نگهداری شوند؟",
+      "category": "notice",
+      "relevant_doc_ids": [
+        "estjt_notice_23386"
+      ],
+      "query_token_count": 14,
+      "empty_query": false,
+      "query_time_seconds": 0.009719399968162179,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "ndcg_at_10": 1.0,
+      "ranked_results": [
+        {
+          "doc_id": "estjt_notice_23386",
+          "score": 25.907388260543474,
+          "best_chunk_id": "estjt_notice_23386_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_24",
+          "score": 10.082772443207825,
+          "best_chunk_id": "tgju_gold_faq_24_fixed_size_chunk_2"
+        },
+        {
+          "doc_id": "news_36907",
+          "score": 9.933419073444133,
+          "best_chunk_id": "news_36907_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_17",
+          "score": 9.805040097105557,
+          "best_chunk_id": "tgju_currency_faq_17_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_12",
+          "score": 8.770626183106746,
+          "best_chunk_id": "tgju_gold_faq_12_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "estjt_notice_36813",
+          "score": 8.286434851325831,
+          "best_chunk_id": "estjt_notice_36813_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_5",
+          "score": 7.813857322652123,
+          "best_chunk_id": "tgju_currency_faq_5_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "estjt_notice_29036",
+          "score": 7.70655875076041,
+          "best_chunk_id": "estjt_notice_29036_fixed_size_chunk_2"
+        },
+        {
+          "doc_id": "tgju_gold_faq_21",
+          "score": 7.260346443218313,
+          "best_chunk_id": "tgju_gold_faq_21_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "estjt_notice_21747",
+          "score": 6.7400289108345195,
+          "best_chunk_id": "estjt_notice_21747_fixed_size_chunk_1"
+        }
+      ]
+    },
+    {
+      "query_id": "Q021",
+      "query": "نگهداری و فروش شمش خارجی طلا با وزن کمتر از یک کیلوگرم چه محدودیتی دارد؟",
+      "category": "notice",
+      "relevant_doc_ids": [
+        "estjt_notice_28178"
+      ],
+      "query_token_count": 14,
+      "empty_query": false,
+      "query_time_seconds": 0.008886600029654801,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "ndcg_at_10": 1.0,
+      "ranked_results": [
+        {
+          "doc_id": "estjt_notice_28178",
+          "score": 16.213044158474077,
+          "best_chunk_id": "estjt_notice_28178_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_25",
+          "score": 10.324508379137692,
+          "best_chunk_id": "tgju_gold_faq_25_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_24",
+          "score": 8.596206290953642,
+          "best_chunk_id": "tgju_gold_faq_24_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_16",
+          "score": 8.533839884079601,
+          "best_chunk_id": "tgju_gold_faq_16_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_5",
+          "score": 8.337437596049373,
+          "best_chunk_id": "tgju_gold_faq_5_fixed_size_chunk_2"
+        },
+        {
+          "doc_id": "tgju_gold_faq_18",
+          "score": 8.30950905577458,
+          "best_chunk_id": "tgju_gold_faq_18_fixed_size_chunk_3"
+        },
+        {
+          "doc_id": "news_36925",
+          "score": 7.93601638872895,
+          "best_chunk_id": "news_36925_fixed_size_chunk_2"
+        },
+        {
+          "doc_id": "tgju_gold_faq_17",
+          "score": 7.470411042051371,
+          "best_chunk_id": "tgju_gold_faq_17_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_20",
+          "score": 7.459419766720149,
+          "best_chunk_id": "tgju_gold_faq_20_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_4",
+          "score": 7.277766329826859,
+          "best_chunk_id": "tgju_gold_faq_4_fixed_size_chunk_1"
+        }
+      ]
+    },
+    {
+      "query_id": "Q022",
+      "query": "آیا واحد صنفی بدون مجوز صرافی بانک مرکزی می‌تواند ارز خرید و فروش کند؟",
+      "category": "notice",
+      "relevant_doc_ids": [
+        "estjt_notice_36816"
+      ],
+      "query_token_count": 14,
+      "empty_query": false,
+      "query_time_seconds": 0.010200700024142861,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "ndcg_at_10": 1.0,
+      "ranked_results": [
+        {
+          "doc_id": "estjt_notice_36816",
+          "score": 23.177281770889717,
+          "best_chunk_id": "estjt_notice_36816_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_1",
+          "score": 12.07288163316404,
+          "best_chunk_id": "tgju_currency_faq_1_fixed_size_chunk_2"
+        },
+        {
+          "doc_id": "estjt_notice_18376",
+          "score": 11.596076569942957,
+          "best_chunk_id": "estjt_notice_18376_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "estjt_notice_29036",
+          "score": 11.34905440280565,
+          "best_chunk_id": "estjt_notice_29036_fixed_size_chunk_2"
+        },
+        {
+          "doc_id": "tgju_currency_faq_11",
+          "score": 11.000568577768309,
+          "best_chunk_id": "tgju_currency_faq_11_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "estjt_notice_28178",
+          "score": 10.967950378321008,
+          "best_chunk_id": "estjt_notice_28178_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "estjt_notice_11803",
+          "score": 10.037768918079287,
+          "best_chunk_id": "estjt_notice_11803_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36911",
+          "score": 9.823027952288417,
+          "best_chunk_id": "news_36911_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_16",
+          "score": 9.16858416242109,
+          "best_chunk_id": "tgju_currency_faq_16_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36952",
+          "score": 8.825184023042068,
+          "best_chunk_id": "news_36952_fixed_size_chunk_3"
+        }
+      ]
+    },
+    {
+      "query_id": "Q023",
+      "query": "شرایط خرید روزانه سکه از طریق پیام‌رسان بله و سقف خرید هر فرد چیست؟",
+      "category": "news",
+      "relevant_doc_ids": [
+        "news_36804"
+      ],
+      "query_token_count": 15,
+      "empty_query": false,
+      "query_time_seconds": 0.01088680000975728,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "ndcg_at_10": 1.0,
+      "ranked_results": [
+        {
+          "doc_id": "news_36804",
+          "score": 27.064729425303035,
+          "best_chunk_id": "news_36804_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36902",
+          "score": 19.78400394604661,
+          "best_chunk_id": "news_36902_fixed_size_chunk_3"
+        },
+        {
+          "doc_id": "news_36925",
+          "score": 17.589222663266238,
+          "best_chunk_id": "news_36925_fixed_size_chunk_2"
+        },
+        {
+          "doc_id": "news_36957",
+          "score": 13.45236258845625,
+          "best_chunk_id": "news_36957_fixed_size_chunk_2"
+        },
+        {
+          "doc_id": "news_36904",
+          "score": 9.557582595411219,
+          "best_chunk_id": "news_36904_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36927",
+          "score": 7.4167466357744,
+          "best_chunk_id": "news_36927_fixed_size_chunk_2"
+        },
+        {
+          "doc_id": "news_36907",
+          "score": 7.351992646354141,
+          "best_chunk_id": "news_36907_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_4",
+          "score": 7.335939344163988,
+          "best_chunk_id": "tgju_currency_faq_4_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_16",
+          "score": 6.7763626796132925,
+          "best_chunk_id": "tgju_currency_faq_16_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36959",
+          "score": 6.720862533449217,
+          "best_chunk_id": "news_36959_fixed_size_chunk_1"
+        }
+      ]
+    },
+    {
+      "query_id": "Q024",
+      "query": "انتشار آمار ضعیف‌تر از انتظار اشتغال آمریکا چه اثری بر جذابیت طلا داشت؟",
+      "category": "news",
+      "relevant_doc_ids": [
+        "news_36807"
+      ],
+      "query_token_count": 13,
+      "empty_query": false,
+      "query_time_seconds": 0.018487200024537742,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "ndcg_at_10": 1.0,
+      "ranked_results": [
+        {
+          "doc_id": "news_36807",
+          "score": 28.26602155202296,
+          "best_chunk_id": "news_36807_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36931",
+          "score": 14.810504995087138,
+          "best_chunk_id": "news_36931_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36927",
+          "score": 13.014586153381988,
+          "best_chunk_id": "news_36927_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36957",
+          "score": 11.10246472343282,
+          "best_chunk_id": "news_36957_fixed_size_chunk_4"
+        },
+        {
+          "doc_id": "tgju_gold_faq_18",
+          "score": 11.094627107554219,
+          "best_chunk_id": "tgju_gold_faq_18_fixed_size_chunk_3"
+        },
+        {
+          "doc_id": "news_36920",
+          "score": 10.35430805656445,
+          "best_chunk_id": "news_36920_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36948",
+          "score": 8.705774201060791,
+          "best_chunk_id": "news_36948_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36952",
+          "score": 7.672677996019096,
+          "best_chunk_id": "news_36952_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36937",
+          "score": 7.395830745486553,
+          "best_chunk_id": "news_36937_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36955",
+          "score": 7.306533275366275,
+          "best_chunk_id": "news_36955_fixed_size_chunk_2"
+        }
+      ]
+    },
+    {
+      "query_id": "Q025",
+      "query": "حباب سکه در بازار داخلی طی هفته گذشته چه تغییری داشته است؟",
+      "category": "news",
+      "relevant_doc_ids": [
+        "news_36811"
+      ],
+      "query_token_count": 11,
+      "empty_query": false,
+      "query_time_seconds": 0.009026700048707426,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr_at_10": 0.5,
+      "ndcg_at_10": 0.6309297535714575,
+      "ranked_results": [
+        {
+          "doc_id": "news_36959",
+          "score": 20.850409574851653,
+          "best_chunk_id": "news_36959_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36811",
+          "score": 18.731451949089124,
+          "best_chunk_id": "news_36811_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36902",
+          "score": 12.466364902404365,
+          "best_chunk_id": "news_36902_fixed_size_chunk_2"
+        },
+        {
+          "doc_id": "tgju_gold_faq_4",
+          "score": 10.259284993110867,
+          "best_chunk_id": "tgju_gold_faq_4_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_17",
+          "score": 10.211379820624298,
+          "best_chunk_id": "tgju_gold_faq_17_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36957",
+          "score": 9.137257668233667,
+          "best_chunk_id": "news_36957_fixed_size_chunk_3"
+        },
+        {
+          "doc_id": "news_36907",
+          "score": 8.607144251980529,
+          "best_chunk_id": "news_36907_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36925",
+          "score": 8.517632677053538,
+          "best_chunk_id": "news_36925_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36807",
+          "score": 6.933924553879846,
+          "best_chunk_id": "news_36807_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36804",
+          "score": 6.713720137473563,
+          "best_chunk_id": "news_36804_fixed_size_chunk_1"
+        }
+      ]
+    },
+    {
+      "query_id": "Q026",
+      "query": "چه گروه‌هایی مجاز به شرکت در حراج شمش طلای مرکز مبادله ایران بودند و حداکثر چند شمش می‌توانستند خریداری کنند؟",
+      "category": "news",
+      "relevant_doc_ids": [
+        "news_36909"
+      ],
+      "query_token_count": 20,
+      "empty_query": false,
+      "query_time_seconds": 0.009455699939280748,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "ndcg_at_10": 1.0,
+      "ranked_results": [
+        {
+          "doc_id": "news_36909",
+          "score": 45.14659182073223,
+          "best_chunk_id": "news_36909_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36925",
+          "score": 24.271069457673434,
+          "best_chunk_id": "news_36925_fixed_size_chunk_2"
+        },
+        {
+          "doc_id": "news_36902",
+          "score": 17.250214584214575,
+          "best_chunk_id": "news_36902_fixed_size_chunk_2"
+        },
+        {
+          "doc_id": "tgju_gold_faq_24",
+          "score": 14.572416156679632,
+          "best_chunk_id": "tgju_gold_faq_24_fixed_size_chunk_2"
+        },
+        {
+          "doc_id": "news_36957",
+          "score": 12.345094029349514,
+          "best_chunk_id": "news_36957_fixed_size_chunk_2"
+        },
+        {
+          "doc_id": "tgju_currency_faq_1",
+          "score": 11.718569398625752,
+          "best_chunk_id": "tgju_currency_faq_1_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_18",
+          "score": 8.77190350798748,
+          "best_chunk_id": "tgju_currency_faq_18_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_13",
+          "score": 8.565912753718601,
+          "best_chunk_id": "tgju_gold_faq_13_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_12",
+          "score": 8.105136554602131,
+          "best_chunk_id": "tgju_gold_faq_12_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36807",
+          "score": 8.005168522852621,
+          "best_chunk_id": "news_36807_fixed_size_chunk_1"
+        }
+      ]
+    },
+    {
+      "query_id": "Q027",
+      "query": "چرا افزایش ذخایر طلای چین در بازار جهانی اهمیت دارد؟",
+      "category": "news",
+      "relevant_doc_ids": [
+        "news_36952"
+      ],
+      "query_token_count": 10,
+      "empty_query": false,
+      "query_time_seconds": 0.010669899987988174,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "ndcg_at_10": 1.0,
+      "ranked_results": [
+        {
+          "doc_id": "news_36952",
+          "score": 14.54186400779517,
+          "best_chunk_id": "news_36952_fixed_size_chunk_2"
+        },
+        {
+          "doc_id": "news_36922",
+          "score": 12.538745429173481,
+          "best_chunk_id": "news_36922_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36927",
+          "score": 10.730279742198553,
+          "best_chunk_id": "news_36927_fixed_size_chunk_2"
+        },
+        {
+          "doc_id": "tgju_gold_faq_18",
+          "score": 9.370768168446926,
+          "best_chunk_id": "tgju_gold_faq_18_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_5",
+          "score": 9.170691843704587,
+          "best_chunk_id": "tgju_gold_faq_5_fixed_size_chunk_2"
+        },
+        {
+          "doc_id": "tgju_gold_faq_13",
+          "score": 9.067279536131199,
+          "best_chunk_id": "tgju_gold_faq_13_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36957",
+          "score": 6.9130444248776435,
+          "best_chunk_id": "news_36957_fixed_size_chunk_3"
+        },
+        {
+          "doc_id": "tgju_currency_faq_14",
+          "score": 6.913023680450538,
+          "best_chunk_id": "tgju_currency_faq_14_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_6",
+          "score": 6.817968230977156,
+          "best_chunk_id": "tgju_currency_faq_6_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_24",
+          "score": 6.449341997020602,
+          "best_chunk_id": "tgju_gold_faq_24_fixed_size_chunk_2"
+        }
+      ]
+    },
+    {
+      "query_id": "Q028",
+      "query": "افزایش نرخ بهره آمریکا چه فشاری بر قیمت جهانی طلا وارد می‌کند؟",
+      "category": "news",
+      "relevant_doc_ids": [
+        "news_36955"
+      ],
+      "query_token_count": 11,
+      "empty_query": false,
+      "query_time_seconds": 0.008320200024172664,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr_at_10": 0.3333333333333333,
+      "ndcg_at_10": 0.5,
+      "ranked_results": [
+        {
+          "doc_id": "news_36922",
+          "score": 12.739700062997905,
+          "best_chunk_id": "news_36922_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36937",
+          "score": 12.209572502614789,
+          "best_chunk_id": "news_36937_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36955",
+          "score": 12.080962712890939,
+          "best_chunk_id": "news_36955_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_18",
+          "score": 11.69630470961634,
+          "best_chunk_id": "tgju_gold_faq_18_fixed_size_chunk_4"
+        },
+        {
+          "doc_id": "news_36920",
+          "score": 11.445784995833586,
+          "best_chunk_id": "news_36920_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36957",
+          "score": 11.443729009636778,
+          "best_chunk_id": "news_36957_fixed_size_chunk_5"
+        },
+        {
+          "doc_id": "news_36948",
+          "score": 11.435706089991074,
+          "best_chunk_id": "news_36948_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36807",
+          "score": 11.421345522976768,
+          "best_chunk_id": "news_36807_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36927",
+          "score": 10.522183765271361,
+          "best_chunk_id": "news_36927_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36931",
+          "score": 10.342029447802629,
+          "best_chunk_id": "news_36931_fixed_size_chunk_5"
+        }
+      ]
+    },
+    {
+      "query_id": "Q029",
+      "query": "در گزارش مربوط به عقب‌نشینی همزمان بازار ارز و سکه چه روندی بررسی شده است؟",
+      "category": "news",
+      "relevant_doc_ids": [
+        "news_36957"
+      ],
+      "query_token_count": 15,
+      "empty_query": false,
+      "query_time_seconds": 0.010378899984061718,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr_at_10": 0.3333333333333333,
+      "ndcg_at_10": 0.5,
+      "ranked_results": [
+        {
+          "doc_id": "news_36902",
+          "score": 13.585648600687342,
+          "best_chunk_id": "news_36902_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36925",
+          "score": 12.329696656229164,
+          "best_chunk_id": "news_36925_fixed_size_chunk_3"
+        },
+        {
+          "doc_id": "news_36957",
+          "score": 9.8110714170896,
+          "best_chunk_id": "news_36957_fixed_size_chunk_3"
+        },
+        {
+          "doc_id": "news_36955",
+          "score": 7.842334399080966,
+          "best_chunk_id": "news_36955_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36952",
+          "score": 7.49941482106507,
+          "best_chunk_id": "news_36952_fixed_size_chunk_3"
+        },
+        {
+          "doc_id": "news_36959",
+          "score": 7.195029039849479,
+          "best_chunk_id": "news_36959_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_currency_faq_18",
+          "score": 6.631270288572657,
+          "best_chunk_id": "tgju_currency_faq_18_fixed_size_chunk_2"
+        },
+        {
+          "doc_id": "news_36931",
+          "score": 6.439663019837988,
+          "best_chunk_id": "news_36931_fixed_size_chunk_4"
+        },
+        {
+          "doc_id": "news_36907",
+          "score": 6.33051464737689,
+          "best_chunk_id": "news_36907_fixed_size_chunk_2"
+        },
+        {
+          "doc_id": "tgju_gold_faq_13",
+          "score": 6.255820567381701,
+          "best_chunk_id": "tgju_gold_faq_13_fixed_size_chunk_1"
+        }
+      ]
+    },
+    {
+      "query_id": "Q030",
+      "query": "رکود صنعت طلا و جواهر و احتیاط خریداران داخلی چه ارتباطی با نوسان طلای جهانی دارد؟",
+      "category": "news",
+      "relevant_doc_ids": [
+        "news_36959"
+      ],
+      "query_token_count": 16,
+      "empty_query": false,
+      "query_time_seconds": 0.011804200010374188,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "ndcg_at_10": 1.0,
+      "ranked_results": [
+        {
+          "doc_id": "news_36959",
+          "score": 23.810326675383987,
+          "best_chunk_id": "news_36959_fixed_size_chunk_2"
+        },
+        {
+          "doc_id": "tgju_gold_faq_13",
+          "score": 12.443549034254769,
+          "best_chunk_id": "tgju_gold_faq_13_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36811",
+          "score": 10.105431206201775,
+          "best_chunk_id": "news_36811_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_17",
+          "score": 9.338136610853784,
+          "best_chunk_id": "tgju_gold_faq_17_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_4",
+          "score": 9.083091610388578,
+          "best_chunk_id": "tgju_gold_faq_4_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_14",
+          "score": 7.988989830775998,
+          "best_chunk_id": "tgju_gold_faq_14_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "tgju_gold_faq_18",
+          "score": 7.886504096096406,
+          "best_chunk_id": "tgju_gold_faq_18_fixed_size_chunk_6"
+        },
+        {
+          "doc_id": "news_36957",
+          "score": 7.775054163046129,
+          "best_chunk_id": "news_36957_fixed_size_chunk_5"
+        },
+        {
+          "doc_id": "news_36909",
+          "score": 7.65538417333216,
+          "best_chunk_id": "news_36909_fixed_size_chunk_1"
+        },
+        {
+          "doc_id": "news_36907",
+          "score": 6.918932271271059,
+          "best_chunk_id": "news_36907_fixed_size_chunk_3"
+        }
+      ]
+    }
+  ]
+}
