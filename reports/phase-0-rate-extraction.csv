@@ -1,0 +1,15 @@
+﻿extraction_time,source,category,slug,name,price_toman,unit,updated_at,fetched_at,status
+2026-12-17T19:50:41.308306+00:00,ArzDigital,gold,gold-gerami-18,18 Karat Gram Gold,25615573,Toman,2026-12-13T12:16:23.000Z,2026-12-13T12:17:10.002366+00:00,success
+2026-12-17T19:50:41.308306+00:00,ArzDigital,gold,gold-gerami-24,24 Karat Gram Gold,34258000,Toman,2026-12-13T12:15:00.000Z,2026-12-13T12:17:10.002507+00:00,success
+2026-12-17T19:50:41.308306+00:00,ArzDigital,gold,melted-gold-mithqal,Melted Gold Mithqal,111500000,Toman,2026-12-13T12:10:16.000Z,2026-12-13T12:17:10.002623+00:00,success
+2026-12-17T19:50:41.308306+00:00,ArzDigital,coin,emami-gold,Emami Gold Coin,259000000,Toman,2026-12-13T12:10:16.000Z,2026-12-13T12:17:10.004552+00:00,success
+2026-12-17T19:50:41.308306+00:00,ArzDigital,coin,azadi-gold-full,Azadi,253000000,Toman,2026-12-13T12:10:16.000Z,2026-12-13T12:17:10.004663+00:00,success
+2026-12-17T19:50:41.308306+00:00,ArzDigital,coin,azadi-gold-half,½Azadi,136500000,Toman,2026-12-13T12:10:16.000Z,2026-12-13T12:17:10.004766+00:00,success
+2026-12-17T19:50:41.308306+00:00,ArzDigital,coin,azadi-gold-quarter,¼Azadi,74500000,Toman,2026-12-13T12:10:16.000Z,2026-12-13T12:17:10.004853+00:00,success
+2026-12-17T19:50:41.308306+00:00,ArzDigital,coin,gerami-gold,Gerami Gold,37000000,Toman,2026-12-13T12:10:16.000Z,2026-12-13T12:17:10.004970+00:00,success
+2026-12-17T19:50:41.308306+00:00,ArzDigital,currency,united-states-dollar,United States Dollar,293000,Toman,2026-12-13T12:03:16.000Z,2026-12-13T12:17:10.007030+00:00,success
+2026-12-17T19:50:41.308306+00:00,ArzDigital,currency,euro,Euro,316060,Toman,2026-12-13T12:03:16.000Z,2026-12-13T12:17:10.007157+00:00,success
+2026-12-17T19:50:41.308306+00:00,ArzDigital,currency,united-arab-emirates-dirham,United Arab Emirates Dirham,81200,Toman,2026-12-13T12:10:09.000Z,2026-12-13T12:17:10.007248+00:00,success
+2026-12-17T19:50:41.308306+00:00,ArzDigital,currency,pound-sterling,Pound Sterling,379160,Toman,2026-12-13T12:03:16.000Z,2026-12-13T12:17:10.007393+00:00,success
+2026-12-17T19:50:41.308306+00:00,ArzDigital,currency,turkish-lira,Turkish Lira,5750,Toman,2026-12-13T12:03:16.000Z,2026-12-13T12:17:10.007502+00:00,success
+2026-12-17T19:50:41.308306+00:00,ArzDigital,currency,chinese-yuan,Chinese Yuan,43870,Toman,2026-12-13T12:03:16.000Z,2026-12-13T12:17:10.007581+00:00,success
