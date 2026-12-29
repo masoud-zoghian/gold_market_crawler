@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RatesRequest",
+  "type": "object",
+  "properties": {
+    "tool": {
+      "type": "string",
+      "enum": [
+        "arzdigital.refresh_rates",
+        "arzdigital.get_cached_rates"
+      ]
+    },
+    "api_key": {
+      "type": "string",
+      "description": "Required for refresh_rates; do not log this value."
+    },
+    "group": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "gold",
+        "coin",
+        "currency",
+        null
+      ]
+    }
+  },
+  "required": [
+    "tool"
+  ],
+  "additionalProperties": false
+}

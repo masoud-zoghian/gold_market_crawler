@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FinancialRequest",
+  "type": "object",
+  "properties": {
+    "tool": {
+      "const": "financial.calculate"
+    },
+    "operation": {
+      "type": "string",
+      "enum": [
+        "calculate_gold_value",
+        "calculate_coin_intrinsic_value",
+        "calculate_coin_premium",
+        "calculate_percentage_change",
+        "calculate_profit_loss",
+        "convert_mass"
+      ]
+    },
+    "arguments": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "tool",
+    "operation",
+    "arguments"
+  ],
+  "additionalProperties": false
+}

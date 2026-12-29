@@ -1,0 +1,146 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DivarSearchResponse",
+  "type": "object",
+  "properties": {
+    "status": {
+      "type": "string",
+      "enum": [
+        "success",
+        "error",
+        "unavailable",
+        "pending_confirmation"
+      ]
+    },
+    "tool": {
+      "type": "string"
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "token": {
+                "type": "string"
+              },
+              "title": {
+                "type": "string"
+              },
+              "price_toman": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "price_display": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "city": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "district": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "time_since_posted": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "image_count": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              },
+              "thumbnail": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "has_video": {
+                "type": [
+                  "boolean",
+                  "null"
+                ]
+              },
+              "has_chat": {
+                "type": [
+                  "boolean",
+                  "null"
+                ]
+              },
+              "url": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "title"
+            ],
+            "additionalProperties": true
+          }
+        },
+        "page": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "has_next_page": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "invalid_items_count": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [],
+      "additionalProperties": true
+    },
+    "error": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "message": {
+          "type": "string"
+        },
+        "retryable": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": true
+    },
+    "metadata": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "status",
+    "tool"
+  ],
+  "additionalProperties": true
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DivarSearchRequest",
+  "type": "object",
+  "properties": {
+    "tool": {
+      "const": "divar.search_ads"
+    },
+    "query": {
+      "type": "string",
+      "minLength": 1
+    },
+    "max_results": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1
+    }
+  },
+  "required": [
+    "tool",
+    "query"
+  ],
+  "additionalProperties": false
+}

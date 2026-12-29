@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GmailDraftRequest",
+  "type": "object",
+  "properties": {
+    "tool": {
+      "const": "gmail.create_draft"
+    },
+    "confirmed": {
+      "type": "boolean",
+      "const": true,
+      "description": "Explicit user confirmation is required."
+    },
+    "payload": {
+      "type": "object",
+      "properties": {
+        "to": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "cc": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "bcc": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "subject": {
+          "type": "string",
+          "minLength": 1
+        },
+        "body": {
+          "type": "string"
+        },
+        "htmlBody": {
+          "type": "string"
+        },
+        "includeSignature": {
+          "type": "boolean"
+        },
+        "replyToMessageId": {
+          "type": "string"
+        },
+        "attachments": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "content": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "content"
+            ],
+            "additionalProperties": true
+          }
+        }
+      },
+      "required": [
+        "subject"
+      ],
+      "additionalProperties": true
+    }
+  },
+  "required": [
+    "tool",
+    "confirmed",
+    "payload"
+  ],
+  "additionalProperties": false
+}

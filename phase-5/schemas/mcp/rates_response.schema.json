@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RatesResponse",
+  "type": "object",
+  "properties": {
+    "status": {
+      "type": "string",
+      "enum": [
+        "success",
+        "error",
+        "unavailable",
+        "pending_confirmation"
+      ]
+    },
+    "tool": {
+      "type": "string"
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "rates": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "slug": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              },
+              "symbol": {
+                "type": "string"
+              },
+              "price_toman": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "price": {
+                "type": "number"
+              },
+              "change_24h": {
+                "type": "number"
+              },
+              "change_irt_24h": {
+                "type": "number"
+              },
+              "updated_at": {
+                "type": "string"
+              },
+              "fetched_at": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "slug",
+              "price_toman",
+              "updated_at",
+              "fetched_at"
+            ],
+            "additionalProperties": true
+          }
+        },
+        "total_assets": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unit": {
+          "type": "string"
+        }
+      },
+      "required": [],
+      "additionalProperties": true
+    },
+    "error": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "message": {
+          "type": "string"
+        },
+        "retryable": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": true
+    },
+    "metadata": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "status",
+    "tool"
+  ],
+  "additionalProperties": true
+}
