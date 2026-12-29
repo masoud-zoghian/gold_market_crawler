@@ -1,0 +1,10 @@
+﻿id,query,expected_route,predicted_route,confidence,error_type,http_status,error
+R017,هر اونس تروا چند گرم است؟,RAG,DETERMINISTIC_CALCULATION,0.54,ROUTE_CONFUSION,,
+R047,آگهی‌های فروش سکه را پیدا کن و قیمت روز سکه امامی را هم اعلام کن.,MULTI_ROUTE,CLARIFICATION,0.8,MULTI_ROUTE_FAILURE,,
+R050,آب‌وهوای تهران را بگو و نرخ فعلی دلار را هم اعلام کن.,MULTI_ROUTE,RATE_API,0.85,MULTI_ROUTE_FAILURE,,
+R053,نرخ فعلی دلار ایران را اعلام کن و توضیح بده چه عواملی در ارتباط با بازار جهانی طلا بر آن اثر می‌گذارند.,MULTI_ROUTE,CLARIFICATION,0.8,MULTI_ROUTE_FAILURE,,
+R056,قیمت روز طلا را اعلام کن و تفاوت مظنه با قیمت هر گرم را توضیح بده.,MULTI_ROUTE,CLARIFICATION,0.8,MULTI_ROUTE_FAILURE,,
+R074,آخرین مهلت ثبت‌نام در بخشنامه موردنظر چه تاریخی است؟,RAG,CLARIFICATION,0.64,ROUTE_CONFUSION,,
+R083,قیمت ۴ گرم طلا را با نرخ لحظه‌ای محاسبه کن.,CLARIFICATION,MULTI_ROUTE,0.48,CLARIFICATION_FAILURE,,
+R088,جدیدترین آگهی‌های فروش طلای ۱۸ عیار در شیراز را نمایش بده.,DIVAR_SEARCH,MULTI_ROUTE,0.85,ROUTE_CONFUSION,,
+R095,با توجه به خبرهای امروز و قیمت فعلی طلا، قیمت طلا در آینده را پیش‌بینی کن.,MULTI_ROUTE,OUT_OF_SCOPE,0.62,MULTI_ROUTE_FAILURE,,
