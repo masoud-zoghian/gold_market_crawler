@@ -1,0 +1,208 @@
+{
+    "router": "hybrid",
+    "source": "hybrid_results_v1.json",
+    "classification": {
+        "total_records": 100,
+        "valid_predictions": 100,
+        "invalid_or_missing_predictions": 0,
+        "correct_predictions": 91,
+        "incorrect_predictions": 9,
+        "accuracy": 0.91,
+        "error_rate": 0.09,
+        "macro_precision": 0.9027,
+        "macro_recall": 0.9323,
+        "macro_f1": 0.9132,
+        "per_route": {
+            "RAG": {
+                "precision": 1.0,
+                "recall": 0.92,
+                "f1": 0.9583,
+                "support": 25
+            },
+            "RATE_API": {
+                "precision": 0.9231,
+                "recall": 1.0,
+                "f1": 0.96,
+                "support": 12
+            },
+            "DETERMINISTIC_CALCULATION": {
+                "precision": 0.9231,
+                "recall": 1.0,
+                "f1": 0.96,
+                "support": 12
+            },
+            "DIVAR_SEARCH": {
+                "precision": 1.0,
+                "recall": 0.9,
+                "f1": 0.9474,
+                "support": 10
+            },
+            "CLARIFICATION": {
+                "precision": 0.7778,
+                "recall": 0.9333,
+                "f1": 0.8485,
+                "support": 15
+            },
+            "OUT_OF_SCOPE": {
+                "precision": 0.8,
+                "recall": 1.0,
+                "f1": 0.8889,
+                "support": 4
+            },
+            "MULTI_ROUTE": {
+                "precision": 0.8947,
+                "recall": 0.7727,
+                "f1": 0.8293,
+                "support": 22
+            }
+        },
+        "confusion_matrix": {
+            "RAG": {
+                "RAG": 23,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 1,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 1,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0
+            },
+            "RATE_API": {
+                "RAG": 0,
+                "RATE_API": 12,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0
+            },
+            "DETERMINISTIC_CALCULATION": {
+                "RAG": 0,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 12,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0
+            },
+            "DIVAR_SEARCH": {
+                "RAG": 0,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 9,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 1
+            },
+            "CLARIFICATION": {
+                "RAG": 0,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 14,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 1
+            },
+            "OUT_OF_SCOPE": {
+                "RAG": 0,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 4,
+                "MULTI_ROUTE": 0
+            },
+            "MULTI_ROUTE": {
+                "RAG": 0,
+                "RATE_API": 1,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 3,
+                "OUT_OF_SCOPE": 1,
+                "MULTI_ROUTE": 17
+            }
+        }
+    },
+    "ambiguity": {
+        "ambiguous_samples": 15,
+        "non_ambiguous_samples": 85,
+        "true_positive": 14,
+        "false_positive": 4,
+        "false_negative": 1,
+        "true_negative": 81,
+        "precision": 0.7778,
+        "recall": 0.9333,
+        "f1": 0.8485
+    },
+    "error_analysis": {
+        "total_error_records": 9,
+        "error_distribution": {
+            "ROUTE_CONFUSION": 3,
+            "MULTI_ROUTE_FAILURE": 5,
+            "CLARIFICATION_FAILURE": 1
+        }
+    },
+    "latency": {
+        "successful_requests_with_latency": 100,
+        "average_seconds": 2.7321,
+        "median_seconds": 2.4766,
+        "p95_seconds": 4.1801,
+        "minimum_seconds": 1.6547,
+        "maximum_seconds": 5.035
+    },
+    "token_usage": {
+        "requests_with_usage": 100,
+        "total_input_tokens": 77215,
+        "total_output_tokens": 17224,
+        "total_tokens": 94439,
+        "average_tokens_per_record": 944.39
+    },
+    "confidence_calibration": {
+        "sample_count": 100,
+        "bin_count": 10,
+        "ece": 0.1063,
+        "bins": [
+            {
+                "range": "0.4-0.5",
+                "count": 1,
+                "average_confidence": 0.48,
+                "accuracy": 0,
+                "gap": 0.48
+            },
+            {
+                "range": "0.5-0.6",
+                "count": 10,
+                "average_confidence": 0.551,
+                "accuracy": 0.9,
+                "gap": 0.349
+            },
+            {
+                "range": "0.6-0.7",
+                "count": 12,
+                "average_confidence": 0.64,
+                "accuracy": 0.8333,
+                "gap": 0.1933
+            },
+            {
+                "range": "0.7-0.8",
+                "count": 10,
+                "average_confidence": 0.746,
+                "accuracy": 1,
+                "gap": 0.254
+            },
+            {
+                "range": "0.8-0.9",
+                "count": 35,
+                "average_confidence": 0.8326,
+                "accuracy": 0.8571,
+                "gap": 0.0246
+            },
+            {
+                "range": "0.9-1.0",
+                "count": 32,
+                "average_confidence": 0.9706,
+                "accuracy": 1,
+                "gap": 0.0294
+            }
+        ]
+    }
+}
