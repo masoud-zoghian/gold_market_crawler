@@ -1,0 +1,85 @@
+{
+  "experiment": "chunking_structure_comparison",
+  "tokenizer": "BAAI/bge-m3",
+  "max_tokens": 500,
+  "methods": {
+    "fixed_size": {
+      "method": "fixed_size",
+      "chunk_count": 122,
+      "document_count": 74,
+      "token_statistics": {
+        "min": 48,
+        "mean": 343.9590163934426,
+        "median": 356.0,
+        "max": 500,
+        "over_500": 0,
+        "stored_token_count_mismatches": 0
+      },
+      "size_distribution": {
+        "257-384": 19,
+        "385-500": 57,
+        "129-256": 40,
+        "1-128": 6
+      },
+      "overlap": {
+        "adjacent_pairs": 48,
+        "pairs_with_overlap": 35,
+        "overlap_rate": 0.7291666666666666,
+        "mean_overlap_tokens": 58.33333206176758,
+        "median_overlap_tokens": 80.0,
+        "max_overlap_tokens": 80
+      },
+      "structure": {
+        "heading_path_count": 0,
+        "heading_path_rate": 0.0,
+        "section_title_count": 0,
+        "content_type_distribution": {
+          "news": 50,
+          "notice": 11,
+          "faq": 61
+        },
+        "table_or_mixed_content_type_count": 0,
+        "markdown_table_marker_count": 0
+      }
+    },
+    "semantic": {
+      "method": "semantic",
+      "chunk_count": 122,
+      "document_count": 74,
+      "token_statistics": {
+        "min": 48,
+        "mean": 343.9672131147541,
+        "median": 356.0,
+        "max": 500,
+        "over_500": 0,
+        "stored_token_count_mismatches": 0
+      },
+      "size_distribution": {
+        "257-384": 18,
+        "385-500": 58,
+        "129-256": 40,
+        "1-128": 6
+      },
+      "overlap": {
+        "adjacent_pairs": 48,
+        "pairs_with_overlap": 36,
+        "overlap_rate": 0.75,
+        "mean_overlap_tokens": 60.0,
+        "median_overlap_tokens": 80.0,
+        "max_overlap_tokens": 80
+      },
+      "structure": {
+        "heading_path_count": 0,
+        "heading_path_rate": 0.0,
+        "section_title_count": 0,
+        "content_type_distribution": {
+          "news": 50,
+          "notice": 11,
+          "faq": 61
+        },
+        "table_or_mixed_content_type_count": 0,
+        "markdown_table_marker_count": 0
+      }
+    }
+  }
+}
