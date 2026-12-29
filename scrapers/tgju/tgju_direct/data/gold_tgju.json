@@ -1,0 +1,51 @@
+{
+    "source": "https://www.tgju.org/gold-chart",
+    "updated_at": "2026-12-17T17:27:41.462283+00:00",
+    "total_assets": 4,
+    "assets": {
+        "gold_18k": {
+            "name": "طلای 18 عیار",
+            "symbol": "geram18",
+            "unit": "ریال به ازای هر گرم",
+            "latest": {
+                "price": 251408000,
+                "fetched_at": "2026-12-17T17:27:41.462247+00:00",
+                "source_updated_at": "2026-12-17 16:59:56"
+            },
+            "history": []
+        },
+        "gold_24k": {
+            "name": "طلای 24 عیار",
+            "symbol": "geram24",
+            "unit": "ریال به ازای هر گرم",
+            "latest": {
+                "price": 335207000,
+                "fetched_at": "2026-12-17T17:27:41.462270+00:00",
+                "source_updated_at": "2026-12-17 16:59:56"
+            },
+            "history": []
+        },
+        "gold_mithqal": {
+            "name": "مثقال طلا",
+            "symbol": "mesghal",
+            "unit": "ریال به ازای هر مثقال",
+            "latest": {
+                "price": 1088990000,
+                "fetched_at": "2026-12-17T17:27:41.462276+00:00",
+                "source_updated_at": "2026-12-17 16:59:58"
+            },
+            "history": []
+        },
+        "gold_ounce": {
+            "name": "انس جهانی طلا",
+            "symbol": "ons",
+            "unit": "دلار به ازای هر انس",
+            "latest": {
+                "price": 3690.39,
+                "fetched_at": "2026-12-17T17:27:41.462280+00:00",
+                "source_updated_at": "2026-12-17 20:55:47"
+            },
+            "history": []
+        }
+    }
+}

@@ -1,0 +1,62 @@
+{
+    "source": "https://www.tgju.org/coin",
+    "updated_at": "2026-12-17T17:27:41.463971+00:00",
+    "total_assets": 5,
+    "assets": {
+        "emami": {
+            "name": "سکه امامی",
+            "symbol": "sekee",
+            "unit": "ریال به ازای هر سکه",
+            "latest": {
+                "price": 2539750000,
+                "fetched_at": "2026-12-17T17:27:41.463945+00:00",
+                "source_updated_at": "2026-12-17 16:59:58"
+            },
+            "history": []
+        },
+        "azadi": {
+            "name": "سکه بهار آزادی",
+            "symbol": "sekeb",
+            "unit": "ریال به ازای هر سکه",
+            "latest": {
+                "price": 2486000000,
+                "fetched_at": "2026-12-17T17:27:41.463958+00:00",
+                "source_updated_at": "2026-12-17 16:59:58"
+            },
+            "history": []
+        },
+        "half": {
+            "name": "نیم سکه",
+            "symbol": "nim",
+            "unit": "ریال به ازای هر سکه",
+            "latest": {
+                "price": 1329800000,
+                "fetched_at": "2026-12-17T17:27:41.463962+00:00",
+                "source_updated_at": "2026-12-17 13:53:13"
+            },
+            "history": []
+        },
+        "quarter": {
+            "name": "ربع سکه",
+            "symbol": "rob",
+            "unit": "ریال به ازای هر سکه",
+            "latest": {
+                "price": 718900000,
+                "fetched_at": "2026-12-17T17:27:41.463965+00:00",
+                "source_updated_at": "2026-12-17 14:43:36"
+            },
+            "history": []
+        },
+        "gerami": {
+            "name": "سکه گرمی",
+            "symbol": "gerami",
+            "unit": "ریال به ازای هر سکه",
+            "latest": {
+                "price": 360000000,
+                "fetched_at": "2026-12-17T17:27:41.463968+00:00",
+                "source_updated_at": "2026-12-17 11:10:17"
+            },
+            "history": []
+        }
+    }
+}

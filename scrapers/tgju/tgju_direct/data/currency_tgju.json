@@ -1,0 +1,51 @@
+{
+    "source": "https://www.tgju.org/currency",
+    "updated_at": "2026-12-17T17:27:41.465418+00:00",
+    "total_assets": 4,
+    "assets": {
+        "usd": {
+            "name": "دلار آمریکا",
+            "symbol": "price_dollar_rl",
+            "unit": "ریال",
+            "latest": {
+                "price": 2865000,
+                "fetched_at": "2026-12-17T17:27:41.465399+00:00",
+                "source_updated_at": "2026-12-17 16:59:58"
+            },
+            "history": []
+        },
+        "eur": {
+            "name": "یورو",
+            "symbol": "price_eur",
+            "unit": "ریال",
+            "latest": {
+                "price": 3104200,
+                "fetched_at": "2026-12-17T17:27:41.465410+00:00",
+                "source_updated_at": "2026-12-17 16:59:57"
+            },
+            "history": []
+        },
+        "aed": {
+            "name": "درهم امارات",
+            "symbol": "price_aed",
+            "unit": "ریال",
+            "latest": {
+                "price": 788810,
+                "fetched_at": "2026-12-17T17:27:41.465413+00:00",
+                "source_updated_at": "2026-12-17 16:59:57"
+            },
+            "history": []
+        },
+        "gbp": {
+            "name": "پوند انگلیس",
+            "symbol": "price_gbp",
+            "unit": "ریال",
+            "latest": {
+                "price": 3697000,
+                "fetched_at": "2026-12-17T17:27:41.465416+00:00",
+                "source_updated_at": "2026-12-17 16:59:57"
+            },
+            "history": []
+        }
+    }
+}
