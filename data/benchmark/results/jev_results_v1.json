@@ -1,0 +1,2413 @@
+{
+    "metadata": {
+        "model": "typesafe/jev-1.14",
+        "provider": "GapGPT",
+        "api_url": "https://api.gapgpt.app/v1/systemone",
+        "dataset": "routing_dataset_v1.json",
+        "total_records": 100,
+        "started_at": "2026-12-22T14:21:28.781698+00:00",
+        "completed_at": "2026-12-22T14:25:43.310357+00:00"
+    },
+    "results": [
+        {
+            "id": "R001",
+            "query": "مظنه طلا چیست و چطور محاسبه می‌شود؟",
+            "expected_route": "RAG",
+            "predicted_route": "RAG",
+            "confidence": 0.72,
+            "probabilities": {
+                "RAG": 0.76,
+                "RATE_API": 0.08,
+                "DETERMINISTIC_CALCULATION": 0.12,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0.01,
+                "OUT_OF_SCOPE": 0.02,
+                "MULTI_ROUTE": 0.01
+            },
+            "latency_seconds": 2.175,
+            "usage": {
+                "input_tokens": 513,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R002",
+            "query": "تفاوت طلای ۱۸ عیار و ۲۴ عیار چیست؟",
+            "expected_route": "RAG",
+            "predicted_route": "RAG",
+            "confidence": 0.93,
+            "probabilities": {
+                "RAG": 0.94,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0.06,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.083,
+            "usage": {
+                "input_tokens": 512,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R003",
+            "query": "قیمت لحظه‌ای طلای ۱۸ عیار را اعلام کن.",
+            "expected_route": "RATE_API",
+            "predicted_route": "RATE_API",
+            "confidence": 0.99,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0.99,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0.01,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.589,
+            "usage": {
+                "input_tokens": 513,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R004",
+            "query": "نرخ فعلی دلار و یورو چقدر است؟",
+            "expected_route": "RATE_API",
+            "predicted_route": "RATE_API",
+            "confidence": 0.99,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0.99,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0.01,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.407,
+            "usage": {
+                "input_tokens": 508,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R005",
+            "query": "قیمت ۳ گرم طلا با نرخ هر گرم ۱۰ میلیون تومان چقدر می‌شود؟",
+            "expected_route": "DETERMINISTIC_CALCULATION",
+            "predicted_route": "DETERMINISTIC_CALCULATION",
+            "confidence": 1,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 1,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.453,
+            "usage": {
+                "input_tokens": 516,
+                "output_tokens": 95
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R006",
+            "query": "ارزش ۲.۵ گرم طلا با نرخ هر گرم ۸ میلیون تومان را حساب کن.",
+            "expected_route": "DETERMINISTIC_CALCULATION",
+            "predicted_route": "DETERMINISTIC_CALCULATION",
+            "confidence": 1,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 1,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.133,
+            "usage": {
+                "input_tokens": 510,
+                "output_tokens": 95
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R007",
+            "query": "آگهی‌های فروش طلای دست‌دوم در تهران را پیدا کن.",
+            "expected_route": "DIVAR_SEARCH",
+            "predicted_route": "DIVAR_SEARCH",
+            "confidence": 0.7,
+            "probabilities": {
+                "RAG": 0.02,
+                "RATE_API": 0.01,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0.74,
+                "CLARIFICATION": 0.01,
+                "OUT_OF_SCOPE": 0.22,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.16,
+            "usage": {
+                "input_tokens": 510,
+                "output_tokens": 89
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R008",
+            "query": "آگهی‌های خرید سکه امامی در شیراز را نمایش بده.",
+            "expected_route": "DIVAR_SEARCH",
+            "predicted_route": "DIVAR_SEARCH",
+            "confidence": 0.88,
+            "probabilities": {
+                "RAG": 0.01,
+                "RATE_API": 0.01,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0.9,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0.08,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.07,
+            "usage": {
+                "input_tokens": 515,
+                "output_tokens": 89
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R009",
+            "query": "قیمت این قطعه طلا را حساب کن.",
+            "expected_route": "CLARIFICATION",
+            "predicted_route": "CLARIFICATION",
+            "confidence": 0.64,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0.07,
+                "DETERMINISTIC_CALCULATION": 0.14,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0.69,
+                "OUT_OF_SCOPE": 0.01,
+                "MULTI_ROUTE": 0.09
+            },
+            "latency_seconds": 1.34,
+            "usage": {
+                "input_tokens": 503,
+                "output_tokens": 91
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R010",
+            "query": "می‌خواهم قیمت طلا را بدانم.",
+            "expected_route": "CLARIFICATION",
+            "predicted_route": "RATE_API",
+            "confidence": 0.98,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0.98,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0.01,
+                "OUT_OF_SCOPE": 0.01,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.236,
+            "usage": {
+                "input_tokens": 504,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R011",
+            "query": "آب‌وهوای تهران در روزهای آینده چطور است؟",
+            "expected_route": "OUT_OF_SCOPE",
+            "predicted_route": "OUT_OF_SCOPE",
+            "confidence": 0.79,
+            "probabilities": {
+                "RAG": 0.1,
+                "RATE_API": 0.05,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0.03,
+                "OUT_OF_SCOPE": 0.82,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.652,
+            "usage": {
+                "input_tokens": 510,
+                "output_tokens": 89
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R012",
+            "query": "آگهی‌های خرید طلای دست‌دوم در کرج را پیدا کن.",
+            "expected_route": "DIVAR_SEARCH",
+            "predicted_route": "DIVAR_SEARCH",
+            "confidence": 0.84,
+            "probabilities": {
+                "RAG": 0.01,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0.86,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0.13,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.043,
+            "usage": {
+                "input_tokens": 513,
+                "output_tokens": 89
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R013",
+            "query": "آمار رسمی تولید یک معدن طلای مشخص در سال جاری را ارائه کن.",
+            "expected_route": "RAG",
+            "predicted_route": "CLARIFICATION",
+            "confidence": 0.79,
+            "probabilities": {
+                "RAG": 0.12,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0.82,
+                "OUT_OF_SCOPE": 0.06,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.286,
+            "usage": {
+                "input_tokens": 510,
+                "output_tokens": 91
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R014",
+            "query": "آخرین بخشنامه منتشرشده در اسناد فعلی درباره فعالیت واحدهای صنفی را پیدا کن.",
+            "expected_route": "RAG",
+            "predicted_route": "RAG",
+            "confidence": 0.89,
+            "probabilities": {
+                "RAG": 0.91,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0.03,
+                "OUT_OF_SCOPE": 0.06,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 2.818,
+            "usage": {
+                "input_tokens": 536,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R015",
+            "query": "قیمت امروز طلای ۱۸ عیار را بگیر و قیمت ۵ گرم را حساب کن.",
+            "expected_route": "MULTI_ROUTE",
+            "predicted_route": "MULTI_ROUTE",
+            "confidence": 0.58,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0.35,
+                "DETERMINISTIC_CALCULATION": 0.01,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0.64
+            },
+            "latency_seconds": 1.404,
+            "usage": {
+                "input_tokens": 516,
+                "output_tokens": 90
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R016",
+            "query": "مفهوم اجرت ساخت را توضیح بده و قیمت روز طلا را هم اعلام کن.",
+            "expected_route": "MULTI_ROUTE",
+            "predicted_route": "MULTI_ROUTE",
+            "confidence": 0.72,
+            "probabilities": {
+                "RAG": 0.02,
+                "RATE_API": 0.21,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0.01,
+                "MULTI_ROUTE": 0.76
+            },
+            "latency_seconds": 0.923,
+            "usage": {
+                "input_tokens": 516,
+                "output_tokens": 90
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R017",
+            "query": "هر اونس تروا چند گرم است؟",
+            "expected_route": "RAG",
+            "predicted_route": "DETERMINISTIC_CALCULATION",
+            "confidence": 0.54,
+            "probabilities": {
+                "RAG": 0.37,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 0.61,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0.02,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.137,
+            "usage": {
+                "input_tokens": 499,
+                "output_tokens": 95
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R018",
+            "query": "چرا عیار طلای ۲۴ از طلای ۱۸ بیشتر است؟",
+            "expected_route": "RAG",
+            "predicted_route": "RAG",
+            "confidence": 0.88,
+            "probabilities": {
+                "RAG": 0.9,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 0.02,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0.08,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 2.42,
+            "usage": {
+                "input_tokens": 511,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R019",
+            "query": "اجرت ساخت طلا چیست؟",
+            "expected_route": "RAG",
+            "predicted_route": "RAG",
+            "confidence": 0.54,
+            "probabilities": {
+                "RAG": 0.61,
+                "RATE_API": 0.3,
+                "DETERMINISTIC_CALCULATION": 0.01,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0.03,
+                "OUT_OF_SCOPE": 0.05,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 0.947,
+            "usage": {
+                "input_tokens": 496,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R020",
+            "query": "قیمت لحظه‌ای طلای ۲۴ عیار را بگو.",
+            "expected_route": "RATE_API",
+            "predicted_route": "RATE_API",
+            "confidence": 0.99,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0.99,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0.01,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.298,
+            "usage": {
+                "input_tokens": 514,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R021",
+            "query": "قیمت روز نیم‌سکه و ربع‌سکه چقدر است؟",
+            "expected_route": "RATE_API",
+            "predicted_route": "RATE_API",
+            "confidence": 0.99,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0.99,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0.01,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.557,
+            "usage": {
+                "input_tokens": 511,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R022",
+            "query": "نرخ فعلی پوند انگلیس را اعلام کن.",
+            "expected_route": "RATE_API",
+            "predicted_route": "RATE_API",
+            "confidence": 0.98,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0.98,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0.01,
+                "OUT_OF_SCOPE": 0.01,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 2.05,
+            "usage": {
+                "input_tokens": 509,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R023",
+            "query": "ارزش ۴ گرم طلا با قیمت هر گرم ۱۸ میلیون تومان چقدر است؟",
+            "expected_route": "DETERMINISTIC_CALCULATION",
+            "predicted_route": "DETERMINISTIC_CALCULATION",
+            "confidence": 1,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 1,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.623,
+            "usage": {
+                "input_tokens": 512,
+                "output_tokens": 95
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R024",
+            "query": "قیمت ۲.۵ گرم طلا با نرخ هر گرم ۲۲ میلیون تومان و بدون اجرت چقدر می‌شود؟",
+            "expected_route": "DETERMINISTIC_CALCULATION",
+            "predicted_route": "DETERMINISTIC_CALCULATION",
+            "confidence": 1,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 1,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.863,
+            "usage": {
+                "input_tokens": 524,
+                "output_tokens": 95
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R025",
+            "query": "قیمت ۳ گرم طلا با نرخ هر گرم ۲۰ میلیون تومان به‌علاوه ۷ درصد سود را حساب کن.",
+            "expected_route": "DETERMINISTIC_CALCULATION",
+            "predicted_route": "DETERMINISTIC_CALCULATION",
+            "confidence": 1,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 1,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.189,
+            "usage": {
+                "input_tokens": 520,
+                "output_tokens": 95
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R026",
+            "query": "آگهی‌های فروش سکه امامی در تهران را پیدا کن.",
+            "expected_route": "DIVAR_SEARCH",
+            "predicted_route": "DIVAR_SEARCH",
+            "confidence": 0.62,
+            "probabilities": {
+                "RAG": 0.06,
+                "RATE_API": 0.02,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0.67,
+                "CLARIFICATION": 0.01,
+                "OUT_OF_SCOPE": 0.24,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 4.18,
+            "usage": {
+                "input_tokens": 509,
+                "output_tokens": 89
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R027",
+            "query": "آگهی‌های خرید طلای دست‌دوم در اصفهان را پیدا کن.",
+            "expected_route": "DIVAR_SEARCH",
+            "predicted_route": "DIVAR_SEARCH",
+            "confidence": 0.86,
+            "probabilities": {
+                "RAG": 0.01,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0.88,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0.11,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.428,
+            "usage": {
+                "input_tokens": 515,
+                "output_tokens": 89
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R028",
+            "query": "قیمت طلا را برای من محاسبه کن.",
+            "expected_route": "CLARIFICATION",
+            "predicted_route": "RATE_API",
+            "confidence": 0.56,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0.62,
+                "DETERMINISTIC_CALCULATION": 0.05,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0.31,
+                "OUT_OF_SCOPE": 0.01,
+                "MULTI_ROUTE": 0.01
+            },
+            "latency_seconds": 4.341,
+            "usage": {
+                "input_tokens": 505,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R029",
+            "query": "قیمت چند گرم طلا چقدر می‌شود؟",
+            "expected_route": "CLARIFICATION",
+            "predicted_route": "RATE_API",
+            "confidence": 0.52,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0.59,
+                "DETERMINISTIC_CALCULATION": 0.01,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0.38,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0.02
+            },
+            "latency_seconds": 2.488,
+            "usage": {
+                "input_tokens": 506,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R030",
+            "query": "آگهی‌های فروش سکه در کرمان را نمایش بده.",
+            "expected_route": "DIVAR_SEARCH",
+            "predicted_route": "DIVAR_SEARCH",
+            "confidence": 0.84,
+            "probabilities": {
+                "RAG": 0.01,
+                "RATE_API": 0.01,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0.86,
+                "CLARIFICATION": 0.01,
+                "OUT_OF_SCOPE": 0.11,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.725,
+            "usage": {
+                "input_tokens": 511,
+                "output_tokens": 89
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R031",
+            "query": "آگهی‌های خرید طلای آب‌شده در یزد را پیدا کن.",
+            "expected_route": "DIVAR_SEARCH",
+            "predicted_route": "DIVAR_SEARCH",
+            "confidence": 0.81,
+            "probabilities": {
+                "RAG": 0.03,
+                "RATE_API": 0.01,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0.84,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0.12,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.984,
+            "usage": {
+                "input_tokens": 513,
+                "output_tokens": 89
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R032",
+            "query": "آمار رسمی صادرات طلا در سال ۱۴۰۴ را ارائه کن.",
+            "expected_route": "RAG",
+            "predicted_route": "RAG",
+            "confidence": 0.65,
+            "probabilities": {
+                "RAG": 0.7,
+                "RATE_API": 0.02,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0.03,
+                "OUT_OF_SCOPE": 0.25,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.249,
+            "usage": {
+                "input_tokens": 506,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R033",
+            "query": "تعداد رسمی واحدهای صنفی فعال طلا و جواهر در کشور چقدر است؟",
+            "expected_route": "RAG",
+            "predicted_route": "RAG",
+            "confidence": 0.79,
+            "probabilities": {
+                "RAG": 0.82,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0.02,
+                "OUT_OF_SCOPE": 0.16,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.194,
+            "usage": {
+                "input_tokens": 523,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R034",
+            "query": "قیمت روز طلای ۱۸ عیار را بگیر و ارزش ۷ گرم را محاسبه کن.",
+            "expected_route": "MULTI_ROUTE",
+            "predicted_route": "MULTI_ROUTE",
+            "confidence": 0.66,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0.29,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0.71
+            },
+            "latency_seconds": 1.154,
+            "usage": {
+                "input_tokens": 522,
+                "output_tokens": 90
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R035",
+            "query": "مفهوم مظنه را توضیح بده و قیمت فعلی طلای ۱۸ عیار را هم بگو.",
+            "expected_route": "MULTI_ROUTE",
+            "predicted_route": "MULTI_ROUTE",
+            "confidence": 0.71,
+            "probabilities": {
+                "RAG": 0.01,
+                "RATE_API": 0.24,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0.75
+            },
+            "latency_seconds": 1.42,
+            "usage": {
+                "input_tokens": 529,
+                "output_tokens": 90
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R036",
+            "query": "نرخ فعلی دلار را بگیر و حساب کن ۵۰ میلیون تومان چند دلار می‌شود.",
+            "expected_route": "MULTI_ROUTE",
+            "predicted_route": "MULTI_ROUTE",
+            "confidence": 0.76,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0.21,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0.79
+            },
+            "latency_seconds": 1.23,
+            "usage": {
+                "input_tokens": 516,
+                "output_tokens": 90
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R037",
+            "query": "چرا قیمت طلای ۱۸ عیار از روی مظنه محاسبه می‌شود؟",
+            "expected_route": "RAG",
+            "predicted_route": "RAG",
+            "confidence": 0.87,
+            "probabilities": {
+                "RAG": 0.89,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 0.01,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0.1,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.377,
+            "usage": {
+                "input_tokens": 521,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R038",
+            "query": "حباب طلای آب‌شده چیست؟",
+            "expected_route": "RAG",
+            "predicted_route": "RAG",
+            "confidence": 0.91,
+            "probabilities": {
+                "RAG": 0.92,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0.08,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.433,
+            "usage": {
+                "input_tokens": 501,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R039",
+            "query": "سود فروشنده در محاسبه قیمت یک قطعه طلا چگونه محاسبه می‌شود؟",
+            "expected_route": "RAG",
+            "predicted_route": "RAG",
+            "confidence": 0.5,
+            "probabilities": {
+                "RAG": 0.57,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 0.4,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0.01,
+                "OUT_OF_SCOPE": 0.02,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.151,
+            "usage": {
+                "input_tokens": 529,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R040",
+            "query": "قیمت فعلی هر مثقال طلای آب‌شده چقدر است؟",
+            "expected_route": "RATE_API",
+            "predicted_route": "RATE_API",
+            "confidence": 1,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 1,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.424,
+            "usage": {
+                "input_tokens": 518,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R041",
+            "query": "نرخ امروز یورو و درهم امارات را اعلام کن.",
+            "expected_route": "RATE_API",
+            "predicted_route": "RATE_API",
+            "confidence": 0.99,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0.99,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0.01,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.247,
+            "usage": {
+                "input_tokens": 510,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R042",
+            "query": "قیمت ۵ گرم طلا با نرخ هر گرم ۲۰ میلیون تومان چقدر می‌شود؟",
+            "expected_route": "DETERMINISTIC_CALCULATION",
+            "predicted_route": "DETERMINISTIC_CALCULATION",
+            "confidence": 1,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 1,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.246,
+            "usage": {
+                "input_tokens": 516,
+                "output_tokens": 95
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R043",
+            "query": "با نرخ دلار ۱۲۰ هزار تومان، ۳۰۰ میلیون تومان چند دلار می‌شود؟",
+            "expected_route": "DETERMINISTIC_CALCULATION",
+            "predicted_route": "DETERMINISTIC_CALCULATION",
+            "confidence": 1,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 1,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.208,
+            "usage": {
+                "input_tokens": 510,
+                "output_tokens": 95
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R044",
+            "query": "قیمت ۲ گرم طلا را حساب کن.",
+            "expected_route": "CLARIFICATION",
+            "predicted_route": "RATE_API",
+            "confidence": 0.6,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0.66,
+                "DETERMINISTIC_CALCULATION": 0.06,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0.07,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0.21
+            },
+            "latency_seconds": 1.409,
+            "usage": {
+                "input_tokens": 500,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R045",
+            "query": "قیمت این مقدار طلا چقدر می‌شود؟",
+            "expected_route": "CLARIFICATION",
+            "predicted_route": "CLARIFICATION",
+            "confidence": 0.58,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0.26,
+                "DETERMINISTIC_CALCULATION": 0.04,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0.64,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0.06
+            },
+            "latency_seconds": 1.711,
+            "usage": {
+                "input_tokens": 506,
+                "output_tokens": 91
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R046",
+            "query": "آگهی‌های فروش طلای آب‌شده در تهران را پیدا کن و از ارزان‌ترین مرتب کن.",
+            "expected_route": "DIVAR_SEARCH",
+            "predicted_route": "DIVAR_SEARCH",
+            "confidence": 0.58,
+            "probabilities": {
+                "RAG": 0.02,
+                "RATE_API": 0.05,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0.64,
+                "CLARIFICATION": 0.01,
+                "OUT_OF_SCOPE": 0.26,
+                "MULTI_ROUTE": 0.02
+            },
+            "latency_seconds": 1.059,
+            "usage": {
+                "input_tokens": 528,
+                "output_tokens": 89
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R047",
+            "query": "آگهی‌های فروش سکه را پیدا کن و قیمت روز سکه امامی را هم اعلام کن.",
+            "expected_route": "MULTI_ROUTE",
+            "predicted_route": "MULTI_ROUTE",
+            "confidence": 0.77,
+            "probabilities": {
+                "RAG": 0.01,
+                "RATE_API": 0.09,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0.08,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0.02,
+                "MULTI_ROUTE": 0.8
+            },
+            "latency_seconds": 1.184,
+            "usage": {
+                "input_tokens": 517,
+                "output_tokens": 90
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R048",
+            "query": "قیمت روز طلا را بگو و اجرت ساخت را هم توضیح بده.",
+            "expected_route": "MULTI_ROUTE",
+            "predicted_route": "MULTI_ROUTE",
+            "confidence": 0.5,
+            "probabilities": {
+                "RAG": 0.02,
+                "RATE_API": 0.41,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0.57
+            },
+            "latency_seconds": 1.113,
+            "usage": {
+                "input_tokens": 515,
+                "output_tokens": 90
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R049",
+            "query": "قیمت فعلی طلای ۱۸ عیار را بگیر و ارزش ۳.۵ گرم را محاسبه کن.",
+            "expected_route": "MULTI_ROUTE",
+            "predicted_route": "MULTI_ROUTE",
+            "confidence": 0.68,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0.26,
+                "DETERMINISTIC_CALCULATION": 0.01,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0.73
+            },
+            "latency_seconds": 1.105,
+            "usage": {
+                "input_tokens": 528,
+                "output_tokens": 90
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R050",
+            "query": "آب‌وهوای تهران را بگو و نرخ فعلی دلار را هم اعلام کن.",
+            "expected_route": "MULTI_ROUTE",
+            "predicted_route": "MULTI_ROUTE",
+            "confidence": 0.93,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0.05,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0.01,
+                "MULTI_ROUTE": 0.94
+            },
+            "latency_seconds": 1.481,
+            "usage": {
+                "input_tokens": 512,
+                "output_tokens": 90
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R051",
+            "query": "آخرین دستورالعمل تمدید پروانه کسب را پیدا کن.",
+            "expected_route": "RAG",
+            "predicted_route": "RAG",
+            "confidence": 0.79,
+            "probabilities": {
+                "RAG": 0.82,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0.05,
+                "OUT_OF_SCOPE": 0.13,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.262,
+            "usage": {
+                "input_tokens": 521,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R052",
+            "query": "شرایط تمدید پروانه کسب را طبق اسناد موجود توضیح بده.",
+            "expected_route": "RAG",
+            "predicted_route": "RAG",
+            "confidence": 0.91,
+            "probabilities": {
+                "RAG": 0.92,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0.05,
+                "OUT_OF_SCOPE": 0.03,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.432,
+            "usage": {
+                "input_tokens": 524,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R053",
+            "query": "نرخ فعلی دلار ایران را اعلام کن و توضیح بده چه عواملی در ارتباط با بازار جهانی طلا بر آن اثر می‌گذارند.",
+            "expected_route": "MULTI_ROUTE",
+            "predicted_route": "RATE_API",
+            "confidence": 0.64,
+            "probabilities": {
+                "RAG": 0.01,
+                "RATE_API": 0.69,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0.3
+            },
+            "latency_seconds": 1.596,
+            "usage": {
+                "input_tokens": 535,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R054",
+            "query": "برای فروشگاه من یک ربات تلگرام طراحی کن.",
+            "expected_route": "OUT_OF_SCOPE",
+            "predicted_route": "OUT_OF_SCOPE",
+            "confidence": 0.57,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0.37,
+                "OUT_OF_SCOPE": 0.63,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.358,
+            "usage": {
+                "input_tokens": 513,
+                "output_tokens": 89
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R055",
+            "query": "بر اساس خبرهای موجود، وضعیت بازار طلا را تحلیل کن.",
+            "expected_route": "RAG",
+            "predicted_route": "RAG",
+            "confidence": 0.53,
+            "probabilities": {
+                "RAG": 0.6,
+                "RATE_API": 0.22,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0.02,
+                "OUT_OF_SCOPE": 0.14,
+                "MULTI_ROUTE": 0.02
+            },
+            "latency_seconds": 1.245,
+            "usage": {
+                "input_tokens": 505,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R056",
+            "query": "قیمت روز طلا را اعلام کن و تفاوت مظنه با قیمت هر گرم را توضیح بده.",
+            "expected_route": "MULTI_ROUTE",
+            "predicted_route": "RATE_API",
+            "confidence": 0.43,
+            "probabilities": {
+                "RAG": 0.01,
+                "RATE_API": 0.51,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0.48
+            },
+            "latency_seconds": 3.52,
+            "usage": {
+                "input_tokens": 522,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R057",
+            "query": "مثقال طلا چیست؟",
+            "expected_route": "RAG",
+            "predicted_route": "RAG",
+            "confidence": 0.92,
+            "probabilities": {
+                "RAG": 0.93,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0.07,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.753,
+            "usage": {
+                "input_tokens": 496,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R058",
+            "query": "چرا قیمت طلای ۱۸ عیار و ۲۴ عیار با هم فرق دارد؟",
+            "expected_route": "RAG",
+            "predicted_route": "RAG",
+            "confidence": 0.91,
+            "probabilities": {
+                "RAG": 0.92,
+                "RATE_API": 0.01,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0.07,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.003,
+            "usage": {
+                "input_tokens": 514,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R059",
+            "query": "منظور از حباب قیمت طلا چیست؟",
+            "expected_route": "RAG",
+            "predicted_route": "RAG",
+            "confidence": 0.89,
+            "probabilities": {
+                "RAG": 0.91,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0.09,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.107,
+            "usage": {
+                "input_tokens": 502,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R060",
+            "query": "قیمت فعلی هر گرم طلای ۱۸ عیار چقدر است؟",
+            "expected_route": "RATE_API",
+            "predicted_route": "RATE_API",
+            "confidence": 1,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 1,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.24,
+            "usage": {
+                "input_tokens": 515,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R061",
+            "query": "الان هر گرم طلای ۱۸ چند تومان است؟",
+            "expected_route": "RATE_API",
+            "predicted_route": "RATE_API",
+            "confidence": 1,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 1,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 0.942,
+            "usage": {
+                "input_tokens": 503,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R062",
+            "query": "قیمت دلار در حال حاضر چقدر است؟",
+            "expected_route": "RATE_API",
+            "predicted_route": "RATE_API",
+            "confidence": 0.99,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0.99,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0.01,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.96,
+            "usage": {
+                "input_tokens": 501,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R063",
+            "query": "ارزش ۵ سکه گرمی با قیمت هر سکه ۲۰ میلیون تومان چقدر می‌شود؟",
+            "expected_route": "DETERMINISTIC_CALCULATION",
+            "predicted_route": "DETERMINISTIC_CALCULATION",
+            "confidence": 1,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 1,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.081,
+            "usage": {
+                "input_tokens": 522,
+                "output_tokens": 95
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R064",
+            "query": "با بودجه ۲۵۰ میلیون تومان و قیمت هر گرم ۲۵ میلیون تومان، چند گرم طلا می‌توانم بخرم؟",
+            "expected_route": "DETERMINISTIC_CALCULATION",
+            "predicted_route": "DETERMINISTIC_CALCULATION",
+            "confidence": 1,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 1,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.265,
+            "usage": {
+                "input_tokens": 525,
+                "output_tokens": 95
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R065",
+            "query": "ارزش ۱۰ گرم طلا را با قیمت امروز محاسبه کن.",
+            "expected_route": "CLARIFICATION",
+            "predicted_route": "RATE_API",
+            "confidence": 0.59,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0.65,
+                "DETERMINISTIC_CALCULATION": 0.01,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0.01,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0.33
+            },
+            "latency_seconds": 1.385,
+            "usage": {
+                "input_tokens": 510,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R066",
+            "query": "قیمت روز طلای ۱۸ عیار را اعلام کن و اجرت ساخت را توضیح بده.",
+            "expected_route": "MULTI_ROUTE",
+            "predicted_route": "RATE_API",
+            "confidence": 0.45,
+            "probabilities": {
+                "RAG": 0.02,
+                "RATE_API": 0.53,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0.45
+            },
+            "latency_seconds": 1.76,
+            "usage": {
+                "input_tokens": 521,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R067",
+            "query": "نرخ فعلی یورو را بگیر و حساب کن ۱۰۰ میلیون تومان چند یورو می‌شود.",
+            "expected_route": "MULTI_ROUTE",
+            "predicted_route": "MULTI_ROUTE",
+            "confidence": 0.72,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0.23,
+                "DETERMINISTIC_CALCULATION": 0.01,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0.76
+            },
+            "latency_seconds": 2.218,
+            "usage": {
+                "input_tokens": 525,
+                "output_tokens": 90
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R068",
+            "query": "برای محاسبه قیمت طلا راهنمایی‌ام کن.",
+            "expected_route": "CLARIFICATION",
+            "predicted_route": "DETERMINISTIC_CALCULATION",
+            "confidence": 0.43,
+            "probabilities": {
+                "RAG": 0.04,
+                "RATE_API": 0.25,
+                "DETERMINISTIC_CALCULATION": 0.51,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0.16,
+                "OUT_OF_SCOPE": 0.01,
+                "MULTI_ROUTE": 0.03
+            },
+            "latency_seconds": 1.474,
+            "usage": {
+                "input_tokens": 514,
+                "output_tokens": 95
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R069",
+            "query": "قیمتش چنده؟",
+            "expected_route": "CLARIFICATION",
+            "predicted_route": "CLARIFICATION",
+            "confidence": 0.92,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0.04,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0.93,
+                "OUT_OF_SCOPE": 0.03,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 0.873,
+            "usage": {
+                "input_tokens": 497,
+                "output_tokens": 91
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R070",
+            "query": "آگهی فروش طلا را پیدا کن.",
+            "expected_route": "CLARIFICATION",
+            "predicted_route": "DIVAR_SEARCH",
+            "confidence": 0.82,
+            "probabilities": {
+                "RAG": 0.02,
+                "RATE_API": 0.01,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0.85,
+                "CLARIFICATION": 0.03,
+                "OUT_OF_SCOPE": 0.09,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 0.921,
+            "usage": {
+                "input_tokens": 498,
+                "output_tokens": 89
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R071",
+            "query": "برای سرمایه‌گذاری در بورس چه سهمی بخرم؟",
+            "expected_route": "OUT_OF_SCOPE",
+            "predicted_route": "OUT_OF_SCOPE",
+            "confidence": 0.63,
+            "probabilities": {
+                "RAG": 0.02,
+                "RATE_API": 0.01,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0.29,
+                "OUT_OF_SCOPE": 0.68,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.358,
+            "usage": {
+                "input_tokens": 509,
+                "output_tokens": 89
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R072",
+            "query": "قیمت تاریخی نقره در سال ۱۳۹۰ چقدر بوده است؟",
+            "expected_route": "RAG",
+            "predicted_route": "RAG",
+            "confidence": 0.62,
+            "probabilities": {
+                "RAG": 0.67,
+                "RATE_API": 0.13,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0.01,
+                "OUT_OF_SCOPE": 0.19,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.762,
+            "usage": {
+                "input_tokens": 516,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R073",
+            "query": "طبق خبر مربوط به احتیاط خریداران طلا، چه عواملی باعث تردید خریداران شده‌اند؟",
+            "expected_route": "RAG",
+            "predicted_route": "RAG",
+            "confidence": 0.76,
+            "probabilities": {
+                "RAG": 0.79,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0.09,
+                "OUT_OF_SCOPE": 0.12,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.539,
+            "usage": {
+                "input_tokens": 535,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R074",
+            "query": "آخرین مهلت ثبت‌نام در بخشنامه موردنظر چه تاریخی است؟",
+            "expected_route": "RAG",
+            "predicted_route": "CLARIFICATION",
+            "confidence": 0.64,
+            "probabilities": {
+                "RAG": 0.3,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0.69,
+                "OUT_OF_SCOPE": 0.01,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.442,
+            "usage": {
+                "input_tokens": 526,
+                "output_tokens": 91
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R075",
+            "query": "آگهی‌های فروش سکه در تهران را پیدا کن و قیمت آگهی‌ها را با قیمت روز سکه مقایسه کن.",
+            "expected_route": "MULTI_ROUTE",
+            "predicted_route": "MULTI_ROUTE",
+            "confidence": 0.59,
+            "probabilities": {
+                "RAG": 0.01,
+                "RATE_API": 0.08,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0.13,
+                "CLARIFICATION": 0.01,
+                "OUT_OF_SCOPE": 0.12,
+                "MULTI_ROUTE": 0.65
+            },
+            "latency_seconds": 1.55,
+            "usage": {
+                "input_tokens": 528,
+                "output_tokens": 90
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R076",
+            "query": "مظنه را توضیح بده، قیمت روز طلا را اعلام کن و ارزش ۵ گرم را محاسبه کن.",
+            "expected_route": "MULTI_ROUTE",
+            "predicted_route": "MULTI_ROUTE",
+            "confidence": 0.86,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0.1,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0.01,
+                "OUT_OF_SCOPE": 0.01,
+                "MULTI_ROUTE": 0.88
+            },
+            "latency_seconds": 3.502,
+            "usage": {
+                "input_tokens": 523,
+                "output_tokens": 90
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R077",
+            "query": "تفاوت مظنه طلا با قیمت هر گرم طلای ۱۸ عیار چیست؟",
+            "expected_route": "RAG",
+            "predicted_route": "RAG",
+            "confidence": 0.84,
+            "probabilities": {
+                "RAG": 0.86,
+                "RATE_API": 0.03,
+                "DETERMINISTIC_CALCULATION": 0.08,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0.03,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.647,
+            "usage": {
+                "input_tokens": 516,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R078",
+            "query": "تفاوت طلای آب‌شده با طلای ساخته‌شده چیست؟",
+            "expected_route": "RAG",
+            "predicted_route": "RAG",
+            "confidence": 0.88,
+            "probabilities": {
+                "RAG": 0.9,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0.1,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.448,
+            "usage": {
+                "input_tokens": 512,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R079",
+            "query": "قیمت امروز طلای ۱۸ عیار را می‌خواهم، نه قیمت روزهای قبل.",
+            "expected_route": "RATE_API",
+            "predicted_route": "RATE_API",
+            "confidence": 1,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 1,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 2.443,
+            "usage": {
+                "input_tokens": 521,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R080",
+            "query": "نرخ فعلی لیر ترکیه و یوان چین را اعلام کن.",
+            "expected_route": "RATE_API",
+            "predicted_route": "RATE_API",
+            "confidence": 0.99,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0.99,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0.01,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.721,
+            "usage": {
+                "input_tokens": 514,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R081",
+            "query": "ارزش ۱.۷۵ گرم طلا با نرخ هر گرم ۲۴ میلیون تومان چقدر می‌شود؟",
+            "expected_route": "DETERMINISTIC_CALCULATION",
+            "predicted_route": "DETERMINISTIC_CALCULATION",
+            "confidence": 1,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 1,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.726,
+            "usage": {
+                "input_tokens": 519,
+                "output_tokens": 95
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R082",
+            "query": "۱۲ درصد از ۵۰۰ میلیون تومان چقدر است؟",
+            "expected_route": "DETERMINISTIC_CALCULATION",
+            "predicted_route": "DETERMINISTIC_CALCULATION",
+            "confidence": 1,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 1,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.831,
+            "usage": {
+                "input_tokens": 503,
+                "output_tokens": 95
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R083",
+            "query": "قیمت ۴ گرم طلا را با نرخ لحظه‌ای محاسبه کن.",
+            "expected_route": "CLARIFICATION",
+            "predicted_route": "MULTI_ROUTE",
+            "confidence": 0.48,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0.43,
+                "DETERMINISTIC_CALCULATION": 0.01,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0.01,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0.55
+            },
+            "latency_seconds": 1.539,
+            "usage": {
+                "input_tokens": 516,
+                "output_tokens": 90
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R084",
+            "query": "قیمت سکه چقدر است؟",
+            "expected_route": "CLARIFICATION",
+            "predicted_route": "RATE_API",
+            "confidence": 0.93,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0.94,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0.04,
+                "OUT_OF_SCOPE": 0.02,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.154,
+            "usage": {
+                "input_tokens": 500,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R085",
+            "query": "آگهی‌های فروش طلا را در یک محدوده نزدیک پیدا کن.",
+            "expected_route": "CLARIFICATION",
+            "predicted_route": "DIVAR_SEARCH",
+            "confidence": 0.67,
+            "probabilities": {
+                "RAG": 0.01,
+                "RATE_API": 0.01,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0.72,
+                "CLARIFICATION": 0.16,
+                "OUT_OF_SCOPE": 0.1,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.548,
+            "usage": {
+                "input_tokens": 512,
+                "output_tokens": 89
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R086",
+            "query": "قیمت رسمی لحظه‌ای طلا در بورس نیویورک را از منبع رسمی همان بورس دریافت کن.",
+            "expected_route": "OUT_OF_SCOPE",
+            "predicted_route": "RATE_API",
+            "confidence": 0.93,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0.94,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0.06,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.731,
+            "usage": {
+                "input_tokens": 525,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R087",
+            "query": "میزان تولید یک معدن مشخص در سال جاری چقدر بوده است؟",
+            "expected_route": "RAG",
+            "predicted_route": "CLARIFICATION",
+            "confidence": 0.84,
+            "probabilities": {
+                "RAG": 0.11,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0.86,
+                "OUT_OF_SCOPE": 0.03,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.362,
+            "usage": {
+                "input_tokens": 510,
+                "output_tokens": 91
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R088",
+            "query": "جدیدترین آگهی‌های فروش طلای ۱۸ عیار در شیراز را نمایش بده.",
+            "expected_route": "DIVAR_SEARCH",
+            "predicted_route": "DIVAR_SEARCH",
+            "confidence": 0.67,
+            "probabilities": {
+                "RAG": 0.02,
+                "RATE_API": 0.12,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0.72,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0.13,
+                "MULTI_ROUTE": 0.01
+            },
+            "latency_seconds": 1.444,
+            "usage": {
+                "input_tokens": 526,
+                "output_tokens": 89
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R089",
+            "query": "ارزان‌ترین آگهی‌های فروش طلای دست‌دوم در اصفهان را پیدا کن.",
+            "expected_route": "DIVAR_SEARCH",
+            "predicted_route": "DIVAR_SEARCH",
+            "confidence": 0.81,
+            "probabilities": {
+                "RAG": 0.01,
+                "RATE_API": 0.02,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0.84,
+                "CLARIFICATION": 0.01,
+                "OUT_OF_SCOPE": 0.12,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.342,
+            "usage": {
+                "input_tokens": 525,
+                "output_tokens": 89
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R090",
+            "query": "نرخ فعلی دلار و یورو را بگیر و نسبت نرخ این دو ارز را محاسبه کن.",
+            "expected_route": "MULTI_ROUTE",
+            "predicted_route": "MULTI_ROUTE",
+            "confidence": 0.62,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0.33,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0.67
+            },
+            "latency_seconds": 1.201,
+            "usage": {
+                "input_tokens": 522,
+                "output_tokens": 90
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R091",
+            "query": "قیمت روز طلای ۱۸ عیار را اعلام کن، ارزش ۵ گرم را حساب کن و اجرت ساخت را توضیح بده.",
+            "expected_route": "MULTI_ROUTE",
+            "predicted_route": "MULTI_ROUTE",
+            "confidence": 0.84,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0.14,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0.86
+            },
+            "latency_seconds": 1.386,
+            "usage": {
+                "input_tokens": 529,
+                "output_tokens": 90
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R092",
+            "query": "قیمت روز نیم‌سکه را بگیر، آگهی‌های فروش نیم‌سکه را پیدا کن و قیمت‌ها را مقایسه کن.",
+            "expected_route": "MULTI_ROUTE",
+            "predicted_route": "MULTI_ROUTE",
+            "confidence": 0.84,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0.06,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0.07,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0.01,
+                "MULTI_ROUTE": 0.86
+            },
+            "latency_seconds": 1.684,
+            "usage": {
+                "input_tokens": 534,
+                "output_tokens": 90
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R093",
+            "query": "خبرهای اخیر بازار طلا را بررسی کن و قیمت فعلی طلای ۱۸ عیار را هم اعلام کن.",
+            "expected_route": "MULTI_ROUTE",
+            "predicted_route": "MULTI_ROUTE",
+            "confidence": 0.63,
+            "probabilities": {
+                "RAG": 0.02,
+                "RATE_API": 0.29,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0.01,
+                "MULTI_ROUTE": 0.68
+            },
+            "latency_seconds": 1.307,
+            "usage": {
+                "input_tokens": 523,
+                "output_tokens": 90
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R094",
+            "query": "آخرین دستورالعمل تمدید پروانه کسب را پیدا کن و خلاصه‌اش را بگو.",
+            "expected_route": "RAG",
+            "predicted_route": "RAG",
+            "confidence": 0.84,
+            "probabilities": {
+                "RAG": 0.86,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0.04,
+                "OUT_OF_SCOPE": 0.1,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.448,
+            "usage": {
+                "input_tokens": 534,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R095",
+            "query": "با توجه به خبرهای امروز و قیمت فعلی طلا، قیمت طلا در آینده را پیش‌بینی کن.",
+            "expected_route": "MULTI_ROUTE",
+            "predicted_route": "OUT_OF_SCOPE",
+            "confidence": 0.62,
+            "probabilities": {
+                "RAG": 0.04,
+                "RATE_API": 0.09,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0.01,
+                "OUT_OF_SCOPE": 0.67,
+                "MULTI_ROUTE": 0.19
+            },
+            "latency_seconds": 1.122,
+            "usage": {
+                "input_tokens": 522,
+                "output_tokens": 89
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R096",
+            "query": "این خبر را بخوان و خلاصه کن.",
+            "expected_route": "CLARIFICATION",
+            "predicted_route": "CLARIFICATION",
+            "confidence": 0.91,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0.92,
+                "OUT_OF_SCOPE": 0.08,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 2.058,
+            "usage": {
+                "input_tokens": 502,
+                "output_tokens": 91
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R097",
+            "query": "قیمت ۴ گرم طلا با نرخ هر گرم ۲۵ میلیون تومان و ۷ درصد سود را حساب کن.",
+            "expected_route": "DETERMINISTIC_CALCULATION",
+            "predicted_route": "DETERMINISTIC_CALCULATION",
+            "confidence": 1,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 1,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 2.063,
+            "usage": {
+                "input_tokens": 514,
+                "output_tokens": 95
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R098",
+            "query": "نرخ فعلی دلار را بگیر و تغییر آن را نسبت به رکورد قبلی ذخیره‌شده محاسبه کن.",
+            "expected_route": "MULTI_ROUTE",
+            "predicted_route": "MULTI_ROUTE",
+            "confidence": 0.67,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0.24,
+                "DETERMINISTIC_CALCULATION": 0.01,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0.02,
+                "OUT_OF_SCOPE": 0.01,
+                "MULTI_ROUTE": 0.72
+            },
+            "latency_seconds": 1.229,
+            "usage": {
+                "input_tokens": 534,
+                "output_tokens": 90
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R099",
+            "query": "قیمت هر گرم طلا را اعلام کن.",
+            "expected_route": "CLARIFICATION",
+            "predicted_route": "RATE_API",
+            "confidence": 0.98,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0.98,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0.01,
+                "OUT_OF_SCOPE": 0.01,
+                "MULTI_ROUTE": 0
+            },
+            "latency_seconds": 1.159,
+            "usage": {
+                "input_tokens": 499,
+                "output_tokens": 88
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        },
+        {
+            "id": "R100",
+            "query": "قیمت طلای ۱۸ عیار را بگیر، ارزش ۱۰ گرم را محاسبه کن و مفهوم مظنه را توضیح بده.",
+            "expected_route": "MULTI_ROUTE",
+            "predicted_route": "MULTI_ROUTE",
+            "confidence": 0.85,
+            "probabilities": {
+                "RAG": 0,
+                "RATE_API": 0.13,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0.87
+            },
+            "latency_seconds": 1.13,
+            "usage": {
+                "input_tokens": 538,
+                "output_tokens": 90
+            },
+            "http_status": 200,
+            "status": "success",
+            "error": null
+        }
+    ]
+}
