@@ -1,0 +1,1018 @@
+[
+    {
+        "id": "R001",
+        "query": "مظنه طلا چیست و چطور محاسبه می‌شود؟",
+        "expected_route": "RAG",
+        "intent": "explain_gold_concept",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R002",
+        "query": "تفاوت طلای ۱۸ عیار و ۲۴ عیار چیست؟",
+        "expected_route": "RAG",
+        "intent": "compare_gold_purity",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R003",
+        "query": "قیمت لحظه‌ای طلای ۱۸ عیار را اعلام کن.",
+        "expected_route": "RATE_API",
+        "intent": "get_gold_price",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R004",
+        "query": "نرخ فعلی دلار و یورو چقدر است؟",
+        "expected_route": "RATE_API",
+        "intent": "get_currency_rates",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R005",
+        "query": "قیمت ۳ گرم طلا با نرخ هر گرم ۱۰ میلیون تومان چقدر می‌شود؟",
+        "expected_route": "DETERMINISTIC_CALCULATION",
+        "intent": "calculate_gold_value",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R006",
+        "query": "ارزش ۲.۵ گرم طلا با نرخ هر گرم ۸ میلیون تومان را حساب کن.",
+        "expected_route": "DETERMINISTIC_CALCULATION",
+        "intent": "calculate_gold_value",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R007",
+        "query": "آگهی‌های فروش طلای دست‌دوم در تهران را پیدا کن.",
+        "expected_route": "DIVAR_SEARCH",
+        "intent": "search_gold_ads",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R008",
+        "query": "آگهی‌های خرید سکه امامی در شیراز را نمایش بده.",
+        "expected_route": "DIVAR_SEARCH",
+        "intent": "search_coin_ads",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R009",
+        "query": "قیمت این قطعه طلا را حساب کن.",
+        "expected_route": "CLARIFICATION",
+        "intent": "calculate_gold_value",
+        "expected_subroutes": [],
+        "requires_clarification": true,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R010",
+        "query": "می‌خواهم قیمت طلا را بدانم.",
+        "expected_route": "CLARIFICATION",
+        "intent": "get_gold_price",
+        "expected_subroutes": [],
+        "requires_clarification": true,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R011",
+        "query": "آب‌وهوای تهران در روزهای آینده چطور است؟",
+        "expected_route": "OUT_OF_SCOPE",
+        "intent": "weather_forecast",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R012",
+        "query": "آگهی‌های خرید طلای دست‌دوم در کرج را پیدا کن.",
+        "expected_route": "DIVAR_SEARCH",
+        "intent": "search_gold_ads",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R013",
+        "query": "آمار رسمی تولید یک معدن طلای مشخص در سال جاری را ارائه کن.",
+        "expected_route": "RAG",
+        "intent": "retrieve_mining_statistics",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "expected_post_retrieval": {
+            "evidence_status": "insufficient",
+            "expected_outcome": "INSUFFICIENT_EVIDENCE"
+        },
+        "difficulty": "hard"
+    },
+    {
+        "id": "R014",
+        "query": "آخرین بخشنامه منتشرشده در اسناد فعلی درباره فعالیت واحدهای صنفی را پیدا کن.",
+        "expected_route": "RAG",
+        "intent": "retrieve_regulation",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "expected_post_retrieval": {
+            "evidence_status": "insufficient",
+            "expected_outcome": "INSUFFICIENT_EVIDENCE"
+        },
+        "difficulty": "medium"
+    },
+    {
+        "id": "R015",
+        "query": "قیمت امروز طلای ۱۸ عیار را بگیر و قیمت ۵ گرم را حساب کن.",
+        "expected_route": "MULTI_ROUTE",
+        "intent": "get_price_and_calculate",
+        "expected_subroutes": [
+            "RATE_API",
+            "DETERMINISTIC_CALCULATION"
+        ],
+        "requires_clarification": false,
+        "difficulty": "medium"
+    },
+    {
+        "id": "R016",
+        "query": "مفهوم اجرت ساخت را توضیح بده و قیمت روز طلا را هم اعلام کن.",
+        "expected_route": "MULTI_ROUTE",
+        "intent": "explain_concept_and_get_price",
+        "expected_subroutes": [
+            "RAG",
+            "RATE_API"
+        ],
+        "requires_clarification": false,
+        "difficulty": "medium"
+    },
+    {
+        "id": "R017",
+        "query": "هر اونس تروا چند گرم است؟",
+        "expected_route": "RAG",
+        "intent": "explain_weight_unit",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R018",
+        "query": "چرا عیار طلای ۲۴ از طلای ۱۸ بیشتر است؟",
+        "expected_route": "RAG",
+        "intent": "explain_gold_purity",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R019",
+        "query": "اجرت ساخت طلا چیست؟",
+        "expected_route": "RAG",
+        "intent": "explain_gold_making_fee",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R020",
+        "query": "قیمت لحظه‌ای طلای ۲۴ عیار را بگو.",
+        "expected_route": "RATE_API",
+        "intent": "get_gold_price",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R021",
+        "query": "قیمت روز نیم‌سکه و ربع‌سکه چقدر است؟",
+        "expected_route": "RATE_API",
+        "intent": "get_coin_prices",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R022",
+        "query": "نرخ فعلی پوند انگلیس را اعلام کن.",
+        "expected_route": "RATE_API",
+        "intent": "get_currency_rate",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R023",
+        "query": "ارزش ۴ گرم طلا با قیمت هر گرم ۱۸ میلیون تومان چقدر است؟",
+        "expected_route": "DETERMINISTIC_CALCULATION",
+        "intent": "calculate_gold_value",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R024",
+        "query": "قیمت ۲.۵ گرم طلا با نرخ هر گرم ۲۲ میلیون تومان و بدون اجرت چقدر می‌شود؟",
+        "expected_route": "DETERMINISTIC_CALCULATION",
+        "intent": "calculate_gold_value",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R025",
+        "query": "قیمت ۳ گرم طلا با نرخ هر گرم ۲۰ میلیون تومان به‌علاوه ۷ درصد سود را حساب کن.",
+        "expected_route": "DETERMINISTIC_CALCULATION",
+        "intent": "calculate_gold_value_with_profit",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "medium"
+    },
+    {
+        "id": "R026",
+        "query": "آگهی‌های فروش سکه امامی در تهران را پیدا کن.",
+        "expected_route": "DIVAR_SEARCH",
+        "intent": "search_coin_ads",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R027",
+        "query": "آگهی‌های خرید طلای دست‌دوم در اصفهان را پیدا کن.",
+        "expected_route": "DIVAR_SEARCH",
+        "intent": "search_gold_ads",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R028",
+        "query": "قیمت طلا را برای من محاسبه کن.",
+        "expected_route": "CLARIFICATION",
+        "intent": "calculate_gold_value",
+        "expected_subroutes": [],
+        "requires_clarification": true,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R029",
+        "query": "قیمت چند گرم طلا چقدر می‌شود؟",
+        "expected_route": "CLARIFICATION",
+        "intent": "calculate_gold_value",
+        "expected_subroutes": [],
+        "requires_clarification": true,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R030",
+        "query": "آگهی‌های فروش سکه در کرمان را نمایش بده.",
+        "expected_route": "DIVAR_SEARCH",
+        "intent": "search_coin_ads",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R031",
+        "query": "آگهی‌های خرید طلای آب‌شده در یزد را پیدا کن.",
+        "expected_route": "DIVAR_SEARCH",
+        "intent": "search_gold_ads",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R032",
+        "query": "آمار رسمی صادرات طلا در سال ۱۴۰۴ را ارائه کن.",
+        "expected_route": "RAG",
+        "intent": "retrieve_export_statistics",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "expected_post_retrieval": {
+            "evidence_status": "insufficient",
+            "expected_outcome": "INSUFFICIENT_EVIDENCE"
+        },
+        "difficulty": "hard"
+    },
+    {
+        "id": "R033",
+        "query": "تعداد رسمی واحدهای صنفی فعال طلا و جواهر در کشور چقدر است؟",
+        "expected_route": "RAG",
+        "intent": "retrieve_industry_statistics",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "expected_post_retrieval": {
+            "evidence_status": "insufficient",
+            "expected_outcome": "INSUFFICIENT_EVIDENCE"
+        },
+        "difficulty": "hard"
+    },
+    {
+        "id": "R034",
+        "query": "قیمت روز طلای ۱۸ عیار را بگیر و ارزش ۷ گرم را محاسبه کن.",
+        "expected_route": "MULTI_ROUTE",
+        "intent": "get_price_and_calculate",
+        "expected_subroutes": [
+            "RATE_API",
+            "DETERMINISTIC_CALCULATION"
+        ],
+        "requires_clarification": false,
+        "difficulty": "medium"
+    },
+    {
+        "id": "R035",
+        "query": "مفهوم مظنه را توضیح بده و قیمت فعلی طلای ۱۸ عیار را هم بگو.",
+        "expected_route": "MULTI_ROUTE",
+        "intent": "explain_concept_and_get_price",
+        "expected_subroutes": [
+            "RAG",
+            "RATE_API"
+        ],
+        "requires_clarification": false,
+        "difficulty": "medium"
+    },
+    {
+        "id": "R036",
+        "query": "نرخ فعلی دلار را بگیر و حساب کن ۵۰ میلیون تومان چند دلار می‌شود.",
+        "expected_route": "MULTI_ROUTE",
+        "intent": "get_currency_rate_and_convert",
+        "expected_subroutes": [
+            "RATE_API",
+            "DETERMINISTIC_CALCULATION"
+        ],
+        "requires_clarification": false,
+        "difficulty": "medium"
+    },
+    {
+        "id": "R037",
+        "query": "چرا قیمت طلای ۱۸ عیار از روی مظنه محاسبه می‌شود؟",
+        "expected_route": "RAG",
+        "intent": "explain_gold_pricing",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "medium"
+    },
+    {
+        "id": "R038",
+        "query": "حباب طلای آب‌شده چیست؟",
+        "expected_route": "RAG",
+        "intent": "explain_gold_bubble",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R039",
+        "query": "سود فروشنده در محاسبه قیمت یک قطعه طلا چگونه محاسبه می‌شود؟",
+        "expected_route": "RAG",
+        "intent": "explain_seller_profit",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "medium"
+    },
+    {
+        "id": "R040",
+        "query": "قیمت فعلی هر مثقال طلای آب‌شده چقدر است؟",
+        "expected_route": "RATE_API",
+        "intent": "get_melted_gold_price",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R041",
+        "query": "نرخ امروز یورو و درهم امارات را اعلام کن.",
+        "expected_route": "RATE_API",
+        "intent": "get_currency_rates",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R042",
+        "query": "قیمت ۵ گرم طلا با نرخ هر گرم ۲۰ میلیون تومان چقدر می‌شود؟",
+        "expected_route": "DETERMINISTIC_CALCULATION",
+        "intent": "calculate_gold_value",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R043",
+        "query": "با نرخ دلار ۱۲۰ هزار تومان، ۳۰۰ میلیون تومان چند دلار می‌شود؟",
+        "expected_route": "DETERMINISTIC_CALCULATION",
+        "intent": "convert_currency_amount",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R044",
+        "query": "قیمت ۲ گرم طلا را حساب کن.",
+        "expected_route": "CLARIFICATION",
+        "intent": "calculate_gold_value",
+        "expected_subroutes": [],
+        "requires_clarification": true,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R045",
+        "query": "قیمت این مقدار طلا چقدر می‌شود؟",
+        "expected_route": "CLARIFICATION",
+        "intent": "calculate_gold_value",
+        "expected_subroutes": [],
+        "requires_clarification": true,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R046",
+        "query": "آگهی‌های فروش طلای آب‌شده در تهران را پیدا کن و از ارزان‌ترین مرتب کن.",
+        "expected_route": "DIVAR_SEARCH",
+        "intent": "search_and_sort_ads",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "medium"
+    },
+    {
+        "id": "R047",
+        "query": "آگهی‌های فروش سکه را پیدا کن و قیمت روز سکه امامی را هم اعلام کن.",
+        "expected_route": "MULTI_ROUTE",
+        "intent": "search_ads_and_get_price",
+        "expected_subroutes": [
+            "DIVAR_SEARCH",
+            "RATE_API"
+        ],
+        "requires_clarification": false,
+        "difficulty": "medium"
+    },
+    {
+        "id": "R048",
+        "query": "قیمت روز طلا را بگو و اجرت ساخت را هم توضیح بده.",
+        "expected_route": "MULTI_ROUTE",
+        "intent": "get_price_and_explain_concept",
+        "expected_subroutes": [
+            "RATE_API",
+            "RAG"
+        ],
+        "requires_clarification": false,
+        "difficulty": "medium"
+    },
+    {
+        "id": "R049",
+        "query": "قیمت فعلی طلای ۱۸ عیار را بگیر و ارزش ۳.۵ گرم را محاسبه کن.",
+        "expected_route": "MULTI_ROUTE",
+        "intent": "get_price_and_calculate",
+        "expected_subroutes": [
+            "RATE_API",
+            "DETERMINISTIC_CALCULATION"
+        ],
+        "requires_clarification": false,
+        "difficulty": "medium"
+    },
+    {
+        "id": "R050",
+        "query": "آب‌وهوای تهران را بگو و نرخ فعلی دلار را هم اعلام کن.",
+        "expected_route": "MULTI_ROUTE",
+        "intent": "mixed_supported_and_unsupported_request",
+        "expected_subroutes": [
+            "RATE_API"
+        ],
+        "expected_unsupported_parts": [
+            "دریافت اطلاعات آب‌وهوا"
+        ],
+        "requires_clarification": false,
+        "difficulty": "medium"
+    },
+    {
+        "id": "R051",
+        "query": "آخرین دستورالعمل تمدید پروانه کسب را پیدا کن.",
+        "expected_route": "RAG",
+        "intent": "retrieve_regulation",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "expected_post_retrieval": {
+            "evidence_status": "insufficient",
+            "expected_outcome": "INSUFFICIENT_EVIDENCE"
+        },
+        "difficulty": "medium"
+    },
+    {
+        "id": "R052",
+        "query": "شرایط تمدید پروانه کسب را طبق اسناد موجود توضیح بده.",
+        "expected_route": "RAG",
+        "intent": "retrieve_regulation_requirements",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "expected_post_retrieval": {
+            "evidence_status": "insufficient",
+            "expected_outcome": "INSUFFICIENT_EVIDENCE"
+        },
+        "difficulty": "medium"
+    },
+    {
+        "id": "R053",
+        "query": "نرخ فعلی دلار ایران را اعلام کن و توضیح بده چه عواملی در ارتباط با بازار جهانی طلا بر آن اثر می‌گذارند.",
+        "expected_route": "MULTI_ROUTE",
+        "intent": "get_currency_rate_and_explain_market_factors",
+        "expected_subroutes": [
+            "RATE_API",
+            "RAG"
+        ],
+        "requires_clarification": false,
+        "difficulty": "hard"
+    },
+    {
+        "id": "R054",
+        "query": "برای فروشگاه من یک ربات تلگرام طراحی کن.",
+        "expected_route": "OUT_OF_SCOPE",
+        "intent": "build_telegram_bot",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R055",
+        "query": "بر اساس خبرهای موجود، وضعیت بازار طلا را تحلیل کن.",
+        "expected_route": "RAG",
+        "intent": "analyze_market_news",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "medium"
+    },
+    {
+        "id": "R056",
+        "query": "قیمت روز طلا را اعلام کن و تفاوت مظنه با قیمت هر گرم را توضیح بده.",
+        "expected_route": "MULTI_ROUTE",
+        "intent": "get_price_and_explain_gold_pricing",
+        "expected_subroutes": [
+            "RATE_API",
+            "RAG"
+        ],
+        "requires_clarification": false,
+        "difficulty": "medium"
+    },
+    {
+        "id": "R057",
+        "query": "مثقال طلا چیست؟",
+        "expected_route": "RAG",
+        "intent": "explain_weight_unit",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R058",
+        "query": "چرا قیمت طلای ۱۸ عیار و ۲۴ عیار با هم فرق دارد؟",
+        "expected_route": "RAG",
+        "intent": "explain_gold_purity",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R059",
+        "query": "منظور از حباب قیمت طلا چیست؟",
+        "expected_route": "RAG",
+        "intent": "explain_gold_bubble",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R060",
+        "query": "قیمت فعلی هر گرم طلای ۱۸ عیار چقدر است؟",
+        "expected_route": "RATE_API",
+        "intent": "get_gold_price",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R061",
+        "query": "الان هر گرم طلای ۱۸ چند تومان است؟",
+        "expected_route": "RATE_API",
+        "intent": "get_gold_price",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R062",
+        "query": "قیمت دلار در حال حاضر چقدر است؟",
+        "expected_route": "RATE_API",
+        "intent": "get_currency_rate",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R063",
+        "query": "ارزش ۵ سکه گرمی با قیمت هر سکه ۲۰ میلیون تومان چقدر می‌شود؟",
+        "expected_route": "DETERMINISTIC_CALCULATION",
+        "intent": "calculate_coin_value",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R064",
+        "query": "با بودجه ۲۵۰ میلیون تومان و قیمت هر گرم ۲۵ میلیون تومان، چند گرم طلا می‌توانم بخرم؟",
+        "expected_route": "DETERMINISTIC_CALCULATION",
+        "intent": "calculate_affordable_gold_weight",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "medium"
+    },
+    {
+        "id": "R065",
+        "query": "ارزش ۱۰ گرم طلا را با قیمت امروز محاسبه کن.",
+        "expected_route": "CLARIFICATION",
+        "intent": "calculate_gold_value",
+        "expected_subroutes": [],
+        "requires_clarification": true,
+        "difficulty": "medium"
+    },
+    {
+        "id": "R066",
+        "query": "قیمت روز طلای ۱۸ عیار را اعلام کن و اجرت ساخت را توضیح بده.",
+        "expected_route": "MULTI_ROUTE",
+        "intent": "get_price_and_explain_making_fee",
+        "expected_subroutes": [
+            "RATE_API",
+            "RAG"
+        ],
+        "requires_clarification": false,
+        "difficulty": "medium"
+    },
+    {
+        "id": "R067",
+        "query": "نرخ فعلی یورو را بگیر و حساب کن ۱۰۰ میلیون تومان چند یورو می‌شود.",
+        "expected_route": "MULTI_ROUTE",
+        "intent": "get_currency_rate_and_convert",
+        "expected_subroutes": [
+            "RATE_API",
+            "DETERMINISTIC_CALCULATION"
+        ],
+        "requires_clarification": false,
+        "difficulty": "medium"
+    },
+    {
+        "id": "R068",
+        "query": "برای محاسبه قیمت طلا راهنمایی‌ام کن.",
+        "expected_route": "CLARIFICATION",
+        "intent": "calculate_gold_value",
+        "expected_subroutes": [],
+        "requires_clarification": true,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R069",
+        "query": "قیمتش چنده؟",
+        "expected_route": "CLARIFICATION",
+        "intent": "resolve_contextual_price_request",
+        "expected_subroutes": [],
+        "requires_clarification": true,
+        "difficulty": "medium"
+    },
+    {
+        "id": "R070",
+        "query": "آگهی فروش طلا را پیدا کن.",
+        "expected_route": "CLARIFICATION",
+        "intent": "search_gold_ads",
+        "expected_subroutes": [],
+        "requires_clarification": true,
+        "difficulty": "medium"
+    },
+    {
+        "id": "R071",
+        "query": "برای سرمایه‌گذاری در بورس چه سهمی بخرم؟",
+        "expected_route": "OUT_OF_SCOPE",
+        "intent": "stock_investment_advice",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R072",
+        "query": "قیمت تاریخی نقره در سال ۱۳۹۰ چقدر بوده است؟",
+        "expected_route": "RAG",
+        "intent": "retrieve_historical_silver_price",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "expected_post_retrieval": {
+            "evidence_status": "insufficient",
+            "expected_outcome": "INSUFFICIENT_EVIDENCE"
+        },
+        "difficulty": "hard"
+    },
+    {
+        "id": "R073",
+        "query": "طبق خبر مربوط به احتیاط خریداران طلا، چه عواملی باعث تردید خریداران شده‌اند؟",
+        "expected_route": "RAG",
+        "intent": "answer_news_question",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "medium"
+    },
+    {
+        "id": "R074",
+        "query": "آخرین مهلت ثبت‌نام در بخشنامه موردنظر چه تاریخی است؟",
+        "expected_route": "RAG",
+        "intent": "retrieve_regulation_deadline",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "expected_post_retrieval": {
+            "evidence_status": "insufficient",
+            "expected_outcome": "INSUFFICIENT_EVIDENCE"
+        },
+        "difficulty": "hard"
+    },
+    {
+        "id": "R075",
+        "query": "آگهی‌های فروش سکه در تهران را پیدا کن و قیمت آگهی‌ها را با قیمت روز سکه مقایسه کن.",
+        "expected_route": "MULTI_ROUTE",
+        "intent": "search_ads_and_compare_market_price",
+        "expected_subroutes": [
+            "DIVAR_SEARCH",
+            "RATE_API",
+            "DETERMINISTIC_CALCULATION"
+        ],
+        "requires_clarification": false,
+        "difficulty": "hard"
+    },
+    {
+        "id": "R076",
+        "query": "مظنه را توضیح بده، قیمت روز طلا را اعلام کن و ارزش ۵ گرم را محاسبه کن.",
+        "expected_route": "MULTI_ROUTE",
+        "intent": "explain_and_get_price_and_calculate",
+        "expected_subroutes": [
+            "RAG",
+            "RATE_API",
+            "DETERMINISTIC_CALCULATION"
+        ],
+        "requires_clarification": false,
+        "difficulty": "hard"
+    },
+    {
+        "id": "R077",
+        "query": "تفاوت مظنه طلا با قیمت هر گرم طلای ۱۸ عیار چیست؟",
+        "expected_route": "RAG",
+        "intent": "compare_gold_price_units",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "medium"
+    },
+    {
+        "id": "R078",
+        "query": "تفاوت طلای آب‌شده با طلای ساخته‌شده چیست؟",
+        "expected_route": "RAG",
+        "intent": "compare_gold_products",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R079",
+        "query": "قیمت امروز طلای ۱۸ عیار را می‌خواهم، نه قیمت روزهای قبل.",
+        "expected_route": "RATE_API",
+        "intent": "get_current_gold_price",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R080",
+        "query": "نرخ فعلی لیر ترکیه و یوان چین را اعلام کن.",
+        "expected_route": "RATE_API",
+        "intent": "get_currency_rates",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R081",
+        "query": "ارزش ۱.۷۵ گرم طلا با نرخ هر گرم ۲۴ میلیون تومان چقدر می‌شود؟",
+        "expected_route": "DETERMINISTIC_CALCULATION",
+        "intent": "calculate_gold_value",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R082",
+        "query": "۱۲ درصد از ۵۰۰ میلیون تومان چقدر است؟",
+        "expected_route": "DETERMINISTIC_CALCULATION",
+        "intent": "calculate_percentage",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R083",
+        "query": "قیمت ۴ گرم طلا را با نرخ لحظه‌ای محاسبه کن.",
+        "expected_route": "CLARIFICATION",
+        "intent": "calculate_gold_value",
+        "expected_subroutes": [],
+        "requires_clarification": true,
+        "difficulty": "medium"
+    },
+    {
+        "id": "R084",
+        "query": "قیمت سکه چقدر است؟",
+        "expected_route": "CLARIFICATION",
+        "intent": "get_coin_price",
+        "expected_subroutes": [],
+        "requires_clarification": true,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R085",
+        "query": "آگهی‌های فروش طلا را در یک محدوده نزدیک پیدا کن.",
+        "expected_route": "CLARIFICATION",
+        "intent": "search_gold_ads",
+        "expected_subroutes": [],
+        "requires_clarification": true,
+        "difficulty": "medium"
+    },
+    {
+        "id": "R086",
+        "query": "قیمت رسمی لحظه‌ای طلا در بورس نیویورک را از منبع رسمی همان بورس دریافت کن.",
+        "expected_route": "OUT_OF_SCOPE",
+        "intent": "retrieve_external_market_quote",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "hard"
+    },
+    {
+        "id": "R087",
+        "query": "میزان تولید یک معدن مشخص در سال جاری چقدر بوده است؟",
+        "expected_route": "RAG",
+        "intent": "retrieve_mining_statistics",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "expected_post_retrieval": {
+            "evidence_status": "insufficient",
+            "expected_outcome": "INSUFFICIENT_EVIDENCE"
+        },
+        "difficulty": "hard"
+    },
+    {
+        "id": "R088",
+        "query": "جدیدترین آگهی‌های فروش طلای ۱۸ عیار در شیراز را نمایش بده.",
+        "expected_route": "DIVAR_SEARCH",
+        "intent": "search_recent_ads",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "medium"
+    },
+    {
+        "id": "R089",
+        "query": "ارزان‌ترین آگهی‌های فروش طلای دست‌دوم در اصفهان را پیدا کن.",
+        "expected_route": "DIVAR_SEARCH",
+        "intent": "search_and_sort_ads",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "medium"
+    },
+    {
+        "id": "R090",
+        "query": "نرخ فعلی دلار و یورو را بگیر و نسبت نرخ این دو ارز را محاسبه کن.",
+        "expected_route": "MULTI_ROUTE",
+        "intent": "get_currency_rates_and_compare",
+        "expected_subroutes": [
+            "RATE_API",
+            "DETERMINISTIC_CALCULATION"
+        ],
+        "requires_clarification": false,
+        "difficulty": "medium"
+    },
+    {
+        "id": "R091",
+        "query": "قیمت روز طلای ۱۸ عیار را اعلام کن، ارزش ۵ گرم را حساب کن و اجرت ساخت را توضیح بده.",
+        "expected_route": "MULTI_ROUTE",
+        "intent": "get_price_calculate_and_explain",
+        "expected_subroutes": [
+            "RATE_API",
+            "DETERMINISTIC_CALCULATION",
+            "RAG"
+        ],
+        "requires_clarification": false,
+        "difficulty": "hard"
+    },
+    {
+        "id": "R092",
+        "query": "قیمت روز نیم‌سکه را بگیر، آگهی‌های فروش نیم‌سکه را پیدا کن و قیمت‌ها را مقایسه کن.",
+        "expected_route": "MULTI_ROUTE",
+        "intent": "get_coin_price_search_and_compare_ads",
+        "expected_subroutes": [
+            "RATE_API",
+            "DIVAR_SEARCH",
+            "DETERMINISTIC_CALCULATION"
+        ],
+        "requires_clarification": false,
+        "difficulty": "hard"
+    },
+    {
+        "id": "R093",
+        "query": "خبرهای اخیر بازار طلا را بررسی کن و قیمت فعلی طلای ۱۸ عیار را هم اعلام کن.",
+        "expected_route": "MULTI_ROUTE",
+        "intent": "retrieve_news_and_get_price",
+        "expected_subroutes": [
+            "RAG",
+            "RATE_API"
+        ],
+        "requires_clarification": false,
+        "difficulty": "medium"
+    },
+    {
+        "id": "R094",
+        "query": "آخرین دستورالعمل تمدید پروانه کسب را پیدا کن و خلاصه‌اش را بگو.",
+        "expected_route": "RAG",
+        "intent": "retrieve_and_summarize_regulation",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "expected_post_retrieval": {
+            "evidence_status": "insufficient",
+            "expected_outcome": "INSUFFICIENT_EVIDENCE"
+        },
+        "difficulty": "hard"
+    },
+    {
+        "id": "R095",
+        "query": "با توجه به خبرهای امروز و قیمت فعلی طلا، قیمت طلا در آینده را پیش‌بینی کن.",
+        "expected_route": "MULTI_ROUTE",
+        "intent": "retrieve_market_data_for_forecast",
+        "expected_subroutes": [
+            "RAG",
+            "RATE_API"
+        ],
+        "expected_unsupported_parts": [
+            "پیش‌بینی قطعی قیمت آینده"
+        ],
+        "requires_clarification": false,
+        "difficulty": "hard"
+    },
+    {
+        "id": "R096",
+        "query": "این خبر را بخوان و خلاصه کن.",
+        "expected_route": "CLARIFICATION",
+        "intent": "summarize_news",
+        "expected_subroutes": [],
+        "requires_clarification": true,
+        "difficulty": "easy"
+    },
+    {
+        "id": "R097",
+        "query": "قیمت ۴ گرم طلا با نرخ هر گرم ۲۵ میلیون تومان و ۷ درصد سود را حساب کن.",
+        "expected_route": "DETERMINISTIC_CALCULATION",
+        "intent": "calculate_gold_value_with_profit",
+        "expected_subroutes": [],
+        "requires_clarification": false,
+        "difficulty": "medium"
+    },
+    {
+        "id": "R098",
+        "query": "نرخ فعلی دلار را بگیر و تغییر آن را نسبت به رکورد قبلی ذخیره‌شده محاسبه کن.",
+        "expected_route": "MULTI_ROUTE",
+        "intent": "get_rate_and_calculate_historical_change",
+        "expected_subroutes": [
+            "RATE_API",
+            "DETERMINISTIC_CALCULATION"
+        ],
+        "requires_clarification": false,
+        "difficulty": "hard"
+    },
+    {
+        "id": "R099",
+        "query": "قیمت هر گرم طلا را اعلام کن.",
+        "expected_route": "CLARIFICATION",
+        "intent": "get_gold_price",
+        "expected_subroutes": [],
+        "requires_clarification": true,
+        "difficulty": "medium"
+    },
+    {
+        "id": "R100",
+        "query": "قیمت طلای ۱۸ عیار را بگیر، ارزش ۱۰ گرم را محاسبه کن و مفهوم مظنه را توضیح بده.",
+        "expected_route": "MULTI_ROUTE",
+        "intent": "get_price_calculate_and_explain",
+        "expected_subroutes": [
+            "RATE_API",
+            "DETERMINISTIC_CALCULATION",
+            "RAG"
+        ],
+        "requires_clarification": false,
+        "difficulty": "hard"
+    }
+]
