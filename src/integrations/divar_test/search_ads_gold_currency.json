@@ -1,0 +1,106 @@
+{
+    "metadata": {
+        "source": "Divar",
+        "tool": "search_ads",
+        "query": "طلا و ارز",
+        "city": "تهران",
+        "retrieved_at": "2026-12-19T18:58:02.188764+03:30",
+        "total_results": 6,
+        "page": 1,
+        "has_next_page": true
+    },
+    "ads": [
+        {
+            "token": "ga9jdee7",
+            "title": "سیگنال فارکس(طلا)ارز دیجیتال.رایگان",
+            "price_toman": null,
+            "price_display": "قیمت درج نشده",
+            "city": "تهران",
+            "district": "استخر",
+            "time_since_posted": null,
+            "image_count": 1,
+            "thumbnail": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/AmJTTeyG5p0qFqT5UCey-A/55814227-eb5c-4796-9b2a-7e2d125a7615.webp",
+            "has_video": false,
+            "has_chat": true,
+            "url": "https://divar.ir/v/ga9jdee7"
+        },
+        {
+            "token": "wadAq4MC",
+            "title": "مشاوره خرید و فروش طلا، دلار، بورس و رمز ارز",
+            "price_toman": null,
+            "price_display": "قیمت درج نشده",
+            "city": "تهران",
+            "district": "زعفرانیه",
+            "time_since_posted": null,
+            "image_count": 1,
+            "thumbnail": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/_VuYf1jZvVPBrs9gB94Bkw/ffe74fdf-35c9-4db6-a58a-61054afee3ae.webp",
+            "has_video": false,
+            "has_chat": true,
+            "url": "https://divar.ir/v/wadAq4MC"
+        },
+        {
+            "token": "galeqJZs",
+            "title": "آموزش رایگان ترید فارکس، طلا و ارز دیجیتال",
+            "price_toman": null,
+            "price_display": "قیمت درج نشده",
+            "city": "تهران",
+            "district": "جمال‌زاده",
+            "time_since_posted": null,
+            "image_count": 2,
+            "thumbnail": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/PgmcZQEKH9cbtZ55MD2Hxw/c8905363-75cf-44d4-be48-7cd55820423b.webp",
+            "has_video": true,
+            "has_chat": true,
+            "url": "https://divar.ir/v/galeqJZs"
+        },
+        {
+            "token": "waegJj8B",
+            "title": "وکالت پرونده طلا و دلار و ارز و شرکت‌های صادرات",
+            "price_toman": null,
+            "price_display": "قیمت درج نشده",
+            "city": "تهران",
+            "district": "پاسداران",
+            "time_since_posted": {
+                "value": 4,
+                "unit": "day",
+                "raw": "۴ روز پیش در پاسداران"
+            },
+            "image_count": 2,
+            "thumbnail": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/KJG5n29g_6boIv2bq3Zw8g/4d9c75f5-68c9-40c3-bd6f-7286547329c0.webp",
+            "has_video": false,
+            "has_chat": true,
+            "url": "https://divar.ir/v/waegJj8B"
+        },
+        {
+            "token": "Qa4f00Ci",
+            "title": "شمش . سکه .طلا. ارز. آبشده",
+            "price_toman": 100000,
+            "price_display": "۱۰۰٬۰۰۰ تومان",
+            "city": "تهران",
+            "district": "فدک",
+            "time_since_posted": null,
+            "image_count": 6,
+            "thumbnail": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/7o6uisM5zgEhLRvIARfRVw/8d1808cc-5bcc-416a-ad5d-2cb1eaef51e9.webp",
+            "has_video": false,
+            "has_chat": true,
+            "url": "https://divar.ir/v/Qa4f00Ci"
+        },
+        {
+            "token": "waegrHsi",
+            "title": "پادشاه اونس طلا و جفت ارز(اونس جهانی)",
+            "price_toman": null,
+            "price_display": "قیمت درج نشده",
+            "city": "تهران",
+            "district": "شهرآرا",
+            "time_since_posted": {
+                "value": 6,
+                "unit": "day",
+                "raw": "۶ روز پیش در شهرآرا"
+            },
+            "image_count": 1,
+            "thumbnail": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/hTHGKPK62GeKRtF9X3BAYg/49056a4d-c5bf-4a22-9fc8-374a000c86db.webp",
+            "has_video": false,
+            "has_chat": true,
+            "url": "https://divar.ir/v/waegrHsi"
+        }
+    ]
+}

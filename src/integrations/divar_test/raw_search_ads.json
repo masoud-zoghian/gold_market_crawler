@@ -1,0 +1,143 @@
+{
+    "test_name": "search_ads",
+    "search_query": "طلا و ارز",
+    "test_status": "success",
+    "retrieved_at": "2026-12-19T15:16:28.442203+00:00",
+    "data": {
+        "city_ids_used": [
+            "1"
+        ],
+        "city_defaulted": "no city given - defaulted to tehran (id 1)",
+        "items": [
+            {
+                "token": "ga9jdee7",
+                "title": "سیگنال فارکس(طلا)ارز دیجیتال.رایگان",
+                "price_toman": null,
+                "negotiable": false,
+                "price_is_placeholder": false,
+                "price_placeholder_kind": null,
+                "price_note": null,
+                "district": "استخر",
+                "city": "تهران",
+                "time_ago": "در استخر",
+                "image_count": 1,
+                "has_chat": true,
+                "badges": [
+                    "boosted"
+                ],
+                "has_video": false,
+                "url": "https://divar.ir/v/ga9jdee7",
+                "thumbnail": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/AmJTTeyG5p0qFqT5UCey-A/55814227-eb5c-4796-9b2a-7e2d125a7615.webp",
+                "deposit_toman": null
+            },
+            {
+                "token": "wadAq4MC",
+                "title": "مشاوره خرید و فروش طلا، دلار، بورس و رمز ارز",
+                "price_toman": null,
+                "negotiable": false,
+                "price_is_placeholder": false,
+                "price_placeholder_kind": null,
+                "price_note": null,
+                "district": "زعفرانیه",
+                "city": "تهران",
+                "time_ago": "در زعفرانیه",
+                "image_count": 1,
+                "has_chat": true,
+                "badges": [
+                    "boosted"
+                ],
+                "has_video": false,
+                "url": "https://divar.ir/v/wadAq4MC",
+                "thumbnail": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/_VuYf1jZvVPBrs9gB94Bkw/ffe74fdf-35c9-4db6-a58a-61054afee3ae.webp",
+                "deposit_toman": null
+            },
+            {
+                "token": "galeqJZs",
+                "title": "آموزش رایگان ترید فارکس، طلا و ارز دیجیتال",
+                "price_toman": null,
+                "negotiable": false,
+                "price_is_placeholder": false,
+                "price_placeholder_kind": null,
+                "price_note": null,
+                "district": "جمال‌زاده",
+                "city": "تهران",
+                "time_ago": "در جمال‌زاده",
+                "image_count": 2,
+                "has_chat": true,
+                "badges": [
+                    "boosted"
+                ],
+                "has_video": true,
+                "url": "https://divar.ir/v/galeqJZs",
+                "thumbnail": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/PgmcZQEKH9cbtZ55MD2Hxw/c8905363-75cf-44d4-be48-7cd55820423b.webp",
+                "deposit_toman": null
+            },
+            {
+                "token": "waegJj8B",
+                "title": "وکالت پرونده طلا و دلار و ارز و شرکت‌های صادرات",
+                "price_toman": null,
+                "negotiable": false,
+                "price_is_placeholder": false,
+                "price_placeholder_kind": null,
+                "price_note": null,
+                "district": "پاسداران",
+                "city": "تهران",
+                "time_ago": "۴ روز پیش در پاسداران",
+                "image_count": 2,
+                "has_chat": true,
+                "badges": [],
+                "has_video": false,
+                "url": "https://divar.ir/v/waegJj8B",
+                "thumbnail": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/KJG5n29g_6boIv2bq3Zw8g/4d9c75f5-68c9-40c3-bd6f-7286547329c0.webp",
+                "deposit_toman": null
+            },
+            {
+                "token": "Qa4f00Ci",
+                "title": "شمش . سکه .طلا. ارز. آبشده",
+                "price_toman": 100000,
+                "negotiable": false,
+                "price_is_placeholder": false,
+                "price_placeholder_kind": null,
+                "price_note": null,
+                "district": "فدک",
+                "city": "تهران",
+                "time_ago": "در فدک",
+                "image_count": 6,
+                "has_chat": true,
+                "badges": [
+                    "boosted",
+                    "shop"
+                ],
+                "has_video": false,
+                "url": "https://divar.ir/v/Qa4f00Ci",
+                "thumbnail": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/7o6uisM5zgEhLRvIARfRVw/8d1808cc-5bcc-416a-ad5d-2cb1eaef51e9.webp",
+                "deposit_toman": null
+            },
+            {
+                "token": "waegrHsi",
+                "title": "پادشاه اونس طلا و جفت ارز(اونس جهانی)",
+                "price_toman": null,
+                "negotiable": false,
+                "price_is_placeholder": false,
+                "price_placeholder_kind": null,
+                "price_note": null,
+                "district": "شهرآرا",
+                "city": "تهران",
+                "time_ago": "۵ روز پیش در شهرآرا",
+                "image_count": 1,
+                "has_chat": true,
+                "badges": [],
+                "has_video": false,
+                "url": "https://divar.ir/v/waegrHsi",
+                "thumbnail": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/hTHGKPK62GeKRtF9X3BAYg/49056a4d-c5bf-4a22-9fc8-374a000c86db.webp",
+                "deposit_toman": null
+            }
+        ],
+        "returned": 6,
+        "candidates": 6,
+        "page": 1,
+        "has_next_page": true,
+        "note": "More pages exist - call again with page+1.",
+        "attribution": "Data comes from Divar's public web listings. Prices and availability change constantly and some ads are already sold - always confirm on divar.ir before contacting anyone. This server is not affiliated with or endorsed by Divar."
+    }
+}

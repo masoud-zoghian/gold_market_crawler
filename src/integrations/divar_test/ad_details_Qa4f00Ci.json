@@ -1,0 +1,86 @@
+{
+    "metadata": {
+        "source": "Divar",
+        "tool": "ad_details",
+        "token": "Qa4f00Ci",
+        "detail_level": "full",
+        "retrieved_at": "2026-12-19T19:19:15.584152+03:30",
+        "test_status": "success"
+    },
+    "data": {
+        "token": "Qa4f00Ci",
+        "title": "شمش . سکه .طلا. ارز. آبشده",
+        "price_toman": 100000,
+        "price_source": "list row 'قیمت'",
+        "price_is_placeholder": false,
+        "price_placeholder_kind": null,
+        "price_note": null,
+        "deposit_toman": null,
+        "monthly_rent_toman": null,
+        "amenities": [],
+        "amenities_absent": [],
+        "condition_scores": [],
+        "district_slug": null,
+        "category_name_fa": "جواهرات",
+        "brand_model": null,
+        "negotiable": false,
+        "district": "فدک",
+        "city": "تهران",
+        "image_count": 6,
+        "has_chat": true,
+        "url": "https://divar.ir/v/Qa4f00Ci",
+        "thumbnail": "https://s100.divarcdn.com/static/photo/neda/webp_post/gPGmjhxsRQKc5PNg9jLA7Q/8d1808cc-5bcc-416a-ad5d-2cb1eaef51e9.webp",
+        "description": "خرید و فروش شمش، .سکه. طلا .آبشده سکه چی ✨ ویژگی‌ها: (نمایندگی فروش شمش توکنیکو و زیوتو ) - انجام معاملات شمش، سکه و طلای نو - دارای تاییدیه از صنف طلا و جواهر و اتحادیه صنف سکه و مسکوکات - خرید و فروش به صورت منصفانه و با نرخ به‌روز - شفافیت کامل در روند معامله و قیمت‌گذاری ✅ خدمات: - امکان خرید و فروش نقدی - تضمین صحت و سلامت کالا - معامله در محیط حرفه‌ای و معتبر تماس: برای دریافت قیمت روز و هماهنگی خرید یا فروش، تماس بگیرید.",
+        "images": [
+            "https://s100.divarcdn.com/static/photo/neda/webp_post/gPGmjhxsRQKc5PNg9jLA7Q/8d1808cc-5bcc-416a-ad5d-2cb1eaef51e9.webp",
+            "https://s100.divarcdn.com/static/photo/neda/webp_post/78Yj7OIj0C23bVwjQKQXfg/844b3c2a-0d7e-4412-89d6-9a0f3e613a38.webp",
+            "https://s100.divarcdn.com/static/photo/neda/webp_post/9qigAR3fzg4rAUGFgabifQ/299f1a37-3f44-4e0d-90b2-818c3c871b6f.webp",
+            "https://s100.divarcdn.com/static/photo/neda/webp_post/qJkj97G_TWf1S6pgPqpwSg/274f4ac1-eb19-4140-8874-fc0ca232815d.webp",
+            "https://s100.divarcdn.com/static/photo/neda/webp_post/rsSYmN0GkDDUNIsbaITF5g/9bd049e6-5ce8-4a1d-946b-641217930538.webp",
+            "https://s100.divarcdn.com/static/photo/neda/webp_post/jiLkot5Xdxexe8XBOEwIOw/2ab91b0d-3c18-4628-ab4f-9bec3fcaebdc.webp"
+        ],
+        "specs": [
+            {
+                "title": "جنس",
+                "value": "طلا"
+            },
+            {
+                "title": "نوع کالا",
+                "value": "غیره"
+            },
+            {
+                "title": "وضعیت",
+                "value": "نو"
+            },
+            {
+                "title": "قیمت",
+                "value": "‏۱۰۰,۰۰۰ تومان"
+            }
+        ],
+        "tags": [
+            "جواهرات",
+            "جواهرات در فدک"
+        ],
+        "location": {
+            "lat": 35.735274156129,
+            "lon": 51.482850885932
+        },
+        "category_path": [
+            "personal",
+            "jewelry-and-watches",
+            "jewelry"
+        ],
+        "breadcrumb": [
+            "وسایل شخصی",
+            "زیورآلات و اکسسوری",
+            "جواهرات"
+        ],
+        "expires_at": "2027-02-01T10:53:06.094458",
+        "chat_enabled": true,
+        "seller_type": null,
+        "business_token": null,
+        "detail": "full",
+        "contact": "Phone numbers need the seller's own login on divar.ir - this server never asks for or returns them. Open the ad URL to contact the seller.",
+        "attribution": "Data comes from Divar's public web listings. Prices and availability change constantly and some ads are already sold - always confirm on divar.ir before contacting anyone. This server is not affiliated with or endorsed by Divar."
+    }
+}

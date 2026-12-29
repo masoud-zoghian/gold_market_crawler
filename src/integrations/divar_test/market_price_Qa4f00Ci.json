@@ -1,0 +1,257 @@
+{
+    "metadata": {
+        "source": "Divar",
+        "tool": "market_price",
+        "token": "Qa4f00Ci",
+        "retrieved_at": "2026-12-19T19:26:22.450058+03:30",
+        "test_status": "success"
+    },
+    "data": {
+        "category": "jewelry",
+        "category_path": [
+            "وسایل شخصی",
+            "زیورآلات و اکسسوری",
+            "جواهرات"
+        ],
+        "city": "تهران",
+        "comparison_term": "شمش . سکه .طلا. ارز. ابشده",
+        "comparison_term_source": "ad title",
+        "pages_walked": 3,
+        "ad": {
+            "token": "Qa4f00Ci",
+            "title": "شمش . سکه .طلا. ارز. آبشده",
+            "price_toman": 100000,
+            "negotiable": false,
+            "city": "تهران",
+            "district": "فدک",
+            "url": "https://divar.ir/v/Qa4f00Ci",
+            "deposit_toman": null,
+            "price_is_placeholder": false,
+            "price_placeholder_kind": null,
+            "price_note": null
+        },
+        "sample": {
+            "priced_ads": 30,
+            "negotiable_ads_excluded": 0,
+            "unpriced_ads_excluded": 0,
+            "placeholder_prices_excluded": 18,
+            "min_toman": 2000000,
+            "p25_toman": 25550000,
+            "median_toman": 44000000,
+            "p75_toman": 159550000,
+            "max_toman": 1358000000
+        },
+        "sample_view_used": "honest_asks",
+        "sample_views": {
+            "as_fetched": {
+                "priced_ads": 48,
+                "min_toman": 1000,
+                "p25_toman": 44000,
+                "median_toman": 25000000,
+                "p75_toman": 73500000,
+                "max_toman": 1358000000
+            },
+            "honest_asks": {
+                "priced_ads": 30,
+                "min_toman": 2000000,
+                "p25_toman": 25550000,
+                "median_toman": 44000000,
+                "p75_toman": 159550000,
+                "max_toman": 1358000000,
+                "left_out_ads": 18
+            }
+        },
+        "sample_views_left_out": {
+            "honest_asks": [
+                "Qas_bcza",
+                "wZci6Lox",
+                "gaUT5H9B",
+                "wal8Wgjz",
+                "wajMRRiR"
+            ]
+        },
+        "sample_views_note": "The sample above is read the way 'honest_asks' reads it. sample_views is the same pool under each cut: as_fetched is every priced ad as typed, whole_units leaves the room shares out (همخونه - a room's price is not a flat's rent), honest_asks leaves out placeholder prices (fake price shapes, and numbers under 5% of that reading's own median), and honest_whole_units applies both. left_out_ads on a view is how many ads that reading dropped, and sample_views_left_out names up to five of their tokens - fetch them with get_ads_batch and judge for yourself. No reading is truer than another: they answer different questions, and picking one is the caller's call.",
+        "enough_comparables": true,
+        "comparison": {
+            "price_toman": 100000,
+            "vs_median_percent": -99.8,
+            "percentile": 0,
+            "position": "below_median",
+            "read": "The ad asks 100,000 Toman - 99.8% below the median of the 30 comparable ads fetched (0% of them were cheaper)."
+        },
+        "sample_ads_cheapest": [
+            {
+                "token": "wai4Vmnp",
+                "title": "خرید فروش شمش طلای ابشده 100سوت تا1کیلو",
+                "price_toman": 2000000,
+                "negotiable": false,
+                "city": "تهران",
+                "district": "بازار",
+                "has_chat": true,
+                "url": "https://divar.ir/v/wai4Vmnp",
+                "price_is_placeholder": false,
+                "price_placeholder_kind": null,
+                "price_note": null
+            },
+            {
+                "token": "wam0F-x6",
+                "title": "شمش سیمرغ 250 سوت 24 عیار",
+                "price_toman": 8800000,
+                "negotiable": false,
+                "city": "تهران",
+                "district": "بوستان چیتگر",
+                "has_chat": true,
+                "url": "https://divar.ir/v/wam0F-x6",
+                "price_is_placeholder": false,
+                "price_placeholder_kind": null,
+                "price_note": null
+            },
+            {
+                "token": "wah0SQpZ",
+                "title": "فروش شمش",
+                "price_toman": 20000000,
+                "negotiable": false,
+                "city": "تهران",
+                "district": "شمس‌آباد",
+                "has_chat": true,
+                "url": "https://divar.ir/v/wah0SQpZ",
+                "price_is_placeholder": false,
+                "price_placeholder_kind": null,
+                "price_note": null
+            }
+        ],
+        "sample_ads_near_median": [
+            {
+                "token": "wadAk_FH",
+                "title": "۴۰۰+ میلیون سود از خرید طلا +شمش +آبشده",
+                "price_toman": 38000000,
+                "negotiable": false,
+                "city": "تهران",
+                "district": "سیمای ایران",
+                "has_chat": true,
+                "url": "https://divar.ir/v/wadAk_FH",
+                "price_is_placeholder": false,
+                "price_placeholder_kind": null,
+                "price_note": null
+            },
+            {
+                "token": "Qaa_RdFe",
+                "title": "خرید و فروش طلای آبشده و سکه ای شمش",
+                "price_toman": 50000000,
+                "negotiable": false,
+                "city": "تهران",
+                "district": "شهرک غرب",
+                "has_chat": true,
+                "url": "https://divar.ir/v/Qaa_RdFe",
+                "price_is_placeholder": false,
+                "price_placeholder_kind": null,
+                "price_note": null
+            },
+            {
+                "token": "gaUjHaEe",
+                "title": "شمش خالص طلا ارزانتر از سکه",
+                "price_toman": 36900000,
+                "negotiable": false,
+                "city": "تهران",
+                "district": "سیمای ایران",
+                "has_chat": true,
+                "url": "https://divar.ir/v/gaUjHaEe",
+                "price_is_placeholder": false,
+                "price_placeholder_kind": null,
+                "price_note": null
+            }
+        ],
+        "sample_ads_placeholder_prices": [
+            {
+                "token": "Qas_bcza",
+                "title": "خرید و فروش سکه های بانکی/شمش/پارسیان/طلا آبشده",
+                "price_toman": 1000,
+                "negotiable": false,
+                "city": "تهران",
+                "district": "ونک",
+                "has_chat": true,
+                "url": "https://divar.ir/v/Qas_bcza",
+                "price_is_placeholder": true,
+                "price_placeholder_kind": "typed_thousand",
+                "price_note": "The seller typed 1,000 Toman into the price field - on Divar that is how people say \"ask me for the price\" (نقد و اقساط / تماس بگیرید), not an asking price. Treat the ad as price-on-request.",
+                "price_reading": {
+                    "stated_toman": 1000,
+                    "read": "ask_on_request",
+                    "strength": "certain",
+                    "because": [
+                        {
+                            "signal": "typed_thousand",
+                            "strength": "certain",
+                            "fact": "1,000 Toman is the shape sellers type to mean \"ask me for the price\", so the field is not an asking price.",
+                            "evidence": {
+                                "rule": "price <= 1000"
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "token": "wZci6Lox",
+                "title": "طلای آبشده-شمش زربد-پارسیان-انواع سکه",
+                "price_toman": 1000,
+                "negotiable": false,
+                "city": "تهران",
+                "district": "پامنار",
+                "has_chat": true,
+                "url": "https://divar.ir/v/wZci6Lox",
+                "price_is_placeholder": true,
+                "price_placeholder_kind": "typed_thousand",
+                "price_note": "The seller typed 1,000 Toman into the price field - on Divar that is how people say \"ask me for the price\" (نقد و اقساط / تماس بگیرید), not an asking price. Treat the ad as price-on-request.",
+                "price_reading": {
+                    "stated_toman": 1000,
+                    "read": "ask_on_request",
+                    "strength": "certain",
+                    "because": [
+                        {
+                            "signal": "typed_thousand",
+                            "strength": "certain",
+                            "fact": "1,000 Toman is the shape sellers type to mean \"ask me for the price\", so the field is not an asking price.",
+                            "evidence": {
+                                "rule": "price <= 1000"
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "token": "gaUT5H9B",
+                "title": "خرید اقساطی طلا، سکه و شمش با شرایط ویژه",
+                "price_toman": 1000,
+                "negotiable": false,
+                "city": "تهران",
+                "district": "فردوسی",
+                "has_chat": true,
+                "url": "https://divar.ir/v/gaUT5H9B",
+                "price_is_placeholder": true,
+                "price_placeholder_kind": "typed_thousand",
+                "price_note": "The seller typed 1,000 Toman into the price field - on Divar that is how people say \"ask me for the price\" (نقد و اقساط / تماس بگیرید), not an asking price. Treat the ad as price-on-request.",
+                "price_reading": {
+                    "stated_toman": 1000,
+                    "read": "ask_on_request",
+                    "strength": "certain",
+                    "because": [
+                        {
+                            "signal": "typed_thousand",
+                            "strength": "certain",
+                            "fact": "1,000 Toman is the shape sellers type to mean \"ask me for the price\", so the field is not an asking price.",
+                            "evidence": {
+                                "rule": "price <= 1000"
+                            }
+                        }
+                    ]
+                }
+            }
+        ],
+        "placeholder_prices_note": "18 ad(s) in this sample carry a placeholder price (a typed fake shape such as ۱,۰۰۰, or under 5% of the sample median 1,500,000 Toman) - see price_note on each. They are kept out of the median and the quartiles.",
+        "city_ids_used": [
+            "1"
+        ],
+        "not_an_appraisal": "This is the median of the ads this call fetched matching \"شمش . سکه .طلا. ارز. ابشده\" in تهران - it is not Divar's کارنامه appraisal, and it controls for nothing beyond the category, the city and that term: model year, mileage, size and condition still differ between ads. Classifieds prices are negotiable and ads sell fast, so open the URLs before treating this as a fair price.",
+        "attribution": "Data comes from Divar's public web listings. Prices and availability change constantly and some ads are already sold - always confirm on divar.ir before contacting anyone. This server is not affiliated with or endorsed by Divar."
+    }
+}
