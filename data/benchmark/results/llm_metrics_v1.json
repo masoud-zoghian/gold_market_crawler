@@ -1,0 +1,181 @@
+{
+    "router": "llm",
+    "source": "llm_results_v1.json",
+    "classification": {
+        "total_records": 100,
+        "valid_predictions": 100,
+        "invalid_or_missing_predictions": 0,
+        "correct_predictions": 76,
+        "incorrect_predictions": 24,
+        "accuracy": 0.76,
+        "error_rate": 0.24,
+        "macro_precision": 0.7817,
+        "macro_recall": 0.7267,
+        "macro_f1": 0.6953,
+        "per_route": {
+            "RAG": {
+                "precision": 0.9545,
+                "recall": 0.84,
+                "f1": 0.8936,
+                "support": 25
+            },
+            "RATE_API": {
+                "precision": 0.75,
+                "recall": 1.0,
+                "f1": 0.8571,
+                "support": 12
+            },
+            "DETERMINISTIC_CALCULATION": {
+                "precision": 0.9231,
+                "recall": 1.0,
+                "f1": 0.96,
+                "support": 12
+            },
+            "DIVAR_SEARCH": {
+                "precision": 1.0,
+                "recall": 0.1,
+                "f1": 0.1818,
+                "support": 10
+            },
+            "CLARIFICATION": {
+                "precision": 0.381,
+                "recall": 0.5333,
+                "f1": 0.4444,
+                "support": 15
+            },
+            "OUT_OF_SCOPE": {
+                "precision": 0.6,
+                "recall": 0.75,
+                "f1": 0.6667,
+                "support": 4
+            },
+            "MULTI_ROUTE": {
+                "precision": 0.8636,
+                "recall": 0.8636,
+                "f1": 0.8636,
+                "support": 22
+            }
+        },
+        "confusion_matrix": {
+            "RAG": {
+                "RAG": 21,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 1,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 3,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0
+            },
+            "RATE_API": {
+                "RAG": 0,
+                "RATE_API": 12,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0
+            },
+            "DETERMINISTIC_CALCULATION": {
+                "RAG": 0,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 12,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0
+            },
+            "DIVAR_SEARCH": {
+                "RAG": 0,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 1,
+                "CLARIFICATION": 9,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 0
+            },
+            "CLARIFICATION": {
+                "RAG": 1,
+                "RATE_API": 3,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 8,
+                "OUT_OF_SCOPE": 0,
+                "MULTI_ROUTE": 3
+            },
+            "OUT_OF_SCOPE": {
+                "RAG": 0,
+                "RATE_API": 1,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 0,
+                "OUT_OF_SCOPE": 3,
+                "MULTI_ROUTE": 0
+            },
+            "MULTI_ROUTE": {
+                "RAG": 0,
+                "RATE_API": 0,
+                "DETERMINISTIC_CALCULATION": 0,
+                "DIVAR_SEARCH": 0,
+                "CLARIFICATION": 1,
+                "OUT_OF_SCOPE": 2,
+                "MULTI_ROUTE": 19
+            }
+        }
+    },
+    "ambiguity": {
+        "ambiguous_samples": 15,
+        "non_ambiguous_samples": 85,
+        "true_positive": 8,
+        "false_positive": 13,
+        "false_negative": 7,
+        "true_negative": 72,
+        "precision": 0.381,
+        "recall": 0.5333,
+        "f1": 0.4444
+    },
+    "error_analysis": {
+        "total_error_records": 24,
+        "error_distribution": {
+            "ROUTE_CONFUSION": 13,
+            "CLARIFICATION_FAILURE": 7,
+            "MULTI_ROUTE_FAILURE": 3,
+            "SCOPE_ERROR": 1
+        }
+    },
+    "latency": {
+        "successful_requests_with_latency": 100,
+        "average_seconds": 2.6737,
+        "median_seconds": 2.473,
+        "p95_seconds": 4.034,
+        "minimum_seconds": 1.6546,
+        "maximum_seconds": 5.0349
+    },
+    "token_usage": {
+        "requests_with_usage": 100,
+        "total_input_tokens": 25698,
+        "total_output_tokens": 8251,
+        "total_tokens": 33949,
+        "average_tokens_per_record": 339.49
+    },
+    "confidence_calibration": {
+        "sample_count": 100,
+        "bin_count": 10,
+        "ece": 0.2061,
+        "bins": [
+            {
+                "range": "0.8-0.9",
+                "count": 9,
+                "average_confidence": 0.8644,
+                "accuracy": 0.2222,
+                "gap": 0.6422
+            },
+            {
+                "range": "0.9-1.0",
+                "count": 91,
+                "average_confidence": 0.9762,
+                "accuracy": 0.8132,
+                "gap": 0.163
+            }
+        ]
+    }
+}
