@@ -1,0 +1,17 @@
+category,operation,measurement,cache_status,duration_ms,value,unit,status,notes
+cache_benchmark,financial.convert_mass,single_request,miss,4.98,3000,g,measured,Input: 3 kg
+cache_benchmark,financial.convert_mass,ten_requests_total,hit,1.57,10,requests,measured,Total duration for 10 cache hits
+cache_benchmark,financial.convert_mass,ten_requests_average,hit,0.157,1,ms_per_request,calculated,Average duration per cache hit
+cache_benchmark,financial.convert_mass,speed_ratio,comparison,,31.72,x,calculated,Compared with 4.98 ms cache miss
+cache_benchmark,financial.convert_mass,time_reduction,comparison,,96.85,percent,calculated,Compared with 4.98 ms cache miss
+cache_benchmark,financial.convert_mass,different_input_miss,miss,2.66,4000,g,measured,Input: 4 kg
+cache_benchmark,financial.convert_mass,different_input_hit,hit,0.12,4000,g,measured,Repeated request with same input
+api_test,api_v1_quote,first_request,miss,74.99,14,assets,measured,Quote endpoint response
+api_test,api_v1_quote,repeated_request,hit,0.55,14,assets,measured,Repeated quote request
+api_test,api_v1_calculate,first_request,miss,5.59,1000,g,measured,Input: 1 kg converted to grams
+api_test,api_v1_calculate,repeated_request,hit,0.15,1000,g,measured,Repeated calculation request
+api_test,api_v1_divar_search,first_request,miss,3184.98,3,ads,measured,Three returned advertisements
+api_test,api_v1_divar_search,repeated_request,hit,0.17,3,ads,measured,Repeated request; same request ID appeared in both responses
+api_test,api_v1_email_draft,unconfirmed_request,not_cached,2.77,1,pending_confirmation,measured,Draft was not created
+api_test,api_v1_email_draft,invalid_input,not_cached,2800.83,1,error,measured,INVALID_DRAFT_INPUT; recipient must be a list
+api_test,api_v1_email_draft,confirmed_request,not_cached,3854.91,1,success,measured,Draft created successfully and not sent
