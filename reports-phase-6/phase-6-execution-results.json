@@ -1,0 +1,1311 @@
+{
+  "phase": "phase-6",
+  "version": 1,
+  "runs": [
+    {
+      "request_id": "a79761b4-7ba1-49c3-b0db-48e713ce2635",
+      "timestamp": "2026-12-30T17:06:17.723995+00:00",
+      "endpoint": "/api/v1/tools/execute",
+      "tool": "financial.calculate",
+      "status": "error",
+      "duration_ms": 1.9,
+      "cache_hit": false,
+      "result": {
+        "error": "'ToolResponse' object has no attribute 'get'"
+      }
+    },
+    {
+      "request_id": "5c4f2754-5f79-4090-b894-274e41776aa3",
+      "timestamp": "2026-12-30T17:06:28.903451+00:00",
+      "endpoint": "/api/v1/tools/execute",
+      "tool": "financial.calculate",
+      "status": "error",
+      "duration_ms": 2.38,
+      "cache_hit": false,
+      "result": {
+        "error": "'ToolResponse' object has no attribute 'get'"
+      }
+    },
+    {
+      "request_id": "ec5bba9b-9d19-40fc-ae6d-3100b31af24f",
+      "timestamp": "2026-12-30T17:07:15.459839+00:00",
+      "endpoint": "/api/v1/tools/execute",
+      "tool": "financial.calculate",
+      "status": "error",
+      "duration_ms": 1.42,
+      "cache_hit": false,
+      "result": {
+        "error": "'ToolResponse' object has no attribute 'get'"
+      }
+    },
+    {
+      "request_id": "66748fc1-3c70-424c-9c88-00fb342987c7",
+      "timestamp": "2026-12-30T17:13:56.774211+00:00",
+      "endpoint": "/api/v1/tools/execute",
+      "tool": "financial.calculate",
+      "status": "success",
+      "duration_ms": 1.59,
+      "cache_hit": false,
+      "result": "ToolResponse(tool='financial.convert_mass', status=<ToolStatus.SUCCESS: 'success'>, data={'operation': 'convert_mass', 'result': {'value': Decimal('1'), 'from_unit': 'kg', 'to_unit': 'g', 'result': Decimal('1000')}}, error=None, metadata={'calculation_type': 'deterministic'})"
+    },
+    {
+      "request_id": "c941cb5d-a31c-47ec-8e10-45e14f105f74",
+      "timestamp": "2026-12-30T17:28:29.809386+00:00",
+      "endpoint": "/api/v1/tools/execute",
+      "tool": "financial.calculate",
+      "status": "success",
+      "duration_ms": 1.82,
+      "cache_hit": false,
+      "result": {
+        "tool": "financial.convert_mass",
+        "status": "success",
+        "data": {
+          "operation": "convert_mass",
+          "result": {
+            "value": 1,
+            "from_unit": "kg",
+            "to_unit": "g",
+            "result": 1000
+          }
+        },
+        "error": null,
+        "metadata": {
+          "calculation_type": "deterministic"
+        }
+      }
+    },
+    {
+      "request_id": "27a12619-79d5-4641-a4d5-ee3bf60613c9",
+      "timestamp": "2026-12-30T18:22:30.353006+00:00",
+      "endpoint": "/api/v1/tools/execute",
+      "tool": "financial.calculate",
+      "status": "success",
+      "duration_ms": 5.72,
+      "cache_hit": false,
+      "result": {
+        "tool": "financial.convert_mass",
+        "status": "success",
+        "data": {
+          "operation": "convert_mass",
+          "result": {
+            "value": 1,
+            "from_unit": "kg",
+            "to_unit": "g",
+            "result": 1000
+          }
+        },
+        "error": null,
+        "metadata": {
+          "calculation_type": "deterministic"
+        }
+      }
+    },
+    {
+      "request_id": "0932a271-0ef2-4409-ab55-392d16e5a06e",
+      "timestamp": "2026-12-30T18:23:42.430611+00:00",
+      "endpoint": "/api/v1/tools/execute",
+      "tool": "financial.calculate",
+      "status": "success",
+      "duration_ms": 0.15,
+      "cache_hit": true,
+      "result": {
+        "tool": "financial.convert_mass",
+        "status": "success",
+        "data": {
+          "operation": "convert_mass",
+          "result": {
+            "value": 1,
+            "from_unit": "kg",
+            "to_unit": "g",
+            "result": 1000
+          }
+        },
+        "error": null,
+        "metadata": {
+          "calculation_type": "deterministic"
+        }
+      }
+    },
+    {
+      "request_id": "11a246a9-c47d-4bb6-9e8a-bd923a81f216",
+      "timestamp": "2026-12-30T18:28:56.678661+00:00",
+      "endpoint": "/api/v1/tools/execute",
+      "tool": "financial.calculate",
+      "status": "success",
+      "duration_ms": 2.52,
+      "cache_hit": false,
+      "result": {
+        "tool": "financial.convert_mass",
+        "status": "success",
+        "data": {
+          "operation": "convert_mass",
+          "result": {
+            "value": 2,
+            "from_unit": "kg",
+            "to_unit": "g",
+            "result": 2000
+          }
+        },
+        "error": null,
+        "metadata": {
+          "calculation_type": "deterministic"
+        }
+      }
+    },
+    {
+      "request_id": "f98e0c1c-5eca-4c9a-a9ee-b6474f9add64",
+      "timestamp": "2026-12-30T18:38:28.836005+00:00",
+      "endpoint": "/api/v1/tools/execute",
+      "tool": "financial.calculate",
+      "status": "success",
+      "duration_ms": 1.76,
+      "cache_hit": false,
+      "result": {
+        "tool": "financial.convert_mass",
+        "status": "success",
+        "data": {
+          "operation": "convert_mass",
+          "result": {
+            "value": 2,
+            "from_unit": "kg",
+            "to_unit": "g",
+            "result": 2000
+          }
+        },
+        "error": null,
+        "metadata": {
+          "calculation_type": "deterministic"
+        }
+      }
+    },
+    {
+      "request_id": "5ef8ba34-74ec-453a-8130-518735074ef7",
+      "timestamp": "2026-12-30T18:38:40.533152+00:00",
+      "endpoint": "/api/v1/tools/execute",
+      "tool": "financial.calculate",
+      "status": "success",
+      "duration_ms": 0.62,
+      "cache_hit": true,
+      "result": {
+        "tool": "financial.convert_mass",
+        "status": "success",
+        "data": {
+          "operation": "convert_mass",
+          "result": {
+            "value": 2,
+            "from_unit": "kg",
+            "to_unit": "g",
+            "result": 2000
+          }
+        },
+        "error": null,
+        "metadata": {
+          "calculation_type": "deterministic"
+        }
+      }
+    },
+    {
+      "request_id": "f9ab9b2e-8940-4cb8-8c45-fd569122df51",
+      "timestamp": "2026-12-30T18:42:49.346179+00:00",
+      "endpoint": "/api/v1/tools/execute",
+      "tool": "unknown.test",
+      "status": "error",
+      "duration_ms": 0.19,
+      "cache_hit": false,
+      "result": {
+        "tool": "orchestrator",
+        "status": "error",
+        "data": null,
+        "error": {
+          "code": "UNKNOWN_TOOL",
+          "message": "Unknown tool: unknown.test",
+          "retryable": false
+        },
+        "metadata": {}
+      }
+    },
+    {
+      "request_id": "7faea42a-e9e6-41a7-853a-1603cd4d4da2",
+      "timestamp": "2026-12-30T18:43:58.800982+00:00",
+      "endpoint": "/api/v1/tools/execute",
+      "tool": "unknown.test",
+      "status": "error",
+      "duration_ms": 0.12,
+      "cache_hit": false,
+      "result": {
+        "tool": "orchestrator",
+        "status": "error",
+        "data": null,
+        "error": {
+          "code": "UNKNOWN_TOOL",
+          "message": "Unknown tool: unknown.test",
+          "retryable": false
+        },
+        "metadata": {}
+      }
+    },
+    {
+      "request_id": "5303bfc9-19ce-4251-a6e3-792beaa76abb",
+      "timestamp": "2026-12-31T10:32:16.937688+00:00",
+      "endpoint": "/api/v1/tools/execute",
+      "tool": "financial.calculate",
+      "status": "success",
+      "duration_ms": 4.98,
+      "cache_hit": false,
+      "result": {
+        "tool": "financial.convert_mass",
+        "status": "success",
+        "data": {
+          "operation": "convert_mass",
+          "result": {
+            "value": 3,
+            "from_unit": "kg",
+            "to_unit": "g",
+            "result": 3000
+          }
+        },
+        "error": null,
+        "metadata": {
+          "calculation_type": "deterministic"
+        }
+      }
+    },
+    {
+      "request_id": "b3cf0ad1-6cea-428a-95a1-b300c5618ea2",
+      "timestamp": "2026-12-31T10:33:11.989097+00:00",
+      "endpoint": "/api/v1/tools/execute",
+      "tool": "financial.calculate",
+      "status": "success",
+      "duration_ms": 0.18,
+      "cache_hit": true,
+      "result": {
+        "tool": "financial.convert_mass",
+        "status": "success",
+        "data": {
+          "operation": "convert_mass",
+          "result": {
+            "value": 3,
+            "from_unit": "kg",
+            "to_unit": "g",
+            "result": 3000
+          }
+        },
+        "error": null,
+        "metadata": {
+          "calculation_type": "deterministic"
+        }
+      }
+    },
+    {
+      "request_id": "fe44888a-952e-4365-b1ec-c09df6b3e712",
+      "timestamp": "2026-12-31T10:33:36.877525+00:00",
+      "endpoint": "/api/v1/tools/execute",
+      "tool": "financial.calculate",
+      "status": "success",
+      "duration_ms": 0.27,
+      "cache_hit": true,
+      "result": {
+        "tool": "financial.convert_mass",
+        "status": "success",
+        "data": {
+          "operation": "convert_mass",
+          "result": {
+            "value": 3,
+            "from_unit": "kg",
+            "to_unit": "g",
+            "result": 3000
+          }
+        },
+        "error": null,
+        "metadata": {
+          "calculation_type": "deterministic"
+        }
+      }
+    },
+    {
+      "request_id": "1259f095-084f-47a9-bf62-2202b3594eac",
+      "timestamp": "2026-12-31T10:33:52.203274+00:00",
+      "endpoint": "/api/v1/tools/execute",
+      "tool": "financial.calculate",
+      "status": "success",
+      "duration_ms": 0.14,
+      "cache_hit": true,
+      "result": {
+        "tool": "financial.convert_mass",
+        "status": "success",
+        "data": {
+          "operation": "convert_mass",
+          "result": {
+            "value": 3,
+            "from_unit": "kg",
+            "to_unit": "g",
+            "result": 3000
+          }
+        },
+        "error": null,
+        "metadata": {
+          "calculation_type": "deterministic"
+        }
+      }
+    },
+    {
+      "request_id": "f073850c-8a5c-4177-bbb9-edaf5837d0c3",
+      "timestamp": "2026-12-31T10:35:26.825926+00:00",
+      "endpoint": "/api/v1/tools/execute",
+      "tool": "financial.calculate",
+      "status": "success",
+      "duration_ms": 0.14,
+      "cache_hit": true,
+      "result": {
+        "tool": "financial.convert_mass",
+        "status": "success",
+        "data": {
+          "operation": "convert_mass",
+          "result": {
+            "value": 3,
+            "from_unit": "kg",
+            "to_unit": "g",
+            "result": 3000
+          }
+        },
+        "error": null,
+        "metadata": {
+          "calculation_type": "deterministic"
+        }
+      }
+    },
+    {
+      "request_id": "2ab47ee5-c20d-43ed-96dc-e5b50f491051",
+      "timestamp": "2026-12-31T10:35:39.468314+00:00",
+      "endpoint": "/api/v1/tools/execute",
+      "tool": "financial.calculate",
+      "status": "success",
+      "duration_ms": 0.12,
+      "cache_hit": true,
+      "result": {
+        "tool": "financial.convert_mass",
+        "status": "success",
+        "data": {
+          "operation": "convert_mass",
+          "result": {
+            "value": 3,
+            "from_unit": "kg",
+            "to_unit": "g",
+            "result": 3000
+          }
+        },
+        "error": null,
+        "metadata": {
+          "calculation_type": "deterministic"
+        }
+      }
+    },
+    {
+      "request_id": "541341ae-9ff6-4913-80f7-8d37b09c03fa",
+      "timestamp": "2026-12-31T10:35:47.730608+00:00",
+      "endpoint": "/api/v1/tools/execute",
+      "tool": "financial.calculate",
+      "status": "success",
+      "duration_ms": 0.15,
+      "cache_hit": true,
+      "result": {
+        "tool": "financial.convert_mass",
+        "status": "success",
+        "data": {
+          "operation": "convert_mass",
+          "result": {
+            "value": 3,
+            "from_unit": "kg",
+            "to_unit": "g",
+            "result": 3000
+          }
+        },
+        "error": null,
+        "metadata": {
+          "calculation_type": "deterministic"
+        }
+      }
+    },
+    {
+      "request_id": "10772838-f1ca-4aba-a11c-8a8199ca2797",
+      "timestamp": "2026-12-31T10:36:09.824957+00:00",
+      "endpoint": "/api/v1/tools/execute",
+      "tool": "financial.calculate",
+      "status": "success",
+      "duration_ms": 0.13,
+      "cache_hit": true,
+      "result": {
+        "tool": "financial.convert_mass",
+        "status": "success",
+        "data": {
+          "operation": "convert_mass",
+          "result": {
+            "value": 3,
+            "from_unit": "kg",
+            "to_unit": "g",
+            "result": 3000
+          }
+        },
+        "error": null,
+        "metadata": {
+          "calculation_type": "deterministic"
+        }
+      }
+    },
+    {
+      "request_id": "664705a1-accc-4d33-9e70-9f7c02f9d4ac",
+      "timestamp": "2026-12-31T10:36:29.253364+00:00",
+      "endpoint": "/api/v1/tools/execute",
+      "tool": "financial.calculate",
+      "status": "success",
+      "duration_ms": 0.12,
+      "cache_hit": true,
+      "result": {
+        "tool": "financial.convert_mass",
+        "status": "success",
+        "data": {
+          "operation": "convert_mass",
+          "result": {
+            "value": 3,
+            "from_unit": "kg",
+            "to_unit": "g",
+            "result": 3000
+          }
+        },
+        "error": null,
+        "metadata": {
+          "calculation_type": "deterministic"
+        }
+      }
+    },
+    {
+      "request_id": "3386ffed-5d60-4138-931d-c80daca2bfc0",
+      "timestamp": "2026-12-31T10:39:14.343678+00:00",
+      "endpoint": "/api/v1/tools/execute",
+      "tool": "financial.calculate",
+      "status": "success",
+      "duration_ms": 0.18,
+      "cache_hit": true,
+      "result": {
+        "tool": "financial.convert_mass",
+        "status": "success",
+        "data": {
+          "operation": "convert_mass",
+          "result": {
+            "value": 3,
+            "from_unit": "kg",
+            "to_unit": "g",
+            "result": 3000
+          }
+        },
+        "error": null,
+        "metadata": {
+          "calculation_type": "deterministic"
+        }
+      }
+    },
+    {
+      "request_id": "1a73d6dd-a85b-4fdd-b4ad-4d09603b66da",
+      "timestamp": "2026-12-31T10:40:38.203554+00:00",
+      "endpoint": "/api/v1/tools/execute",
+      "tool": "financial.calculate",
+      "status": "success",
+      "duration_ms": 0.14,
+      "cache_hit": true,
+      "result": {
+        "tool": "financial.convert_mass",
+        "status": "success",
+        "data": {
+          "operation": "convert_mass",
+          "result": {
+            "value": 3,
+            "from_unit": "kg",
+            "to_unit": "g",
+            "result": 3000
+          }
+        },
+        "error": null,
+        "metadata": {
+          "calculation_type": "deterministic"
+        }
+      }
+    },
+    {
+      "request_id": "e7d1b228-ecf2-4694-a100-29c6c6bf8a43",
+      "timestamp": "2026-12-31T10:44:58.651004+00:00",
+      "endpoint": "/api/v1/tools/execute",
+      "tool": "financial.calculate",
+      "status": "success",
+      "duration_ms": 2.66,
+      "cache_hit": false,
+      "result": {
+        "tool": "financial.convert_mass",
+        "status": "success",
+        "data": {
+          "operation": "convert_mass",
+          "result": {
+            "value": 4,
+            "from_unit": "kg",
+            "to_unit": "g",
+            "result": 4000
+          }
+        },
+        "error": null,
+        "metadata": {
+          "calculation_type": "deterministic"
+        }
+      }
+    },
+    {
+      "request_id": "33bd7dd9-41a6-41db-813e-0111dfbe7688",
+      "timestamp": "2026-12-31T10:45:56.036317+00:00",
+      "endpoint": "/api/v1/tools/execute",
+      "tool": "financial.calculate",
+      "status": "success",
+      "duration_ms": 0.12,
+      "cache_hit": true,
+      "result": {
+        "tool": "financial.convert_mass",
+        "status": "success",
+        "data": {
+          "operation": "convert_mass",
+          "result": {
+            "value": 4,
+            "from_unit": "kg",
+            "to_unit": "g",
+            "result": 4000
+          }
+        },
+        "error": null,
+        "metadata": {
+          "calculation_type": "deterministic"
+        }
+      }
+    },
+    {
+      "request_id": "phase6-test-quote-001",
+      "timestamp": "2026-12-31T12:23:59.252238+00:00",
+      "endpoint": "/api/v1/quote",
+      "tool": "arzdigital.get_cached_rates",
+      "status": "success",
+      "duration_ms": 74.99,
+      "cache_hit": false,
+      "result": {
+        "tool": "arz_digital",
+        "status": "success",
+        "data": {
+          "rates": [
+            {
+              "slug": "gold-gerami-18",
+              "name": "18 Karat Gram Gold",
+              "symbol": "GOLD18",
+              "category": "gold",
+              "price": 85.80209023178809,
+              "price_toman": 24875742,
+              "unit": "Toman",
+              "change_24h": -0.43526916644778585,
+              "change_irt_24h": 0.9576341748162301,
+              "source": "ArzDigital",
+              "updated_at": "2026-12-28T22:35:54.000Z",
+              "fetched_at": "2026-12-28T22:36:34.318096+00:00"
+            },
+            {
+              "slug": "gold-gerami-24",
+              "name": "24 Karat Gram Gold",
+              "symbol": "GOLD24",
+              "category": "gold",
+              "price": 115.625,
+              "price_toman": 33522000,
+              "unit": "Toman",
+              "change_24h": 0.8218969197926205,
+              "change_irt_24h": 2.232387923147301,
+              "source": "ArzDigital",
+              "updated_at": "2026-12-28T22:35:00.000Z",
+              "fetched_at": "2026-12-28T22:36:34.318242+00:00"
+            },
+            {
+              "slug": "melted-gold-mithqal",
+              "name": "Melted Gold Mithqal",
+              "symbol": "MGOLD",
+              "category": "gold",
+              "price": 368.0082559339525,
+              "price_toman": 106980000,
+              "unit": "Toman",
+              "change_24h": -1.7199862401100778,
+              "change_irt_24h": 0,
+              "source": "ArzDigital",
+              "updated_at": "2026-12-26T14:40:19.000Z",
+              "fetched_at": "2026-12-28T17:03:16.230138+00:00"
+            },
+            {
+              "slug": "emami-gold",
+              "name": "Emami Gold Coin",
+              "symbol": "EMAMI",
+              "category": "coin",
+              "price": 856.5531475748194,
+              "price_toman": 249000000,
+              "unit": "Toman",
+              "change_24h": -1.7199862401100865,
+              "change_irt_24h": 0,
+              "source": "ArzDigital",
+              "updated_at": "2026-12-26T14:40:19.000Z",
+              "fetched_at": "2026-12-28T17:03:16.233346+00:00"
+            },
+            {
+              "slug": "azadi-gold-full",
+              "name": "Azadi",
+              "symbol": "AZADI",
+              "category": "coin",
+              "price": 837.6332989336086,
+              "price_toman": 243500000,
+              "unit": "Toman",
+              "change_24h": -1.719986240110081,
+              "change_irt_24h": 0,
+              "source": "ArzDigital",
+              "updated_at": "2026-12-26T14:40:19.000Z",
+              "fetched_at": "2026-12-28T17:03:16.233630+00:00"
+            },
+            {
+              "slug": "azadi-gold-half",
+              "name": "½Azadi",
+              "symbol": "½AZADI",
+              "category": "coin",
+              "price": 448.91640866873064,
+              "price_toman": 130500000,
+              "unit": "Toman",
+              "change_24h": -1.7199862401100785,
+              "change_irt_24h": 0,
+              "source": "ArzDigital",
+              "updated_at": "2026-12-26T14:40:19.000Z",
+              "fetched_at": "2026-12-28T17:03:16.233764+00:00"
+            },
+            {
+              "slug": "azadi-gold-quarter",
+              "name": "¼Azadi",
+              "symbol": "¼AZADI",
+              "category": "coin",
+              "price": 247.67801857585138,
+              "price_toman": 72000000,
+              "unit": "Toman",
+              "change_24h": -1.7199862401100825,
+              "change_irt_24h": 0,
+              "source": "ArzDigital",
+              "updated_at": "2026-12-26T14:40:19.000Z",
+              "fetched_at": "2026-12-28T17:03:16.233858+00:00"
+            },
+            {
+              "slug": "gerami-gold",
+              "name": "Gerami Gold",
+              "symbol": "GERAMI",
+              "category": "coin",
+              "price": 123.83900928792569,
+              "price_toman": 36000000,
+              "unit": "Toman",
+              "change_24h": -1.7199862401100825,
+              "change_irt_24h": 0,
+              "source": "ArzDigital",
+              "updated_at": "2026-12-26T14:40:19.000Z",
+              "fetched_at": "2026-12-28T17:03:16.233974+00:00"
+            },
+            {
+              "slug": "united-states-dollar",
+              "name": "United States Dollar",
+              "symbol": "USD",
+              "category": "currency",
+              "price": 1,
+              "price_toman": 289920,
+              "unit": "Toman",
+              "change_24h": 0,
+              "change_irt_24h": 1.3989927252378287,
+              "source": "ArzDigital",
+              "updated_at": "2026-12-28T22:28:44.000Z",
+              "fetched_at": "2026-12-28T22:36:34.325830+00:00"
+            },
+            {
+              "slug": "euro",
+              "name": "Euro",
+              "symbol": "EUR",
+              "category": "currency",
+              "price": 1.0685706401766004,
+              "price_toman": 309800,
+              "unit": "Toman",
+              "change_24h": -0.12692539756481097,
+              "change_irt_24h": 1.2702916505946116,
+              "source": "ArzDigital",
+              "updated_at": "2026-12-28T22:28:44.000Z",
+              "fetched_at": "2026-12-28T22:36:34.326377+00:00"
+            },
+            {
+              "slug": "united-arab-emirates-dirham",
+              "name": "United Arab Emirates Dirham",
+              "symbol": "AED",
+              "category": "currency",
+              "price": 0.27117825607064017,
+              "price_toman": 78620,
+              "unit": "Toman",
+              "change_24h": -1.2540919820205758,
+              "change_irt_24h": 0.1273560876209883,
+              "source": "ArzDigital",
+              "updated_at": "2026-12-28T22:28:44.000Z",
+              "fetched_at": "2026-12-28T22:36:34.326718+00:00"
+            },
+            {
+              "slug": "pound-sterling",
+              "name": "Pound Sterling",
+              "symbol": "GBP",
+              "category": "currency",
+              "price": 1.2841818432671082,
+              "price_toman": 372310,
+              "unit": "Toman",
+              "change_24h": 0.4528566655900768,
+              "change_irt_24h": 1.8581848226352737,
+              "source": "ArzDigital",
+              "updated_at": "2026-12-28T22:28:44.000Z",
+              "fetched_at": "2026-12-28T22:36:34.326814+00:00"
+            },
+            {
+              "slug": "turkish-lira",
+              "name": "Turkish Lira",
+              "symbol": "TRY",
+              "category": "currency",
+              "price": 0.01948123620309051,
+              "price_toman": 5648,
+              "unit": "Toman",
+              "change_24h": 0.542871032267832,
+              "change_irt_24h": 1.9494584837545126,
+              "source": "ArzDigital",
+              "updated_at": "2026-12-28T22:28:44.000Z",
+              "fetched_at": "2026-12-28T22:36:34.326962+00:00"
+            },
+            {
+              "slug": "chinese-yuan",
+              "name": "Chinese Yuan",
+              "symbol": "CNY",
+              "category": "currency",
+              "price": 0.1504277041942605,
+              "price_toman": 43612,
+              "unit": "Toman",
+              "change_24h": 0.561817122335654,
+              "change_irt_24h": 1.9686696282440963,
+              "source": "ArzDigital",
+              "updated_at": "2026-12-28T22:28:44.000Z",
+              "fetched_at": "2026-12-28T22:36:34.327105+00:00"
+            }
+          ],
+          "total_assets": 14,
+          "unit": "Toman"
+        },
+        "error": null,
+        "metadata": {
+          "timestamp": "2026-12-31T12:23:59.246998+00:00",
+          "source": "ArzDigital",
+          "fetched_at": "2026-12-31T12:23:59.246992+00:00",
+          "group": null
+        }
+      }
+    },
+    {
+      "request_id": "phase6-test-quote-002",
+      "timestamp": "2026-12-31T12:28:38.112980+00:00",
+      "endpoint": "/api/v1/quote",
+      "tool": "arzdigital.get_cached_rates",
+      "status": "success",
+      "duration_ms": 0.55,
+      "cache_hit": true,
+      "result": {
+        "tool": "arz_digital",
+        "status": "success",
+        "data": {
+          "rates": [
+            {
+              "slug": "gold-gerami-18",
+              "name": "18 Karat Gram Gold",
+              "symbol": "GOLD18",
+              "category": "gold",
+              "price": 85.80209023178809,
+              "price_toman": 24875742,
+              "unit": "Toman",
+              "change_24h": -0.43526916644778585,
+              "change_irt_24h": 0.9576341748162301,
+              "source": "ArzDigital",
+              "updated_at": "2026-12-28T22:35:54.000Z",
+              "fetched_at": "2026-12-28T22:36:34.318096+00:00"
+            },
+            {
+              "slug": "gold-gerami-24",
+              "name": "24 Karat Gram Gold",
+              "symbol": "GOLD24",
+              "category": "gold",
+              "price": 115.625,
+              "price_toman": 33522000,
+              "unit": "Toman",
+              "change_24h": 0.8218969197926205,
+              "change_irt_24h": 2.232387923147301,
+              "source": "ArzDigital",
+              "updated_at": "2026-12-28T22:35:00.000Z",
+              "fetched_at": "2026-12-28T22:36:34.318242+00:00"
+            },
+            {
+              "slug": "melted-gold-mithqal",
+              "name": "Melted Gold Mithqal",
+              "symbol": "MGOLD",
+              "category": "gold",
+              "price": 368.0082559339525,
+              "price_toman": 106980000,
+              "unit": "Toman",
+              "change_24h": -1.7199862401100778,
+              "change_irt_24h": 0,
+              "source": "ArzDigital",
+              "updated_at": "2026-12-26T14:40:19.000Z",
+              "fetched_at": "2026-12-28T17:03:16.230138+00:00"
+            },
+            {
+              "slug": "emami-gold",
+              "name": "Emami Gold Coin",
+              "symbol": "EMAMI",
+              "category": "coin",
+              "price": 856.5531475748194,
+              "price_toman": 249000000,
+              "unit": "Toman",
+              "change_24h": -1.7199862401100865,
+              "change_irt_24h": 0,
+              "source": "ArzDigital",
+              "updated_at": "2026-12-26T14:40:19.000Z",
+              "fetched_at": "2026-12-28T17:03:16.233346+00:00"
+            },
+            {
+              "slug": "azadi-gold-full",
+              "name": "Azadi",
+              "symbol": "AZADI",
+              "category": "coin",
+              "price": 837.6332989336086,
+              "price_toman": 243500000,
+              "unit": "Toman",
+              "change_24h": -1.719986240110081,
+              "change_irt_24h": 0,
+              "source": "ArzDigital",
+              "updated_at": "2026-12-26T14:40:19.000Z",
+              "fetched_at": "2026-12-28T17:03:16.233630+00:00"
+            },
+            {
+              "slug": "azadi-gold-half",
+              "name": "½Azadi",
+              "symbol": "½AZADI",
+              "category": "coin",
+              "price": 448.91640866873064,
+              "price_toman": 130500000,
+              "unit": "Toman",
+              "change_24h": -1.7199862401100785,
+              "change_irt_24h": 0,
+              "source": "ArzDigital",
+              "updated_at": "2026-12-26T14:40:19.000Z",
+              "fetched_at": "2026-12-28T17:03:16.233764+00:00"
+            },
+            {
+              "slug": "azadi-gold-quarter",
+              "name": "¼Azadi",
+              "symbol": "¼AZADI",
+              "category": "coin",
+              "price": 247.67801857585138,
+              "price_toman": 72000000,
+              "unit": "Toman",
+              "change_24h": -1.7199862401100825,
+              "change_irt_24h": 0,
+              "source": "ArzDigital",
+              "updated_at": "2026-12-26T14:40:19.000Z",
+              "fetched_at": "2026-12-28T17:03:16.233858+00:00"
+            },
+            {
+              "slug": "gerami-gold",
+              "name": "Gerami Gold",
+              "symbol": "GERAMI",
+              "category": "coin",
+              "price": 123.83900928792569,
+              "price_toman": 36000000,
+              "unit": "Toman",
+              "change_24h": -1.7199862401100825,
+              "change_irt_24h": 0,
+              "source": "ArzDigital",
+              "updated_at": "2026-12-26T14:40:19.000Z",
+              "fetched_at": "2026-12-28T17:03:16.233974+00:00"
+            },
+            {
+              "slug": "united-states-dollar",
+              "name": "United States Dollar",
+              "symbol": "USD",
+              "category": "currency",
+              "price": 1,
+              "price_toman": 289920,
+              "unit": "Toman",
+              "change_24h": 0,
+              "change_irt_24h": 1.3989927252378287,
+              "source": "ArzDigital",
+              "updated_at": "2026-12-28T22:28:44.000Z",
+              "fetched_at": "2026-12-28T22:36:34.325830+00:00"
+            },
+            {
+              "slug": "euro",
+              "name": "Euro",
+              "symbol": "EUR",
+              "category": "currency",
+              "price": 1.0685706401766004,
+              "price_toman": 309800,
+              "unit": "Toman",
+              "change_24h": -0.12692539756481097,
+              "change_irt_24h": 1.2702916505946116,
+              "source": "ArzDigital",
+              "updated_at": "2026-12-28T22:28:44.000Z",
+              "fetched_at": "2026-12-28T22:36:34.326377+00:00"
+            },
+            {
+              "slug": "united-arab-emirates-dirham",
+              "name": "United Arab Emirates Dirham",
+              "symbol": "AED",
+              "category": "currency",
+              "price": 0.27117825607064017,
+              "price_toman": 78620,
+              "unit": "Toman",
+              "change_24h": -1.2540919820205758,
+              "change_irt_24h": 0.1273560876209883,
+              "source": "ArzDigital",
+              "updated_at": "2026-12-28T22:28:44.000Z",
+              "fetched_at": "2026-12-28T22:36:34.326718+00:00"
+            },
+            {
+              "slug": "pound-sterling",
+              "name": "Pound Sterling",
+              "symbol": "GBP",
+              "category": "currency",
+              "price": 1.2841818432671082,
+              "price_toman": 372310,
+              "unit": "Toman",
+              "change_24h": 0.4528566655900768,
+              "change_irt_24h": 1.8581848226352737,
+              "source": "ArzDigital",
+              "updated_at": "2026-12-28T22:28:44.000Z",
+              "fetched_at": "2026-12-28T22:36:34.326814+00:00"
+            },
+            {
+              "slug": "turkish-lira",
+              "name": "Turkish Lira",
+              "symbol": "TRY",
+              "category": "currency",
+              "price": 0.01948123620309051,
+              "price_toman": 5648,
+              "unit": "Toman",
+              "change_24h": 0.542871032267832,
+              "change_irt_24h": 1.9494584837545126,
+              "source": "ArzDigital",
+              "updated_at": "2026-12-28T22:28:44.000Z",
+              "fetched_at": "2026-12-28T22:36:34.326962+00:00"
+            },
+            {
+              "slug": "chinese-yuan",
+              "name": "Chinese Yuan",
+              "symbol": "CNY",
+              "category": "currency",
+              "price": 0.1504277041942605,
+              "price_toman": 43612,
+              "unit": "Toman",
+              "change_24h": 0.561817122335654,
+              "change_irt_24h": 1.9686696282440963,
+              "source": "ArzDigital",
+              "updated_at": "2026-12-28T22:28:44.000Z",
+              "fetched_at": "2026-12-28T22:36:34.327105+00:00"
+            }
+          ],
+          "total_assets": 14,
+          "unit": "Toman"
+        },
+        "error": null,
+        "metadata": {
+          "timestamp": "2026-12-31T12:23:59.246998+00:00",
+          "source": "ArzDigital",
+          "fetched_at": "2026-12-31T12:23:59.246992+00:00",
+          "group": null
+        }
+      }
+    },
+    {
+      "request_id": "phase6-test-calculate-001",
+      "timestamp": "2026-12-31T13:10:13.921424+00:00",
+      "endpoint": "/api/v1/calculate",
+      "tool": "financial.calculate",
+      "status": "success",
+      "duration_ms": 5.59,
+      "cache_hit": false,
+      "result": {
+        "tool": "financial.convert_mass",
+        "status": "success",
+        "data": {
+          "operation": "convert_mass",
+          "result": {
+            "value": 1,
+            "from_unit": "kg",
+            "to_unit": "g",
+            "result": 1000
+          }
+        },
+        "error": null,
+        "metadata": {
+          "calculation_type": "deterministic"
+        }
+      }
+    },
+    {
+      "request_id": "phase6-test-calculate-001",
+      "timestamp": "2026-12-31T13:10:31.698566+00:00",
+      "endpoint": "/api/v1/calculate",
+      "tool": "financial.calculate",
+      "status": "success",
+      "duration_ms": 0.15,
+      "cache_hit": true,
+      "result": {
+        "tool": "financial.convert_mass",
+        "status": "success",
+        "data": {
+          "operation": "convert_mass",
+          "result": {
+            "value": 1,
+            "from_unit": "kg",
+            "to_unit": "g",
+            "result": 1000
+          }
+        },
+        "error": null,
+        "metadata": {
+          "calculation_type": "deterministic"
+        }
+      }
+    },
+    {
+      "request_id": "phase6-test-divar-001",
+      "timestamp": "2026-12-31T13:12:20.761191+00:00",
+      "endpoint": "/api/v1/divar/search",
+      "tool": "divar.search_ads",
+      "status": "success",
+      "duration_ms": 3184.98,
+      "cache_hit": false,
+      "result": {
+        "tool": "divar_search",
+        "status": "success",
+        "data": {
+          "items": [
+            {
+              "title": "طلا آبشده نیم گرم با ۲ درصد",
+              "city": "تهران",
+              "url": "https://divar.ir/v/wa2ckk6L",
+              "has_video": false,
+              "thumbnail": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/6OZxNkYFEND4-WRSXH5AIA/9add707a-2e1f-45b7-b052-20f621a81bcc.webp",
+              "has_chat": true,
+              "token": "[REDACTED]",
+              "price_toman": 28000000,
+              "image_count": 4,
+              "district": "تهرانسر مرکزی"
+            },
+            {
+              "title": "طلا آبشده با بهترین قیمت خرید و فروش",
+              "city": "تهران",
+              "url": "https://divar.ir/v/waEAxLY1",
+              "has_video": false,
+              "thumbnail": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/0hC0ZrRXVIFcb3TaGlHlrw/9808ae6f-eef0-47f8-a01d-bfdd59238c45.webp",
+              "has_chat": true,
+              "token": "[REDACTED]",
+              "price_toman": 1000,
+              "image_count": 6,
+              "district": "بازار"
+            },
+            {
+              "title": "خریدوفروش طلا ابشده و دست دوم زیر 0.5درصد",
+              "city": "تهران",
+              "url": "https://divar.ir/v/gaxLbjpV",
+              "has_video": false,
+              "thumbnail": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/fTYJL5wS0BtjmKcGfeCmSw/de1b693c-090a-4d66-9d91-d0c47d7a8935.webp",
+              "has_chat": true,
+              "token": "[REDACTED]",
+              "price_toman": 24450000,
+              "image_count": 2,
+              "district": "بازار"
+            }
+          ],
+          "page": 1,
+          "has_next_page": true,
+          "invalid_items_count": 0
+        },
+        "error": null,
+        "metadata": {
+          "timestamp": "2026-12-31T13:12:20.755347+00:00",
+          "source": "divar_mcp",
+          "fetched_at": "2026-12-31T13:12:20.755324+00:00",
+          "query": "طلای آبشده",
+          "returned_count": 3,
+          "duration_ms": 3179.99
+        }
+      }
+    },
+    {
+      "request_id": "phase6-test-divar-001",
+      "timestamp": "2026-12-31T13:13:08.798979+00:00",
+      "endpoint": "/api/v1/divar/search",
+      "tool": "divar.search_ads",
+      "status": "success",
+      "duration_ms": 0.17,
+      "cache_hit": true,
+      "result": {
+        "tool": "divar_search",
+        "status": "success",
+        "data": {
+          "items": [
+            {
+              "title": "طلا آبشده نیم گرم با ۲ درصد",
+              "city": "تهران",
+              "url": "https://divar.ir/v/wa2ckk6L",
+              "has_video": false,
+              "thumbnail": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/6OZxNkYFEND4-WRSXH5AIA/9add707a-2e1f-45b7-b052-20f621a81bcc.webp",
+              "has_chat": true,
+              "token": "[REDACTED]",
+              "price_toman": 28000000,
+              "image_count": 4,
+              "district": "تهرانسر مرکزی"
+            },
+            {
+              "title": "طلا آبشده با بهترین قیمت خرید و فروش",
+              "city": "تهران",
+              "url": "https://divar.ir/v/waEAxLY1",
+              "has_video": false,
+              "thumbnail": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/0hC0ZrRXVIFcb3TaGlHlrw/9808ae6f-eef0-47f8-a01d-bfdd59238c45.webp",
+              "has_chat": true,
+              "token": "[REDACTED]",
+              "price_toman": 1000,
+              "image_count": 6,
+              "district": "بازار"
+            },
+            {
+              "title": "خریدوفروش طلا ابشده و دست دوم زیر 0.5درصد",
+              "city": "تهران",
+              "url": "https://divar.ir/v/gaxLbjpV",
+              "has_video": false,
+              "thumbnail": "https://s100.divarcdn.com/static/photo/neda/webp_thumbnail/fTYJL5wS0BtjmKcGfeCmSw/de1b693c-090a-4d66-9d91-d0c47d7a8935.webp",
+              "has_chat": true,
+              "token": "[REDACTED]",
+              "price_toman": 24450000,
+              "image_count": 2,
+              "district": "بازار"
+            }
+          ],
+          "page": 1,
+          "has_next_page": true,
+          "invalid_items_count": 0
+        },
+        "error": null,
+        "metadata": {
+          "timestamp": "2026-12-31T13:12:20.755347+00:00",
+          "source": "divar_mcp",
+          "fetched_at": "2026-12-31T13:12:20.755324+00:00",
+          "query": "طلای آبشده",
+          "returned_count": 3,
+          "duration_ms": 3179.99
+        }
+      }
+    },
+    {
+      "request_id": "phase6-test-email-001",
+      "timestamp": "2026-12-31T13:23:51.343186+00:00",
+      "endpoint": "/api/v1/email-draft",
+      "tool": "gmail.create_draft",
+      "status": "pending_confirmation",
+      "duration_ms": 2.77,
+      "cache_hit": false,
+      "result": {
+        "tool": "gmail_create_draft",
+        "status": "pending_confirmation",
+        "data": null,
+        "error": null,
+        "metadata": {
+          "message": "Explicit user confirmation is required before creating the Gmail draft."
+        }
+      }
+    },
+    {
+      "request_id": "phase6-test-email-001",
+      "timestamp": "2026-12-31T13:24:30.537883+00:00",
+      "endpoint": "/api/v1/email-draft",
+      "tool": "gmail.create_draft",
+      "status": "pending_confirmation",
+      "duration_ms": 1.32,
+      "cache_hit": false,
+      "result": {
+        "tool": "gmail_create_draft",
+        "status": "pending_confirmation",
+        "data": null,
+        "error": null,
+        "metadata": {
+          "message": "Explicit user confirmation is required before creating the Gmail draft."
+        }
+      }
+    },
+    {
+      "request_id": "phase6-test-email-001",
+      "timestamp": "2026-12-31T13:24:32.749705+00:00",
+      "endpoint": "/api/v1/email-draft",
+      "tool": "gmail.create_draft",
+      "status": "pending_confirmation",
+      "duration_ms": 2.55,
+      "cache_hit": false,
+      "result": {
+        "tool": "gmail_create_draft",
+        "status": "pending_confirmation",
+        "data": null,
+        "error": null,
+        "metadata": {
+          "message": "Explicit user confirmation is required before creating the Gmail draft."
+        }
+      }
+    },
+    {
+      "request_id": "phase6-test-email-001",
+      "timestamp": "2026-12-31T13:29:52.259998+00:00",
+      "endpoint": "/api/v1/email-draft",
+      "tool": "gmail.create_draft",
+      "status": "error",
+      "duration_ms": 2800.83,
+      "cache_hit": false,
+      "result": {
+        "tool": "gmail_create_draft",
+        "status": "error",
+        "data": null,
+        "error": {
+          "code": "INVALID_DRAFT_INPUT",
+          "message": "to must be a list.",
+          "retryable": false
+        },
+        "metadata": {}
+      }
+    },
+    {
+      "request_id": "phase6-test-email-002",
+      "timestamp": "2026-12-31T13:40:13.013964+00:00",
+      "endpoint": "/api/v1/email-draft",
+      "tool": "gmail.create_draft",
+      "status": "success",
+      "duration_ms": 3854.91,
+      "cache_hit": false,
+      "result": {
+        "tool": "gmail_create_draft",
+        "status": "success",
+        "data": {
+          "message": "Draft created; not sent.",
+          "draft_id": "r4189973285145111996",
+          "thread_id": "1a2cc5464af81db5",
+          "view_url": "https://mail.google.com/mail/?authuser=masoudzoghian1380@gmail.com#all?compose=thread-f:1886099249657552309%2Bmsg-a:r4189973285145111996"
+        },
+        "error": null,
+        "metadata": {
+          "source": "gmail_mcp",
+          "route": "GMAIL_DRAFT",
+          "sent": false
+        }
+      }
+    }
+  ]
+}
